@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T04:06:28+00:00",
+  "generated_at": "2026-11-29T03:10:20+00:00",
   "metrics": {
     "today": 0,
     "papers": 3410,
@@ -53,7 +53,7 @@
       "primary": "AI Systems & Evaluation",
       "secondary": "Evaluation & Benchmarks",
       "label": "Evaluation & Benchmarks",
-      "score": 79,
+      "score": 77,
       "delta": "↓ 0.6×",
       "count": 34
     },
@@ -62,7 +62,7 @@
       "secondary": "General Machine Learning",
       "label": "General Machine Learning",
       "score": 68,
-      "delta": "↓ 0.6×",
+      "delta": "↓ 0.7×",
       "count": 27
     },
     {
@@ -70,38 +70,38 @@
       "secondary": "Robotics & Manipulation",
       "label": "Robotics & Manipulation",
       "score": 64,
-      "delta": "↓ 0.6×",
+      "delta": "↓ 0.7×",
       "count": 24
     },
     {
       "primary": "Foundation Models",
       "secondary": "Agents & Tool Use",
       "label": "Agents & Tool Use",
-      "score": 60,
-      "delta": "↓ 0.6×",
+      "score": 58,
+      "delta": "↓ 0.7×",
       "count": 21
-    },
-    {
-      "primary": "Vision & Generative Media",
-      "secondary": "Perception & Recognition",
-      "label": "Perception & Recognition",
-      "score": 49,
-      "delta": "→ 유지",
-      "count": 13
     },
     {
       "primary": "Embodied & Decision AI",
       "secondary": "Reinforcement Learning",
       "label": "Reinforcement Learning",
+      "score": 49,
+      "delta": "↗ 1.1×",
+      "count": 11
+    },
+    {
+      "primary": "Vision & Generative Media",
+      "secondary": "Perception & Recognition",
+      "label": "Perception & Recognition",
       "score": 48,
       "delta": "→ 유지",
-      "count": 11
+      "count": 13
     },
     {
       "primary": "Foundation Models",
       "secondary": "Reasoning & Inference",
       "label": "Reasoning & Inference",
-      "score": 47,
+      "score": 48,
       "delta": "→ 유지",
       "count": 13
     }
@@ -109,17 +109,11 @@
   "statistics": {
     "kpis": {
       "archived_items": 4235,
-      "active_sources": 20,
+      "active_sources": 23,
       "unique_authors": 16240,
       "classified_percent": 88
     },
     "daily_volume": [
-      {
-        "day": "2026-11-01",
-        "count": 0,
-        "papers": 0,
-        "news": 0
-      },
       {
         "day": "2026-11-02",
         "count": 12,
@@ -278,6 +272,12 @@
       },
       {
         "day": "2026-11-28",
+        "count": 0,
+        "papers": 0,
+        "news": 0
+      },
+      {
+        "day": "2026-11-29",
         "count": 0,
         "papers": 0,
         "news": 0
@@ -1204,9 +1204,9 @@
       "secondary_topic_ko": "분류 검토 필요",
       "classification_confidence": 0.18,
       "matched_terms": [],
-      "importance_score": 49,
+      "importance_score": 45,
       "importance_label": "일반",
-      "importance_reason": "24시간 내"
+      "importance_reason": "최신 자료"
     },
     {
       "external_id": "rss:hugging-face:a734da9d3a1d876054f86e6e",
@@ -1234,9 +1234,9 @@
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 81,
-      "importance_label": "핵심",
-      "importance_reason": "급상승 주제 · 24시간 내"
+      "importance_score": 76,
+      "importance_label": "높음",
+      "importance_reason": "급상승 주제 · 최신 자료"
     },
     {
       "external_id": "rss:hugging-face:3d2697b636d74b834fc0e734",
@@ -1261,9 +1261,9 @@
       "secondary_topic_ko": "분류 검토 필요",
       "classification_confidence": 0.18,
       "matched_terms": [],
-      "importance_score": 49,
+      "importance_score": 45,
       "importance_label": "일반",
-      "importance_reason": "24시간 내"
+      "importance_reason": "최신 자료"
     },
     {
       "external_id": "rss:hugging-face:819f2bb8e324e5e7f3ab174f",
@@ -1822,7 +1822,7 @@
       "matched_terms": [
         "cs.CV"
       ],
-      "importance_score": 72,
+      "importance_score": 71,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -1859,7 +1859,7 @@
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 85,
+      "importance_score": 84,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -2061,7 +2061,7 @@
         "benchmark",
         "evaluation"
       ],
-      "importance_score": 86,
+      "importance_score": 85,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -2511,7 +2511,7 @@
         "benchmark",
         "evaluation"
       ],
-      "importance_score": 85,
+      "importance_score": 84,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -2545,7 +2545,7 @@
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 84,
+      "importance_score": 83,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -2577,7 +2577,7 @@
       "matched_terms": [
         "evaluation"
       ],
-      "importance_score": 85,
+      "importance_score": 84,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -2684,7 +2684,7 @@
       "matched_terms": [
         "cs.CV"
       ],
-      "importance_score": 72,
+      "importance_score": 71,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -2732,7 +2732,7 @@
         "benchmark",
         "evaluation"
       ],
-      "importance_score": 86,
+      "importance_score": 85,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -2767,7 +2767,7 @@
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 84,
+      "importance_score": 83,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -2878,7 +2878,7 @@
       "matched_terms": [
         "cs.CV"
       ],
-      "importance_score": 72,
+      "importance_score": 71,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -2919,7 +2919,7 @@
         "benchmark",
         "evaluation"
       ],
-      "importance_score": 86,
+      "importance_score": 85,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -2965,7 +2965,7 @@
         "benchmark",
         "evaluation"
       ],
-      "importance_score": 85,
+      "importance_score": 84,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -3108,7 +3108,7 @@
         "reinforcement learning",
         "offline rl"
       ],
-      "importance_score": 75,
+      "importance_score": 76,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -3291,7 +3291,7 @@
       "matched_terms": [
         "object detection"
       ],
-      "importance_score": 75,
+      "importance_score": 74,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -3323,7 +3323,7 @@
       "matched_terms": [
         "reinforcement learning"
       ],
-      "importance_score": 73,
+      "importance_score": 74,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -3399,7 +3399,7 @@
         "evaluation",
         "leaderboard"
       ],
-      "importance_score": 86,
+      "importance_score": 85,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -3513,7 +3513,7 @@
       "matched_terms": [
         "reinforcement learning"
       ],
-      "importance_score": 74,
+      "importance_score": 75,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -3781,7 +3781,7 @@
         "reinforcement learning",
         "offline rl"
       ],
-      "importance_score": 75,
+      "importance_score": 76,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -3934,7 +3934,7 @@
       "matched_terms": [
         "cs.CV"
       ],
-      "importance_score": 72,
+      "importance_score": 71,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -4002,7 +4002,7 @@
       "matched_terms": [
         "policy optimization"
       ],
-      "importance_score": 73,
+      "importance_score": 74,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -4083,7 +4083,7 @@
       "matched_terms": [
         "reinforcement learning"
       ],
-      "importance_score": 73,
+      "importance_score": 74,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -4469,9 +4469,9 @@
       "secondary_topic_ko": "분류 검토 필요",
       "classification_confidence": 0.18,
       "matched_terms": [],
-      "importance_score": 45,
+      "importance_score": 42,
       "importance_label": "일반",
-      "importance_reason": "최신 자료"
+      "importance_reason": "일반 연구 신호"
     },
     {
       "external_id": "rss:nvidia-technical-blog:3ef7b0c77126306fbd95ed16",
@@ -4501,9 +4501,9 @@
       "matched_terms": [
         "agentic"
       ],
-      "importance_score": 73,
+      "importance_score": 70,
       "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 최신 자료"
+      "importance_reason": "주제 모멘텀 · 주요 연구 채널"
     },
     {
       "external_id": "rss:nvidia-technical-blog:e72a90e5e3a60a5e152017c9",
@@ -4530,9 +4530,9 @@
       "secondary_topic_ko": "분류 검토 필요",
       "classification_confidence": 0.18,
       "matched_terms": [],
-      "importance_score": 49,
+      "importance_score": 46,
       "importance_label": "일반",
-      "importance_reason": "최신 자료 · 주요 연구 채널"
+      "importance_reason": "주요 연구 채널"
     },
     {
       "external_id": "rss:nvidia-technical-blog:cf74619d199724a98a160687",
@@ -4562,9 +4562,9 @@
       "matched_terms": [
         "agentic"
       ],
-      "importance_score": 73,
+      "importance_score": 70,
       "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 최신 자료"
+      "importance_reason": "주제 모멘텀 · 주요 연구 채널"
     },
     {
       "external_id": "rss:nvidia-technical-blog:e2a1acfd48aa537196f04cd7",
@@ -4591,9 +4591,9 @@
       "secondary_topic_ko": "분류 검토 필요",
       "classification_confidence": 0.18,
       "matched_terms": [],
-      "importance_score": 49,
+      "importance_score": 46,
       "importance_label": "일반",
-      "importance_reason": "최신 자료 · 주요 연구 채널"
+      "importance_reason": "주요 연구 채널"
     },
     {
       "external_id": "arxiv:2611.32971",
@@ -4625,9 +4625,9 @@
       "matched_terms": [
         "multimodal"
       ],
-      "importance_score": 58,
+      "importance_score": 55,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2611.32970",
@@ -4661,7 +4661,7 @@
         "benchmark",
         "evaluation"
       ],
-      "importance_score": 85,
+      "importance_score": 81,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -4696,7 +4696,7 @@
         "benchmark",
         "evaluation"
       ],
-      "importance_score": 85,
+      "importance_score": 81,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -4734,8 +4734,8 @@
         "embodied",
         "manipulation"
       ],
-      "importance_score": 80,
-      "importance_label": "핵심",
+      "importance_score": 77,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -4770,9 +4770,9 @@
         "vision-language",
         "vlm"
       ],
-      "importance_score": 59,
+      "importance_score": 56,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2611.32960",
@@ -4803,7 +4803,7 @@
       "matched_terms": [
         "cs.RO"
       ],
-      "importance_score": 77,
+      "importance_score": 74,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -4835,7 +4835,7 @@
       "matched_terms": [
         "cs.LG"
       ],
-      "importance_score": 78,
+      "importance_score": 75,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -4872,7 +4872,7 @@
         "ai agent",
         "multi-agent"
       ],
-      "importance_score": 79,
+      "importance_score": 76,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -4907,7 +4907,7 @@
         "large language model",
         "llm"
       ],
-      "importance_score": 93,
+      "importance_score": 90,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -4948,7 +4948,7 @@
         "large language model",
         "llm"
       ],
-      "importance_score": 93,
+      "importance_score": 90,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -4982,9 +4982,9 @@
       "matched_terms": [
         "federated learning"
       ],
-      "importance_score": 58,
+      "importance_score": 55,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2611.32951",
@@ -5022,8 +5022,8 @@
         "optimization",
         "generalization"
       ],
-      "importance_score": 81,
-      "importance_label": "핵심",
+      "importance_score": 78,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -5057,7 +5057,7 @@
       "matched_terms": [
         "reinforcement learning"
       ],
-      "importance_score": 73,
+      "importance_score": 71,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -5090,7 +5090,7 @@
       "matched_terms": [
         "reinforcement learning"
       ],
-      "importance_score": 73,
+      "importance_score": 71,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -5143,7 +5143,7 @@
       "matched_terms": [
         "ai agent"
       ],
-      "importance_score": 78,
+      "importance_score": 75,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -5176,9 +5176,9 @@
       "matched_terms": [
         "interpretability"
       ],
-      "importance_score": 57,
+      "importance_score": 54,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2611.32944",
@@ -5216,9 +5216,9 @@
       "matched_terms": [
         "world model"
       ],
-      "importance_score": 58,
+      "importance_score": 55,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2611.32942",
@@ -5250,7 +5250,7 @@
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 84,
+      "importance_score": 80,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -5285,7 +5285,7 @@
       "matched_terms": [
         "cs.CV"
       ],
-      "importance_score": 72,
+      "importance_score": 68,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -5320,9 +5320,9 @@
         "vision-language",
         "vlm"
       ],
-      "importance_score": 59,
+      "importance_score": 56,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2611.32939",
@@ -5354,7 +5354,7 @@
       "matched_terms": [
         "llm"
       ],
-      "importance_score": 91,
+      "importance_score": 88,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -5391,9 +5391,9 @@
         "retrieval augmented",
         "rag"
       ],
-      "importance_score": 59,
+      "importance_score": 56,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2611.32937",
@@ -5436,8 +5436,8 @@
         "manipulation",
         "grasping"
       ],
-      "importance_score": 81,
-      "importance_label": "핵심",
+      "importance_score": 78,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -5474,8 +5474,8 @@
         "robot",
         "manipulation"
       ],
-      "importance_score": 80,
-      "importance_label": "핵심",
+      "importance_score": 77,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -5507,7 +5507,7 @@
       "matched_terms": [
         "verifier"
       ],
-      "importance_score": 73,
+      "importance_score": 70,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -5542,7 +5542,7 @@
       "matched_terms": [
         "cs.LG"
       ],
-      "importance_score": 78,
+      "importance_score": 75,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -5569,9 +5569,9 @@
       "secondary_topic_ko": "분류 검토 필요",
       "classification_confidence": 0.18,
       "matched_terms": [],
-      "importance_score": 45,
+      "importance_score": 42,
       "importance_label": "일반",
-      "importance_reason": "최신 자료"
+      "importance_reason": "일반 연구 신호"
     },
     {
       "external_id": "arxiv:2611.32918",
@@ -5603,7 +5603,7 @@
       "matched_terms": [
         "language model"
       ],
-      "importance_score": 91,
+      "importance_score": 88,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -5639,7 +5639,7 @@
       "matched_terms": [
         "agentic"
       ],
-      "importance_score": 78,
+      "importance_score": 75,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -5676,9 +5676,9 @@
       "matched_terms": [
         "representation learning"
       ],
-      "importance_score": 58,
+      "importance_score": 55,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2611.32900",
@@ -5713,8 +5713,8 @@
         "robot",
         "embodied"
       ],
-      "importance_score": 81,
-      "importance_label": "핵심",
+      "importance_score": 78,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -5747,7 +5747,7 @@
       "matched_terms": [
         "cs.CV"
       ],
-      "importance_score": 72,
+      "importance_score": 68,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -5784,7 +5784,7 @@
         "benchmark",
         "evaluation"
       ],
-      "importance_score": 85,
+      "importance_score": 81,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -5817,7 +5817,7 @@
       "matched_terms": [
         "cs.LG"
       ],
-      "importance_score": 78,
+      "importance_score": 75,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -5852,9 +5852,9 @@
       "matched_terms": [
         "clinical"
       ],
-      "importance_score": 58,
+      "importance_score": 55,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2611.32889",
@@ -5886,7 +5886,7 @@
       "matched_terms": [
         "llm"
       ],
-      "importance_score": 91,
+      "importance_score": 88,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -5923,7 +5923,7 @@
         "reinforcement learning",
         "reward model"
       ],
-      "importance_score": 75,
+      "importance_score": 73,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -5958,7 +5958,7 @@
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 84,
+      "importance_score": 80,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -5998,7 +5998,7 @@
         "large language model",
         "llm"
       ],
-      "importance_score": 93,
+      "importance_score": 90,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -6035,8 +6035,8 @@
       "matched_terms": [
         "optimization"
       ],
-      "importance_score": 80,
-      "importance_label": "핵심",
+      "importance_score": 77,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -6071,7 +6071,7 @@
       "matched_terms": [
         "robot"
       ],
-      "importance_score": 79,
+      "importance_score": 76,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -6107,7 +6107,7 @@
       "matched_terms": [
         "llm"
       ],
-      "importance_score": 92,
+      "importance_score": 89,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -6141,7 +6141,7 @@
       "matched_terms": [
         "cs.LG"
       ],
-      "importance_score": 78,
+      "importance_score": 75,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -6180,7 +6180,7 @@
         "language model",
         "llm"
       ],
-      "importance_score": 93,
+      "importance_score": 90,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -6217,9 +6217,9 @@
       "matched_terms": [
         "3d reconstruction"
       ],
-      "importance_score": 58,
+      "importance_score": 55,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2611.32859",
@@ -6250,7 +6250,7 @@
       "matched_terms": [
         "cs.LG"
       ],
-      "importance_score": 78,
+      "importance_score": 75,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -6286,9 +6286,9 @@
       "matched_terms": [
         "vision-language"
       ],
-      "importance_score": 57,
+      "importance_score": 54,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2611.32851",
@@ -6325,8 +6325,8 @@
         "machine learning",
         "optimization"
       ],
-      "importance_score": 81,
-      "importance_label": "핵심",
+      "importance_score": 78,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -6361,7 +6361,7 @@
         "language model",
         "llm"
       ],
-      "importance_score": 93,
+      "importance_score": 90,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -6395,7 +6395,7 @@
       "matched_terms": [
         "object detection"
       ],
-      "importance_score": 74,
+      "importance_score": 70,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -6427,7 +6427,7 @@
       "matched_terms": [
         "cs.AI"
       ],
-      "importance_score": 75,
+      "importance_score": 72,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -6463,7 +6463,7 @@
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 84,
+      "importance_score": 80,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -6547,7 +6547,7 @@
       "matched_terms": [
         "cs.LG"
       ],
-      "importance_score": 78,
+      "importance_score": 75,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -6584,7 +6584,7 @@
       "matched_terms": [
         "language model"
       ],
-      "importance_score": 92,
+      "importance_score": 89,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -6622,9 +6622,9 @@
       "matched_terms": [
         "world model"
       ],
-      "importance_score": 57,
+      "importance_score": 54,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2611.32823",
@@ -6677,7 +6677,7 @@
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 84,
+      "importance_score": 80,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -6714,9 +6714,9 @@
       "matched_terms": [
         "video generation"
       ],
-      "importance_score": 58,
+      "importance_score": 55,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2611.32820",
@@ -6749,9 +6749,9 @@
       "matched_terms": [
         "video generation"
       ],
-      "importance_score": 58,
+      "importance_score": 55,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2611.32818",
@@ -6785,7 +6785,7 @@
       "matched_terms": [
         "cs.LG"
       ],
-      "importance_score": 78,
+      "importance_score": 75,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -6824,9 +6824,9 @@
         "vision-language",
         "image-text"
       ],
-      "importance_score": 59,
+      "importance_score": 56,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2611.32816",
@@ -6863,7 +6863,7 @@
         "benchmark",
         "leaderboard"
       ],
-      "importance_score": 85,
+      "importance_score": 81,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -6897,7 +6897,7 @@
       "matched_terms": [
         "cs.LG"
       ],
-      "importance_score": 78,
+      "importance_score": 75,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -6939,8 +6939,8 @@
         "robot",
         "manipulation"
       ],
-      "importance_score": 81,
-      "importance_label": "핵심",
+      "importance_score": 78,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -6971,7 +6971,7 @@
       "matched_terms": [
         "multi-agent"
       ],
-      "importance_score": 78,
+      "importance_score": 75,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -7005,7 +7005,7 @@
       "matched_terms": [
         "reasoning"
       ],
-      "importance_score": 73,
+      "importance_score": 70,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -7040,7 +7040,7 @@
       "matched_terms": [
         "policy optimization"
       ],
-      "importance_score": 74,
+      "importance_score": 72,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -7077,7 +7077,7 @@
         "language model",
         "large language model"
       ],
-      "importance_score": 92,
+      "importance_score": 89,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -7116,8 +7116,8 @@
         "robotic",
         "manipulation"
       ],
-      "importance_score": 82,
-      "importance_label": "핵심",
+      "importance_score": 79,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -7159,7 +7159,7 @@
         "language model",
         "transformer language"
       ],
-      "importance_score": 92,
+      "importance_score": 89,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -7196,7 +7196,7 @@
         "large language model",
         "llm"
       ],
-      "importance_score": 93,
+      "importance_score": 90,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -7230,8 +7230,8 @@
         "robot",
         "manipulation"
       ],
-      "importance_score": 82,
-      "importance_label": "핵심",
+      "importance_score": 79,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -7267,7 +7267,7 @@
         "language model",
         "large language model"
       ],
-      "importance_score": 92,
+      "importance_score": 89,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -7301,9 +7301,9 @@
       "matched_terms": [
         "image generation"
       ],
-      "importance_score": 57,
+      "importance_score": 54,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2611.32792",
@@ -7336,9 +7336,9 @@
       "matched_terms": [
         "alignment"
       ],
-      "importance_score": 57,
+      "importance_score": 54,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2611.32788",
@@ -7377,8 +7377,8 @@
         "robot",
         "manipulation"
       ],
-      "importance_score": 81,
-      "importance_label": "핵심",
+      "importance_score": 78,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -7416,8 +7416,8 @@
         "robot",
         "manipulation"
       ],
-      "importance_score": 82,
-      "importance_label": "핵심",
+      "importance_score": 79,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -7451,7 +7451,7 @@
         "large language model",
         "llm"
       ],
-      "importance_score": 93,
+      "importance_score": 90,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -7484,8 +7484,8 @@
       "matched_terms": [
         "optimization"
       ],
-      "importance_score": 81,
-      "importance_label": "핵심",
+      "importance_score": 78,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -7523,7 +7523,7 @@
         "large language model",
         "llm"
       ],
-      "importance_score": 93,
+      "importance_score": 90,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -7561,7 +7561,7 @@
       "matched_terms": [
         "language model"
       ],
-      "importance_score": 91,
+      "importance_score": 88,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -7597,9 +7597,9 @@
       "matched_terms": [
         "vision-language"
       ],
-      "importance_score": 58,
+      "importance_score": 55,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "rss:icml-blog:bbaa10d2fc5049ccf8a58bce",
@@ -7626,9 +7626,9 @@
       "secondary_topic_ko": "분류 검토 필요",
       "classification_confidence": 0.18,
       "matched_terms": [],
-      "importance_score": 45,
+      "importance_score": 42,
       "importance_label": "일반",
-      "importance_reason": "최신 자료"
+      "importance_reason": "일반 연구 신호"
     },
     {
       "external_id": "rss:google-deepmind:10ef75306f1db512480f0ddb",
@@ -7653,9 +7653,9 @@
       "secondary_topic_ko": "분류 검토 필요",
       "classification_confidence": 0.18,
       "matched_terms": [],
-      "importance_score": 49,
+      "importance_score": 46,
       "importance_label": "일반",
-      "importance_reason": "최신 자료 · 주요 연구 채널"
+      "importance_reason": "주요 연구 채널"
     },
     {
       "external_id": "rss:openai-news:ac2f786b30f6d45772c42167",
@@ -7683,9 +7683,9 @@
       "matched_terms": [
         "protein"
       ],
-      "importance_score": 54,
+      "importance_score": 51,
       "importance_label": "주목",
-      "importance_reason": "최신 자료 · 주요 연구 채널"
+      "importance_reason": "주요 연구 채널"
     },
     {
       "external_id": "rss:openai-news:7758c04a629331bf96383fb7",
@@ -7710,9 +7710,9 @@
       "secondary_topic_ko": "분류 검토 필요",
       "classification_confidence": 0.18,
       "matched_terms": [],
-      "importance_score": 49,
+      "importance_score": 46,
       "importance_label": "일반",
-      "importance_reason": "최신 자료 · 주요 연구 채널"
+      "importance_reason": "주요 연구 채널"
     },
     {
       "external_id": "rss:openai-news:7e14b56be674430859075a7f",
@@ -8007,7 +8007,7 @@
       "matched_terms": [
         "evaluation"
       ],
-      "importance_score": 81,
+      "importance_score": 80,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -8080,7 +8080,7 @@
       "matched_terms": [
         "evaluation"
       ],
-      "importance_score": 82,
+      "importance_score": 81,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -8271,7 +8271,7 @@
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 81,
+      "importance_score": 80,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -8303,7 +8303,7 @@
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 81,
+      "importance_score": 80,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -8418,7 +8418,7 @@
         "benchmark",
         "evaluation"
       ],
-      "importance_score": 84,
+      "importance_score": 83,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -8452,7 +8452,7 @@
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 81,
+      "importance_score": 80,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -8496,7 +8496,7 @@
         "reinforcement learning",
         "policy optimization"
       ],
-      "importance_score": 71,
+      "importance_score": 72,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -8677,7 +8677,7 @@
       "matched_terms": [
         "evaluation"
       ],
-      "importance_score": 81,
+      "importance_score": 80,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -8709,7 +8709,7 @@
       "matched_terms": [
         "cs.CV"
       ],
-      "importance_score": 69,
+      "importance_score": 68,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -8776,7 +8776,7 @@
       "matched_terms": [
         "cs.CV"
       ],
-      "importance_score": 69,
+      "importance_score": 68,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -9729,7 +9729,7 @@
       "matched_terms": [
         "cs.CV"
       ],
-      "importance_score": 69,
+      "importance_score": 68,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -9811,7 +9811,7 @@
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 82,
+      "importance_score": 81,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -9848,7 +9848,7 @@
       "matched_terms": [
         "object detection"
       ],
-      "importance_score": 72,
+      "importance_score": 71,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -10127,7 +10127,7 @@
         "benchmark",
         "evaluation"
       ],
-      "importance_score": 83,
+      "importance_score": 82,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -10202,7 +10202,7 @@
       "matched_terms": [
         "evaluation"
       ],
-      "importance_score": 81,
+      "importance_score": 80,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -10276,7 +10276,7 @@
         "benchmark",
         "evaluation"
       ],
-      "importance_score": 83,
+      "importance_score": 82,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -10384,7 +10384,7 @@
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 81,
+      "importance_score": 80,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -10558,7 +10558,7 @@
         "evaluation",
         "human evaluation"
       ],
-      "importance_score": 82,
+      "importance_score": 81,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -10591,7 +10591,7 @@
       "matched_terms": [
         "cs.CV"
       ],
-      "importance_score": 69,
+      "importance_score": 68,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -10732,7 +10732,7 @@
       "matched_terms": [
         "evaluation"
       ],
-      "importance_score": 82,
+      "importance_score": 81,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -10800,7 +10800,7 @@
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 81,
+      "importance_score": 80,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -11012,8 +11012,8 @@
       "matched_terms": [
         "adversarial"
       ],
-      "importance_score": 51,
-      "importance_label": "주목",
+      "importance_score": 47,
+      "importance_label": "일반",
       "importance_reason": "주요 연구 채널"
     },
     {
@@ -11051,7 +11051,7 @@
       "matched_terms": [
         "alignment"
       ],
-      "importance_score": 55,
+      "importance_score": 51,
       "importance_label": "주목",
       "importance_reason": "신규 논문 · 주요 연구 채널"
     },
@@ -11087,7 +11087,7 @@
         "large language model",
         "llm"
       ],
-      "importance_score": 90,
+      "importance_score": 86,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -11121,7 +11121,7 @@
       "matched_terms": [
         "alignment"
       ],
-      "importance_score": 54,
+      "importance_score": 50,
       "importance_label": "주목",
       "importance_reason": "신규 논문 · 주요 연구 채널"
     },
@@ -11161,7 +11161,7 @@
       "matched_terms": [
         "multimodal"
       ],
-      "importance_score": 55,
+      "importance_score": 51,
       "importance_label": "주목",
       "importance_reason": "신규 논문 · 주요 연구 채널"
     },
@@ -11199,7 +11199,7 @@
       "matched_terms": [
         "optimization"
       ],
-      "importance_score": 78,
+      "importance_score": 74,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -11243,7 +11243,7 @@
       "matched_terms": [
         "cs.LG"
       ],
-      "importance_score": 75,
+      "importance_score": 71,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -11275,8 +11275,8 @@
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 81,
-      "importance_label": "핵심",
+      "importance_score": 76,
+      "importance_label": "높음",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
     {
@@ -11314,8 +11314,8 @@
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 81,
-      "importance_label": "핵심",
+      "importance_score": 76,
+      "importance_label": "높음",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
     {
@@ -11350,7 +11350,7 @@
       "matched_terms": [
         "robustness"
       ],
-      "importance_score": 54,
+      "importance_score": 50,
       "importance_label": "주목",
       "importance_reason": "신규 논문 · 주요 연구 채널"
     },
@@ -11395,7 +11395,7 @@
         "robot",
         "manipulation"
       ],
-      "importance_score": 77,
+      "importance_score": 73,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -11429,7 +11429,7 @@
       "matched_terms": [
         "llm"
       ],
-      "importance_score": 89,
+      "importance_score": 85,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -11469,7 +11469,7 @@
       "matched_terms": [
         "clinical"
       ],
-      "importance_score": 54,
+      "importance_score": 50,
       "importance_label": "주목",
       "importance_reason": "신규 논문 · 주요 연구 채널"
     },
@@ -11509,7 +11509,7 @@
         "robot",
         "manipulation"
       ],
-      "importance_score": 78,
+      "importance_score": 74,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -11551,7 +11551,7 @@
       "matched_terms": [
         "robot"
       ],
-      "importance_score": 77,
+      "importance_score": 73,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -11591,7 +11591,7 @@
         "large language model",
         "llm"
       ],
-      "importance_score": 90,
+      "importance_score": 86,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -11627,7 +11627,7 @@
       "matched_terms": [
         "rectified flow"
       ],
-      "importance_score": 55,
+      "importance_score": 51,
       "importance_label": "주목",
       "importance_reason": "신규 논문 · 주요 연구 채널"
     },
@@ -11674,7 +11674,7 @@
         "language model",
         "large language model"
       ],
-      "importance_score": 89,
+      "importance_score": 85,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -11715,7 +11715,7 @@
       "matched_terms": [
         "world model"
       ],
-      "importance_score": 55,
+      "importance_score": 51,
       "importance_label": "주목",
       "importance_reason": "신규 논문 · 주요 연구 채널"
     },
@@ -11755,7 +11755,7 @@
       "matched_terms": [
         "vision-language"
       ],
-      "importance_score": 55,
+      "importance_score": 51,
       "importance_label": "주목",
       "importance_reason": "신규 논문 · 주요 연구 채널"
     },
@@ -11789,7 +11789,7 @@
       "matched_terms": [
         "federated learning"
       ],
-      "importance_score": 55,
+      "importance_score": 51,
       "importance_label": "주목",
       "importance_reason": "신규 논문 · 주요 연구 채널"
     },
@@ -11824,8 +11824,8 @@
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 81,
-      "importance_label": "핵심",
+      "importance_score": 76,
+      "importance_label": "높음",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
     {
@@ -11865,8 +11865,8 @@
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 82,
-      "importance_label": "핵심",
+      "importance_score": 77,
+      "importance_label": "높음",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
     {
@@ -11901,7 +11901,7 @@
       "matched_terms": [
         "world model"
       ],
-      "importance_score": 55,
+      "importance_score": 51,
       "importance_label": "주목",
       "importance_reason": "신규 논문 · 주요 연구 채널"
     },
@@ -11938,7 +11938,7 @@
       "matched_terms": [
         "flow matching"
       ],
-      "importance_score": 55,
+      "importance_score": 51,
       "importance_label": "주목",
       "importance_reason": "신규 논문 · 주요 연구 채널"
     },
@@ -11974,7 +11974,7 @@
       "matched_terms": [
         "robustness"
       ],
-      "importance_score": 54,
+      "importance_score": 50,
       "importance_label": "주목",
       "importance_reason": "신규 논문 · 주요 연구 채널"
     },
@@ -12012,7 +12012,7 @@
       "matched_terms": [
         "cs.AI"
       ],
-      "importance_score": 72,
+      "importance_score": 68,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -12058,8 +12058,8 @@
         "benchmark",
         "evaluation"
       ],
-      "importance_score": 83,
-      "importance_label": "핵심",
+      "importance_score": 78,
+      "importance_label": "높음",
       "importance_reason": "급상승 주제 · 신규 논문"
     }
   ],
@@ -12624,16 +12624,16 @@
     {
       "name": "ICLR Blog",
       "kind": "뉴스",
-      "status": "오류",
-      "count": 0,
-      "message": "HTTPError: HTTP Error 403: Forbidden"
+      "status": "정상",
+      "count": 10,
+      "message": ""
     },
     {
       "name": "ICML Blog",
       "kind": "뉴스",
-      "status": "오류",
-      "count": 0,
-      "message": "HTTPError: HTTP Error 403: Forbidden"
+      "status": "정상",
+      "count": 10,
+      "message": ""
     },
     {
       "name": "Microsoft Research",
@@ -12652,9 +12652,9 @@
     {
       "name": "NeurIPS Blog",
       "kind": "뉴스",
-      "status": "오류",
-      "count": 0,
-      "message": "HTTPError: HTTP Error 403: Forbidden"
+      "status": "정상",
+      "count": 10,
+      "message": ""
     },
     {
       "name": "OpenAI News",
