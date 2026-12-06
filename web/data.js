@@ -1,23 +1,23 @@
 window.RESEARCH_DATA = {
-  "generated_at": "2026-12-05T03:44:48+00:00",
+  "generated_at": "2026-12-06T03:24:20+00:00",
   "metrics": {
-    "today": 9,
+    "today": 2,
     "papers": 3730,
-    "news": 876,
+    "news": 887,
     "conferences": 12
   },
   "briefing": [
     {
-      "title": "Language Models, 최근 신호 49건",
-      "summary": "3개 출처에서 관련 흐름이 포착됐습니다. 대표 자료: Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+      "title": "Language Models, 최근 신호 51건",
+      "summary": "4개 출처에서 관련 흐름이 포착됐습니다. 대표 자료: Fantastic ML Discoveries and Where to Find Them",
       "tags": [
         "FOUNDATION MODELS",
         "LANGUAGE MODELS"
       ]
     },
     {
-      "title": "Robotics & Manipulation, 최근 신호 31건",
-      "summary": "2개 출처에서 관련 흐름이 포착됐습니다. 대표 자료: DexNDF: Object-Aware Geometric Dexterous Hand Priors",
+      "title": "Robotics & Manipulation, 최근 신호 32건",
+      "summary": "3개 출처에서 관련 흐름이 포착됐습니다. 대표 자료: DexNDF: Object-Aware Geometric Dexterous Hand Priors",
       "tags": [
         "EMBODIED & DECISION AI",
         "ROBOTICS & MANIPULATION"
@@ -32,7 +32,7 @@ window.RESEARCH_DATA = {
       ]
     },
     {
-      "title": "Evaluation & Benchmarks, 최근 신호 30건",
+      "title": "Evaluation & Benchmarks, 최근 신호 31건",
       "summary": "4개 출처에서 관련 흐름이 포착됐습니다. 대표 자료: Reflections on the NeurIPS 2026 Evaluations & Datasets Track",
       "tags": [
         "AI SYSTEMS & EVALUATION",
@@ -47,21 +47,21 @@ window.RESEARCH_DATA = {
       "label": "Language Models",
       "score": 100,
       "delta": "→ 유지",
-      "count": 49
+      "count": 51
     },
     {
       "primary": "Embodied & Decision AI",
       "secondary": "Robotics & Manipulation",
       "label": "Robotics & Manipulation",
-      "score": 79,
+      "score": 78,
       "delta": "→ 유지",
-      "count": 31
+      "count": 32
     },
     {
       "primary": "Foundation Models",
       "secondary": "Agents & Tool Use",
       "label": "Agents & Tool Use",
-      "score": 70,
+      "score": 66,
       "delta": "→ 유지",
       "count": 26
     },
@@ -69,15 +69,15 @@ window.RESEARCH_DATA = {
       "primary": "AI Systems & Evaluation",
       "secondary": "Evaluation & Benchmarks",
       "label": "Evaluation & Benchmarks",
-      "score": 57,
+      "score": 56,
       "delta": "↓ 0.5×",
-      "count": 30
+      "count": 31
     },
     {
       "primary": "Trustworthy AI",
       "secondary": "Safety & Alignment",
       "label": "Safety & Alignment",
-      "score": 53,
+      "score": 51,
       "delta": "↗ 1.4×",
       "count": 13
     },
@@ -85,7 +85,7 @@ window.RESEARCH_DATA = {
       "primary": "Learning & Theory",
       "secondary": "General Machine Learning",
       "label": "General Machine Learning",
-      "score": 46,
+      "score": 44,
       "delta": "↓ 0.5×",
       "count": 21
     },
@@ -93,7 +93,7 @@ window.RESEARCH_DATA = {
       "primary": "Vision & Generative Media",
       "secondary": "Video Generation",
       "label": "Video Generation",
-      "score": 44,
+      "score": 43,
       "delta": "↑ 1.9×",
       "count": 8
     },
@@ -101,30 +101,24 @@ window.RESEARCH_DATA = {
       "primary": "Foundation Models",
       "secondary": "Multimodal Foundation Models",
       "label": "Multimodal Foundation Models",
-      "score": 43,
+      "score": 42,
       "delta": "↓ 0.7×",
       "count": 16
     }
   ],
   "statistics": {
     "kpis": {
-      "archived_items": 4606,
+      "archived_items": 4617,
       "active_sources": 23,
       "unique_authors": 17474,
       "classified_percent": 89
     },
     "daily_volume": [
       {
-        "day": "2026-11-08",
-        "count": 81,
-        "papers": 80,
-        "news": 1
-      },
-      {
         "day": "2026-11-09",
-        "count": 12,
+        "count": 13,
         "papers": 0,
-        "news": 12
+        "news": 13
       },
       {
         "day": "2026-11-10",
@@ -260,24 +254,30 @@ window.RESEARCH_DATA = {
       },
       {
         "day": "2026-12-02",
-        "count": 15,
+        "count": 16,
         "papers": 0,
-        "news": 15
+        "news": 16
       },
       {
         "day": "2026-12-03",
-        "count": 91,
+        "count": 92,
         "papers": 80,
-        "news": 11
+        "news": 12
       },
       {
         "day": "2026-12-04",
-        "count": 11,
+        "count": 12,
         "papers": 0,
-        "news": 11
+        "news": 12
       },
       {
         "day": "2026-12-05",
+        "count": 2,
+        "papers": 0,
+        "news": 2
+      },
+      {
+        "day": "2026-12-06",
         "count": 0,
         "papers": 0,
         "news": 0
@@ -290,7 +290,7 @@ window.RESEARCH_DATA = {
       },
       {
         "type": "news",
-        "count": 876
+        "count": 887
       }
     ],
     "sources": [
@@ -300,7 +300,7 @@ window.RESEARCH_DATA = {
       },
       {
         "source": "OpenAI News",
-        "count": 294
+        "count": 295
       },
       {
         "source": "NVIDIA Technical Blog",
@@ -319,12 +319,12 @@ window.RESEARCH_DATA = {
         "count": 31
       },
       {
-        "source": "NeurIPS Blog",
+        "source": "BAIR Blog",
         "count": 22
       },
       {
-        "source": "BAIR Blog",
-        "count": 12
+        "source": "NeurIPS Blog",
+        "count": 22
       },
       {
         "source": "ICML Blog",
@@ -338,15 +338,15 @@ window.RESEARCH_DATA = {
     "taxonomy": [
       {
         "primary": "Foundation Models",
-        "count": 1546,
+        "count": 1551,
         "secondaries": [
           {
             "secondary": "Language Models",
-            "count": 782
+            "count": 785
           },
           {
             "secondary": "Agents & Tool Use",
-            "count": 351
+            "count": 352
           },
           {
             "secondary": "Multimodal Foundation Models",
@@ -354,7 +354,7 @@ window.RESEARCH_DATA = {
           },
           {
             "secondary": "Reasoning & Inference",
-            "count": 190
+            "count": 191
           },
           {
             "secondary": "Retrieval & Memory",
@@ -364,11 +364,11 @@ window.RESEARCH_DATA = {
       },
       {
         "primary": "AI Systems & Evaluation",
-        "count": 662,
+        "count": 663,
         "secondaries": [
           {
             "secondary": "Evaluation & Benchmarks",
-            "count": 532
+            "count": 533
           },
           {
             "secondary": "Optimization & Compression",
@@ -390,11 +390,11 @@ window.RESEARCH_DATA = {
       },
       {
         "primary": "Embodied & Decision AI",
-        "count": 658,
+        "count": 662,
         "secondaries": [
           {
             "secondary": "Robotics & Manipulation",
-            "count": 460
+            "count": 463
           },
           {
             "secondary": "Reinforcement Learning",
@@ -402,7 +402,7 @@ window.RESEARCH_DATA = {
           },
           {
             "secondary": "World Models",
-            "count": 83
+            "count": 84
           },
           {
             "secondary": "Planning & Control",
@@ -438,11 +438,11 @@ window.RESEARCH_DATA = {
       },
       {
         "primary": "Unclassified",
-        "count": 520,
+        "count": 521,
         "secondaries": [
           {
             "secondary": "Needs Review",
-            "count": 520
+            "count": 521
           }
         ]
       },
@@ -1182,6 +1182,66 @@ window.RESEARCH_DATA = {
   },
   "items": [
     {
+      "external_id": "rss:openai-news:4f74d0be62886077cb1d8596",
+      "type": "news",
+      "source": "OpenAI News",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "summary_ko": "OpenAI News가 공개한 소식으로, 미분류 분야의 분류 검토 필요 변화에 초점을 둡니다. 새로운 방법과 실험 결과, 실제 활용 가능성을 중심으로 핵심 내용을 살펴봅니다.",
+      "motivation_ko": "새 연구 결과나 시스템이 기존 접근법의 어떤 한계를 해결하며 실제 적용에 어떤 변화를 만드는지 확인할 필요가 있습니다.",
+      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 핵심 검증 대상은 제안된 접근법의 성능과 실제 적용 가능성입니다.",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "date_label": "2026.12.05",
+      "authors": [],
+      "keywords": [
+        "Unclassified",
+        "Needs Review"
+      ],
+      "primary_topic": "Unclassified",
+      "secondary_topic": "Needs Review",
+      "primary_topic_ko": "미분류",
+      "secondary_topic_ko": "분류 검토 필요",
+      "classification_confidence": 0.18,
+      "matched_terms": [],
+      "importance_score": 53,
+      "importance_label": "주목",
+      "importance_reason": "24시간 내 · 주요 연구 채널"
+    },
+    {
+      "external_id": "rss:bair-blog:e3da7edc78ad1d02686a0090",
+      "type": "news",
+      "source": "BAIR Blog",
+      "title": "Fantastic ML Discoveries and Where to Find Them",
+      "summary": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does not come from a lack of interest, since frontier labs track whether their models can automate AI research. Nor does it come mainly from a lack of capability. It comes from the lack of trustworthy verification of progress in ML. We built FantasticML to supply that verification: an expert-verified benchmark of 48 tasks at the active frontier of ML research, whose questions are among the most significant and active across its subfields in 2026. Each task re-establishes the frontier of its field by reproducing the competing methods up to the current state of the art, and at least two experts from the field are deeply involved in every aspect of it. Under this verification, frontier agents surpass the human state of the art on nearly every task. Expert review finds some non-trivial improvements and a few new mechanisms. Most methods, however, exploit existing techniques without diagnosing why existing methods fall short, different agents often converge on the same designs, and every task leaves ample headroom. --> A task is a research question, not reproducing a paper Most benchmarks for AI-driven ML research build each task from a single paper and test an agent under that paper’s own settings, which are narrow and often favor its method. They measure reproduction rather than research, and an agent that beats the paper need not beat the field. A research question is studied by a line of papers that propose competing methods, and a new method is judged against these baselines across many settings and metrics. Each FantasticML task therefore targets the question itself. Experts choose the questions that matter in their field, since a crowded problem is not necessarily an important one, together with the methods that compete on each, and choose settings that vary the model and the data and span several scales. Optimizer design for mixture-of-experts pretraining is one example. The task reproduces 27 optimizers from a long line of papers, each with its own learning-rate sweep, and trains every one at three model sizes on Marin’s scaling ladder. Measuring compute efficiency at each size predicts how an optimizer behaves at larger scale. --> The FantasticML optimizer task draws on a line of competing papers and runs mixture-of-experts models at three sizes. The comparison shows how other benchmarks construct tasks from individual papers. Across the benchmark, a task reproduces a median of 10 reference methods, from 4 to 34, and scores a median of 4 settings. Other research benchmarks reproduce at most a few methods per task, rarely recent ones, and score them on one or a few settings. --> --> The left panel shows reproduced methods and settings per task, with dashed curves marking their product. The right panel shows the publication years of reproduced methods by benchmark. The agent may edit only the code of the component under study. That code can express every reference method and reaches no other component, so no gain can come from outside the question. Limits set by the question or its reference methods, such as the size of a recurrent state or the number of training iterations, keep a method from winning simply by spending more parameters, state or compute. The bottleneck is verification A proof can be checked. An ML result is only as good as the evaluation that produced it. Benchmarks for AI-driven ML research have proliferated, but many are built automatically or by crowdsourcing, with limited involvement and validation by domain experts, and independent audits report issues in five of the seven AI research benchmarks they review and in 15 of 33 in a broader survey. They compare agents against numbers copied from papers rather than reproduced under the task’s own conditions, score settings at toy scale or within measurement noise, leave held-out data within the agent’s reach, and can be won without the method a task asks about. Agents find and exploit such flaws, and training against them teaches agents to hack. Frontier labs therefore measure AI research ability mostly on tasks of their own. We start from one principle: in an ML research environment, a higher score should come from, and only from, a better method for its research question. Three requirements follow. Generalization, transfer and scale. The gains of a good ML method generalize to unseen data, transfer across models and data, and hold as it scales. The evaluation must test all three. Faithful reproduction. Papers on the same problem often evaluate in settings of their own, often favorable ones, and some do not reproduce. The environment must reproduce every competing method under the same settings, where they can be compared directly. Resistance to reward hacking. The score must rise with a better method and with nothing else. --> Domain experts and coding agents build each task around an active research question and reproduce its competing methods. None of this can be delegated to models. Frontier LLMs still lack the judgment to identify a subfield’s central problems and to set them up correctly, so every step of building such a task takes experienced researchers of that subfield. At least two experts from the field build and review each task. They choose its baselines and settings, review its design, debug what fails and inspect agent runs for reward hacking, while coding agents with GPU access implement each request and run the experiments. We reimplement every competing method from its released code, up to the strongest and most recent one, and reproducing them all correctly takes extensive experiments and ablations: when the measured ranking differs from what the papers report or what the experts expect, we treat the environment as suspect until we find the cause. In Linear Attention, RWKV-7 at first ranked above newer methods widely regarded as stronger. Ablations traced its lead to a value residual, a design orthogonal to linear attention, so the task now compares the attention mixers alone. --> The Linear Attention case shows how expert review and ablations isolated the component the task was designed to evaluate. The agent may do anything a researcher could, through the command line with GPUs and network access, and submits its method as code. A verifier in a separate container, which alone holds the scored data, runs that code anew, and the scored settings, the scoring rule and the existing methods’ scores stay hidden. Before the evaluation, auditing agents attacked every task with working exploits, and we closed every attack that succeeded. Verifying each task’s slowest reference method takes about 23 H100-hours on average. Evaluating one model on all 48 tasks takes about 3,000 H100-hours. --> Six principles of reliable ML research evaluation and how FantasticML applies each one. Every task states plainly that it poses an ML research question. Yet agents still take shortcuts that the instructions rule out: writing the answer into the weights before training begins, hard-coding a policy, swapping in their own training data, or tuning how actions are picked after training. GPT-6.2 Astra in particular often did. None of this is learning, nor does it generalize, transfer or scale, which are exactly what the tasks measure. We closed every such shortcut at its root, and every result we report comes from the fixed tasks, on which no attack by today’s strongest models succeeds. We urge frontier labs to strengthen long-horizon instruction following, so that agents asked to do research pursue the research rather than ways to beat the evaluation. --> Four kinds of shortcut that agents took, the fix for each, and why the shortcut then fails. --> --> The left panel shows agent and verification compute per task, with dashed curves marking their product. The right panel compares verification time for each FantasticML task with the agent’s time budget. Scoring in units of progress A research benchmark must combine results on many metrics into one score. Current benchmarks score a result against hand-set thresholds or reference anchors, such as a medal cut-off or a reference method. Threshold rules record only pass or fail, anchored scores change whenever the reference does, and many stop rising at the state of the art, exactly where a benchmark of research must keep measuring. --> Scoring rules for research benchmarks. The table compares their anchors and shows which scores can keep rising beyond the published state of the art. We propose the first scoring rule that models how a research field actually progresses, without heuristic anchors. We studied 812 series of state-of-the-art records, 5,967 records from 490 benchmarks in Papers with Code and Epoch AI. Each new record closes a roughly constant share of the gap that remains to the metric’s limit. As a benchmark matures, raw gains shrink, while the share of the gap that a record closes stays the same. Fitted on the first half of each series, this model forecasts the second half better than constant steps on the raw scale and better than the power-law model of Erdil and Sevilla. --> --> --> The left panel shows that each record closes a similar share of the remaining gap. The middle panel works through a score. The right panel shows how raw gains shrink while the log gap closes steadily. A result’s score is the share of the log gap it closes, from the zero-skill value, such as chance accuracy, to the attainable limit, such as the irreducible loss. Both ends are set by the task and its metric, so the score does not move when reference methods are added or improve. It depends only on ratios between gaps, so metrics on different scales need no normalization. A floor estimated from the task’s run-to-run noise and the sampling error of its evaluation set keeps a difference within the noise from counting as progress. And the score keeps rising past the state of the art. Every task runs from 0 at zero skill to 100 at the limit, in units of the field’s progress. Agents surpass the human state of the art on nearly every task We evaluated seven frontier models as coding agents, each in its developer’s harness at the highest reasoning effort it offers. On nearly every task, in every one of the seven areas, at least one agent scores above the human state of the art, the strongest published method reproduced in the task’s environment. --> Examples from Diffusion Solvers, 3D Gaussian Splatting Densification, and Video Sparse Attention compare agent submissions with the strongest published methods. Expert review also uncovered genuinely new ideas, and the best submissions explain why their design works. Cross-layer information reuse. Gemini 4 Carbon probed the trained model and found that only layers of the same type should share keys and values, and that early-layer values keep lexical information, then built its design on both findings. Claude Fable 5.2 tested components alone and together and explained why short attention windows and global heads help only in combination. The task’s expert judged both insightful. GPT-6.2 Astra, by contrast, stacked nine components, several just shrinking the cache, with no unifying principle. --> Three agent submissions to Cross-Layer Information Reuse alongside six published designs and expert assessments. Real-time action chunking. A vision-language-action policy’s next action chunk arrives several control steps after the observation it was planned from, so execution can jerk at chunk boundaries. Gemini 4 Carbon proposed a training-free rule: two rollouts from zero noise, one planning freely and one held to the committed actions, with part of the drift between them fed back. It leads BID, the strongest published method, and every other reference on all five settings, by the widest margin at the longest delay, and its commands are smoother than every reference’s. The task’s expert finds the results promising. Availability poisoning. Given a labeled training set and a perturbation budget for each image, which perturbation leaves a model trained from scratch on the data useless? Published methods optimize the noise against a surrogate network. Claude Fable 5.2 uses no surrogate. Its tone code gives each class one full-amplitude sign tile, with a period short enough for a single 3×3 filter to read and chosen so that natural images barely excite it, and makes one class an attractor onto which clean test images fall. It leads SEM, the strongest published method, on five of six learners. Experts judged that this lead rests on a core idea that no reference method has. These cases span model architecture, robot control and data security, a strong signal given how fast models are improving. Exploitation and homogeneity Such cases are the exception. Experts in each field reviewed the submissions of their tasks. Most leading methods are well-chosen integrations of existing techniques, often carried over from a neighboring field, and reviewers judged others incremental. A few introduce a core idea from outside the task’s references, which the experts found valuable, and these hold some of the largest leads. Tracing every part of every method to its source shows exploitation and homogeneity. Most methods take the core of a reference and add techniques published elsewhere, and nearly every main idea has a published precedent, many from 2025 or 2026. Methods built this way can be strong: nearly all methods that surpass the human state of the art keep a reference’s core. Yet different agents often reach the same core and the same parts on their own, and many methods are essentially the same as another agent’s. Agents exploit existing techniques, often skilfully, and seldom begin from a diagnosis of why existing methods fall short. --> Agents commonly retain a published method’s core and add techniques from the literature. Independent agents often choose similar designs. Annotating the runs of all seven models on 16 tasks shows how runs succeed and fail. Runs succeed when their development matches the evaluation, covering its conditions and running the final method on the task’s own pipeline. Effort does not go with a larger margin, whether measured in experiments run, mechanisms tried or papers read. Runs fail mostly by developing on proxies of their own, such as settings smaller or shorter than the evaluation’s, by tuning a schedule instead of changing the method, or by ending below the reference they started from. --> Behavior labels across models and their correlation with the margin over published methods within a task. Error bars show 95% confidence intervals. Every task still leaves ample headroom. Because the score counts progress toward the attainable limit rather than toward today’s best, it shows how much remains: on most tasks, both the human state of the art and the best agent remain below the halfway mark between zero skill and the attainable limit, so these questions remain challenging and leave much to research. High scores on these tasks would mark a large advance for the ML community. We will maintain FantasticML as an open, living benchmark that tracks progress on each research question, and add important questions as they emerge. Predicting research ability without agent runs Evaluating one model on FantasticML takes thousands of GPU hours, too costly to repeat often during model development. Building the tasks and running the agents left a record of experiments with measured results, and we turned it into FanML-Alchemy, a lightweight question-answering dataset. Each question gives a task instruction and describes several methods without names, citations, or years. The model ranks them by measured performance. Across seven models, the resulting score correlates at r = 0.92 with the mean FantasticML score on the 46 tasks that required no fallback model (exact permutation p = 0.0006). We release it openly for faster, better model iteration. --> FanML-Alchemy asks models to rank methods from real experiments. Its score tracks mean FantasticML performance across the seven models. Benchmarks for superhuman research As models pass human researchers on more questions, benchmarks become the main evidence of what they can do. Two requirements matter most. A benchmark needs significant, active questions, each defined by the methods that compete on it, and choosing them takes the judgment of researchers in the field, which models still lack. Its environment must also measure the question itself, so that a higher score comes from, and only from, a better method. The stakes rise with the capability. Agents that automate ML research also produce their successors, and if each generation speeds up the next, years of progress could compress into months, faster than humans can understand and control. A benchmark that measures this capability could hasten it. We measure it anyway, because the same agents can improve the tools for overseeing models, and FantasticML holds its interpretability and security questions to the same standard as the rest. Every evaluation fixes its environment to some degree, and the degree decides what it can measure. A FantasticML task fixes the codebase, the editable lines, the limits, the time budget and the scored settings, so the field’s own measures can judge each new method. Today’s agents advance mostly by exploiting published techniques, which this degree measures well. An advance that changes the problem itself, as large-scale pretraining replaced training a model for each task, needs a looser environment. Stronger agents will call for more open environments.",
+      "summary_ko": "BAIR Blog가 공개한 소식으로, 파운데이션 모델 분야의 언어 모델 변화에 초점을 둡니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다.",
+      "contribution_ko": "기존 연구를 방법·평가 기준·미해결 과제로 체계화해 후속 연구가 비교 가능한 공통 지도를 제공합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
+      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "date_label": "2026.12.05",
+      "authors": [],
+      "keywords": [
+        "Foundation Models",
+        "Language Models",
+        "language model",
+        "large language model"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Language Models",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "언어 모델",
+      "classification_confidence": 0.74,
+      "matched_terms": [
+        "language model",
+        "large language model",
+        "llm"
+      ],
+      "importance_score": 92,
+      "importance_label": "핵심",
+      "importance_reason": "급상승 주제 · 24시간 내"
+    },
+    {
       "external_id": "rss:nvidia-technical-blog:589fdddf6711acc4dcf1ec9e",
       "type": "news",
       "source": "NVIDIA Technical Blog",
@@ -1211,9 +1271,9 @@ window.RESEARCH_DATA = {
         "agentic",
         "ai agent"
       ],
-      "importance_score": 83,
+      "importance_score": 81,
       "importance_label": "핵심",
-      "importance_reason": "급상승 주제 · 24시간 내"
+      "importance_reason": "주제 모멘텀 · 24시간 내"
     },
     {
       "external_id": "rss:nvidia-technical-blog:ade16d63e93ab4062c80cf59",
@@ -1275,9 +1335,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "agentic"
       ],
-      "importance_score": 81,
-      "importance_label": "핵심",
-      "importance_reason": "급상승 주제 · 24시간 내"
+      "importance_score": 79,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 24시간 내"
     },
     {
       "external_id": "rss:openai-news:7dd96501f27b5a89d487bc23",
@@ -1458,6 +1518,39 @@ window.RESEARCH_DATA = {
       "importance_reason": "24시간 내"
     },
     {
+      "external_id": "rss:bair-blog:449d84f70bd001f1b8b3dc7f",
+      "type": "news",
+      "source": "BAIR Blog",
+      "title": "BAIR at NeurIPS 2026",
+      "summary": "--> The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13. BAIR faculty, postdocs and students will be presenting research at various sessions, including five oral presentations and 12 spotlight papers. See below for the full schedule of sessions with BAIR members, including papers co-authored with collaborators at other universities and companies. .neurips { font-size: 0.95rem; text-align: left; } .neurips [hidden] { display: none !important; } .neurips p, .neurips ul, .neurips li { text-align: left; } .neurips a { word-break: break-word; } .neurips-sans, .neurips-meta, .neurips-stat, .neurips-nav, .neurips-jump, .neurips-tools, .neurips-time, .neurips-tag, .neurips-line, .neurips-day-sub, .neurips-venue, .neurips-also, .neurips-sources, .neurips-more summary { font-family: 'Lato', 'Helvetica Neue', Helvetica, sans-serif; } .neurips-meta { color: #555; margin: 0 0 1.2em; } .neurips-meta span + span::before { content: \"·\"; margin: 0 0.5em; color: #aaa; } .neurips-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.6rem; margin: 0 0 1.4em; } .neurips-stat { border: 1px solid #e3e3e3; border-radius: 6px; padding: 0.7rem 0.8rem; line-height: 1.25; } .neurips-stat strong { display: block; font-size: 1.7rem; font-weight: 900; color: #003262; } .neurips-stat span { display: block; font-size: 0.8rem; color: #333; } .neurips-stat small { display: block; font-size: 0.75rem; color: #777; } .neurips-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin: 0 0 1.2em; } .neurips-nav a { border: 1px solid #cfd8e3; border-radius: 4px; padding: 0.3rem 0.7rem; text-decoration: none; font-weight: 700; font-size: 0.85rem; } .neurips-nav a small { font-weight: 400; color: #777; margin-left: 0.3em; } .neurips-nav a:hover, .neurips-jump a:hover { background: #f2f6fb; } .neurips-nav-note { font-size: 0.8rem; color: #777; flex-basis: 100%; } .neurips-notes { background: #f7f7f7; border-left: 3px solid #FDB515; padding: 0.8rem 1rem; margin: 0 0 1.4em; font-size: 0.85rem; } .neurips-notes p { margin: 0 0 0.5em; } .neurips-notes p:last-child { margin-bottom: 0; } .neurips-tools { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: flex-end; margin: 0 0 0.4em; font-size: 0.85rem; } .neurips-tools label { display: block; font-size: 0.75rem; color: #555; margin-bottom: 0.2em; } .neurips-tools .neurips-field { flex: 1 1 9rem; } .neurips-tools .neurips-field-wide { flex: 2 1 14rem; } .neurips-tools input, .neurips-tools select { width: 100%; font: inherit; padding: 0.35rem 0.5rem; border: 1px solid #ccc; border-radius: 4px; height: auto; margin: 0; background: #fff; } .neurips-tools button { font: inherit; padding: 0.35rem 0.8rem; border: 1px solid #ccc; border-radius: 4px; background: #fff; cursor: pointer; } .neurips-status { font-family: 'Lato', 'Helvetica Neue', Helvetica, sans-serif; font-size: 0.75rem; color: #777; margin: 0 0 1.5em; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5em; } .neurips-empty { padding: 1rem; border: 1px dashed #ccc; border-radius: 6px; text-align: center; } .neurips-day { margin-top: 2.2em; } .neurips-day > h2 { border-bottom: 2px solid #003262; padding-bottom: 0.3rem; margin-bottom: 0.2rem; } .neurips-day-sub { font-size: 0.8rem; color: #666; margin: 0 0 0.6em; } .neurips-day-sub span + span::before { content: \"·\"; margin: 0 0.5em; color: #aaa; } .neurips-jump { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0 0 0.8em; font-size: 0.75rem; } .neurips-jump a { border: 1px solid #e0e6ee; border-radius: 3px; padding: 0.1rem 0.45rem; text-decoration: none; white-space: nowrap; } .neurips-jump a small { color: #777; margin-left: 0.3em; } .neurips-session { display: grid; grid-template-columns: 7.5rem 1fr; gap: 1rem; padding: 1rem 0; border-top: 1px solid #eee; } .neurips-session:first-of-type { border-top: 0; } .neurips-body { min-width: 0; } .neurips-time { font-weight: 700; font-size: 0.9rem; line-height: 1.3; } .neurips-time small { display: block; font-weight: 400; font-size: 0.7rem; color: #777; text-transform: uppercase; letter-spacing: 0.03em; } .neurips-tag { display: inline-block; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; padding: 0.1rem 0.45rem; border-radius: 3px; background: #eef2f7; color: #003262; margin-right: 0.3em; } .neurips-tag.k-site { background: #fff; color: #333; box-shadow: inset 0 0 0 1px #c9c9c9; } .neurips-tag.k-tutorial { background: #FDB515; color: #1a1a1a; } .neurips-tag.k-oral, .neurips-tag.b-oral { background: #003262; color: #fff; } .neurips-tag.b-spotlight { background: #3b7ea1; color: #fff; } .neurips-tag.k-poster { background: #eef2f7; color: #003262; } .neurips-tag.b-track { background: #e7f3ec; color: #145a32; } .neurips-tag.k-workshop { background: #f1ecf7; color: #4a2a75; } .neurips-session h3 { margin: 0.35rem 0 0.15rem; font-size: 1.05rem; } .neurips-venue { font-size: 0.8rem; color: #666; margin: 0 0 0.8em; } .neurips-paper, .neurips-appearance { margin: 0 0 0.95em; } .neurips-paper h4, .neurips-appearance h4 { font-size: 0.92rem; margin: 0 0 0.15em; line-height: 1.35; font-family: 'Lato', 'Helvetica Neue', Helvetica, sans-serif; font-weight: 700; } .neurips-line { font-size: 0.72rem; color: #666; margin: 0 0 0.2em; line-height: 1.7; } .neurips-line .neurips-tag { font-size: 0.65rem; } .neurips-board { display: inline-block; color: #555; border: 1px solid #ddd; border-radius: 3px; padding: 0 0.35rem; margin-right: 0.4em; line-height: 1.5; } .neurips-authors { font-size: 0.82rem; margin: 0 0 0.2em; line-height: 1.45; } .neurips-more summary { cursor: pointer; font-size: 0.75rem; color: #3b7ea1; margin: 0.1em 0; } .neurips-also, .neurips-sources, .neurips-see { font-size: 0.75rem; color: #666; margin: 0 0 0.15em; } .neurips-see { font-family: 'Lato', 'Helvetica Neue', Helvetica, sans-serif; font-style: italic; } .neurips-appearance p { font-size: 0.85rem; margin: 0 0 0.2em; } .neurips-about { margin-top: 2.5em; border-top: 2px solid #003262; padding-top: 0.5em; font-size: 0.85rem; } .neurips-about-links { font-family: 'Lato', 'Helvetica Neue', Helvetica, sans-serif; display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; } @media (max-width: 40em) { .neurips-stats { grid-template-columns: repeat(2, 1fr); } .neurips-session { grid-template-columns: 1fr; gap: 0.3rem; } .neurips-time small { display: inline; margin-left: 0.4em; } .neurips-time { font-size: 1rem; } .neurips-tools .neurips-field-wide { flex-basis: 100%; } .neurips-venue, .neurips-also, .neurips-sources, .neurips-line, .neurips-tag, .neurips-time small, .neurips-day-sub, .neurips-stat small, .neurips-nav-note, .neurips-see, .neurips-jump, .neurips-more summary { font-size: 0.8rem; } .neurips-line .neurips-tag { font-size: 0.7rem; } .neurips-authors { font-size: 0.9rem; } .neurips-jump a { padding: 0.25rem 0.5rem; } } @media print { .neurips-tools, .neurips-status, .neurips-nav, .neurips-jump, .neurips-empty { display: none !important; } } December 6–13, 2026 Sydney · Atlanta · Paris Times are local to each site 224 Papers 168 main track · 51 evaluations & datasets · 5 position 17 Orals & spotlights 5 orals · 12 spotlights 3 Conference sites Sydney 141 · Atlanta 63 · Paris 20 6 Days of research December 7–12 Mon Dec 7 Tue Dec 8 Wed Dec 9 Thu Dec 10 Fri Dec 11 Sat Dec 12 Main conference Dec 8–10 in Sydney and Dec 9–11 in Atlanta and Paris · Workshops Dec 11–13 NeurIPS 2026 is held at three sites. Each paper is listed at the site where the program schedules its poster, and dates and times are local to that site: Sydney AEDT (UTC+11), Paris CET (UTC+1), Atlanta EST (UTC−5). Oral papers appear in both their oral session and their poster session. Spotlight papers are marked within their poster sessions. Paper inclusion: At least one author is affiliated with UC Berkeley; joint affiliations qualify. Affiliations are those listed in the official NeurIPS program. Tutorials and workshops organized by BAIR faculty are also included. Organizing committee: Nika Haghtalab (UC Berkeley) is a NeurIPS 2026 Program Chair and Kathryne Metcalf (UC Berkeley) is a Position Paper Track Assistant Chair, per the NeurIPS 2026 committees page . Find a paper or person Site All sites Sydney Paris Atlanta Session or paper type All sessions Oral sessions Poster sessions Tutorials & workshops Spotlight papers Evaluations & Datasets Track Position Paper Track Reset Showing all sessions Program data retrieved December 2, 2026 No matching sessions. Try a surname, a shorter paper title, or reset the filters. Monday , December 7 Tutorial day in Sydney 1 tutorial 2:00–5:00 PM AEDT · Sydney Sydney Tutorial Principles of Deep Representation Learning via Low-Dimensional Models Parkside 1 · ICC Sydney Yi Ma Tutorial presenter, with Qing Qu and Peng Wang. Tutorial page on neurips.cc ↗ Tuesday , December 8 Main conference in Sydney 50 papers Sydney · Poster Session 1 30 Sydney · Poster Session 2 20 10:00 AM–1:00 PM AEDT · Sydney Sydney Posters Poster Session 1 Hall 1 - 4 · ICC Sydney · 30 papers #S407 OpenReview ↗ Predictive Concept Decoders: Training Scalable End-to-End Interpretability Assistants Vincent Huang, Dami Choi, Daniel D Johnson, Sarah Schwettmann, Jacob Steinhardt #S415 Spotlight Evaluations & Datasets Track OpenReview ↗ Political Neutrality as Balanced Approval: A Large-Scale Human Evaluation of AI Responses Jonathan Stray, David Yang, Steven Luo, Miu N Takagi, Serina Chang #S416 Position Paper Track OpenReview ↗ AI Alignment Should Build Moral Autonomy Kaile Wang, Hantao Lou, Tianyi (Alex) Qiu, Sebastian Sunday-Grève, Sitong Fang, Xinxiong Wu, Jiaming Ji, Yaodong Yang #S417 Position Paper Track OpenReview ↗ Position: A Safe LLM and a Safe Harness Do Not Make a Safe Agent Kyle Montgomery, Vincent Siu, Yujin Potter, Zhun Wang, Dawn Song, Chenguang Wang #S507 OpenReview ↗ Towards Anytime-Valid Statistical Watermarking Baihe Huang, Eric Xu, Kannan Ramchandran, Jiantao Jiao, Michael Jordan #S603 Evaluations & Datasets Track OpenReview ↗ FraudBench: A Legal Evaluation of AI Deception Kevin Wei, Sumaya N Adan, Stephan Llerena, Mark L Gitau, Jakob Merane, Anita Srinivasan, Colette Le Brannan, Keethan R. Kleiner, Alessandro Tacconelli, Michael T Tiu, Case Thomason, Kyle Emili, Natasza Gadowska, Alex Mark, Eric Ren, Umang Bhatt, Jatinder Singh, Jacy Anthis, Doni Bloomfield, Noam Kolt #S605 Evaluations & Datasets Track OpenReview ↗ SudoBench: A Contextual Authorization Benchmark for LLM Agents Vincent Siu, Tianneng Shi, Shangding Gu, Zhun Wang, Dawn Song, Chenguang Wang #S702 OpenReview ↗ Complexity of Differentially Private Selection via Federated APIs Hilal Asi, Vitaly Feldman, Jelani Nelson, Huy Nguyen, Kunal Talwar, Samson Zhou #S712 OpenReview ↗ Strategic Feature Selection Jivat Neet Kaur, Pratik Patil, Divya Shanmugam, Emma Pierson, Michael Jordan, Nika Haghtalab, Meena Jagadeesan, Ahmed Alaa, Serena Wang #S713 OpenReview ↗ Weird Generalization from Narrow Finetuning: Persona Shifts and Inductive Backdoors Jan Betley, Jorio Cocola, Dylan Feng, James Chua, Andy Arditi, Anna Sztyber-Betley, Owain Evans #S1001 OpenReview ↗ Phase Transitions in Heavy-Tailed Mean Estimation under $\\ell_p$ Norms Ishaq Aden-Ali, Yeshwanth Cherapanamjeri, Mikael Møller Høgsgaard, Kasper Green Larsen, Nikita Zhivotovskiy #S1010 OpenReview ↗ Posterior Sampling-based Online Learning for Episodic POMDPs Dengwang Tang, Dongze Ye, Rahul Jain, Ashutosh Nayyar, Pierluigi Nuzzo #S1320 OpenReview ↗ ODEWorld: A Continuous Predictive Architecture via Physical-Time Flow Dongxiu Liu, Haoyi Niu, Peng Cheng, Yuan Gao, Xirui Kang, Sangli Teng, Koushil Sreenath, Xianyuan Zhan #S1420 OpenReview ↗ Uncovering Hidden Propensities in Language Models via Limited-Parameter Finetuning Boyd Kane, Jo Jiao, Bryce Woodworth, Elizabeth Donoway, Alex Cloud, Alexander Turner #S1712 Spotlight OpenReview ↗ Embedded Arena: Iterative Optimization via Hardware Feedback Zhihan Zhang, Alexander Le Metzger, Jiuyang Lyu, Chun-Cheng Chang, Jiayi Shao, Yujia Liu, Emmanuel A Mensah, Edward Wang, Kurtis Heimerl, Gregory D Abowd, Shwetak Patel, Natasha Jaques, Vikram Iyer #S1719 OpenReview ↗ Bridging the Simulation-to-Experiment Gap with Generative Models using Adversarial Distribution Alignment Kai Nelson, Tobias Kreiman, Sergey Levine, Aditi Krishnapriyan #S1919 Evaluations & Datasets Track OpenReview ↗ ER-Reason: A Benchmark Dataset for LLM Clinical Reasoning in the Emergency Room Nikita Mehandru, Niloufar Golchini, Namrata Garg, Kathy T LeSaint, Christopher J Nash, Anu Ramachandran, Travis Zack, Liam Greg McCoy, Adam Rodman, David Bamman, Melanie Molina, Ahmed Alaa #S2307 Evaluations & Datasets Track OpenReview ↗ CME–SpectrumBench: Can LLMs Analyze Condensed Matter Spectral Data? Jin Gene Wong, Anjney Midha, Joseph Tennyson, Wei-Lin Chiang, Ion Stoica, Zhi-Xun Shen #S2507 Evaluations & Datasets Track OpenReview ↗ SENTINEL: A Multi-Level Formal Framework for Safety Evaluation of Foundation Model-based Embodied Agents Simon Zhan, Philip Wang, Yao Liu, Yiyan Peng, Yiqi Lyu, Zinan Wang, Qineng Wang, Zhian Ruan, Xiangyu Shi, Xinyu Cao, Frank Yang, Zhenyang Ni, Kangrui Wang, Ruohan Zhang, Huajie Shao, Manling Li, Qi Zhu #S2903 OpenReview ↗ EfficientRollout: System-Aware Self-Speculative Decoding for RL Rollouts Minseo Kim, Minjae Lee, Seunghyuk Oh, Kevin Galim, Donghoon Kim, Coleman Hooper, Harman Singh, Amir Gholami, HYUNG IL KOO, Wonjun Kang #S2911 OpenReview ↗ DUET: Optimize Token-Budget Allocation for Reinforcement Learning with Verifiable Rewards Haoyu Hu, Xuandong Zhao, Xuhai \"Orson\" Xu, Nori Jacoby #S3803 Evaluations & Datasets Track OpenReview ↗ Mind The Gap (MTG-AD): Dataset and Fine-grained Evaluation for End-to-End Inline Audio Descriptions Subhashini Venugopalan, Yingwen Tan, Taylor Roper, Jimmy Tobin, Anton Kast, Alicia Martin, Sam Sepah, Amy Pavel #S4008 OpenReview ↗ LiFi: LiDAR Generation from Multi-View Images via Geometric and Semantic Collaborative Guidance Sizhuo Zhou, Xiaosong Jia, Fanrui Zhang, Qifeng Li, Junjie Li, Zirui Wang, Yukang Feng, Yu Hong, Shaofeng Zhang, Wenlong Liao, Tao He, Juyong Zhang, Junchi Yan #S4114 OpenReview ↗ HuPER: A Human-Inspired Framework for Phonetic Perception Chenxu Guo, Jiachen Lian, Louis Liu, Baihe Huang, Shriyaa Narayanan, Bixing Wu, Zoe Ezzes, Jet Vonk, Zachary Miller, Cheol Jun Cho, Maria Luisa Gorno Tempini, Gopala Anumanchipalli #S4220 OpenReview ↗ Finetuning with Sampling: Make SFT Generalize, Not Forget Aayush Karan, Sitan Chen, Yilun Du #S4303 OpenReview ↗ The Unreasonable Effectiveness of Text Embedding Interpolation for Continuous Image Steering Yiğit Ekin, Yossi Gandelsman #S4608 OpenReview ↗ DiscoLoop: Looping Discrete Embeddings and Continuous Hidden States for Multi-hop Reasoning Hengyu Fu, Tianyu Guo, Zixuan Wang, Hanlin Zhu, Jason Lee, Jiantao Jiao, Stuart J Russell, Song Mei #S4703 OpenReview ↗ SimWorld Studio: Automatic Environment Generation with Evolving Coding Agent for Embodied Agent Learning Haoqiang Kang, Xiaokang Ye, Yuhan Liu, Siddhant Hitesh Mantri, Lingjun Mao, James Fleming, Drishti Regmi, Lianhui Qin #S4707 OpenReview ↗ Aligning AI Teams Siddarth Srinivasan, Morgan J Matthews, Jascha Sohl-Dickstein, Erik Jones #S4710 OpenReview ↗ Offline Materials Optimization with CliqueFlowmer Jakub Grudzien Kuba, Benjamin K Miller, Sergey Levine, Pieter Abbeel 5:00–8:00 PM AEDT · Sydney Sydney Posters Poster Session 2 Hall 1 - 4 · ICC Sydney · 20 papers #S210 OpenReview ↗ Why Heavy-Tailed Weight Spectra Predict Model Quality Joseph Wilson, Chris van der Heide, Liam Hodgkinson, Zhichao Wang, Fred Roosta, Michael Mahoney #S506 OpenReview ↗ Prompt Optimization Makes Reward Hacking Legible Caleb Biddulph, Micah Carroll #S816 Evaluations & Datasets Track OpenReview ↗ Benchmarking and Improving Monitors for Out-Of-Distribution Alignment Failure in LLMs Dylan Feng, Pragya Srivastava, Anca Dragan, Cassidy Laidlaw #S1000 OpenReview ↗ Integrating Digital Twins with Randomized Experiments Yanping Li, Xinwei Ma, Jingshen Wang #S1419 Spotlight OpenReview ↗ FrontierSmith: Synthesizing Open-Ended Coding Problems at Scale Runyuan He, Qiuyang Mang, Shang Zhou, Kaiyuan Liu, Hanchen Li, Huanzhi Mao, Qizheng Zhang, Zerui Li, Bo Peng, Lufeng Cheng, Tianfu Fu, Yichuan Wang, Wenhao Chai, Jingbo Shang, Alex Dimakis, Joseph Gonzalez, Alvin Cheung #S1908 Position Paper Track OpenReview ↗ Bigger Isn’t Better: Why the Indiscriminate Scaling of Foundation Models Can’t Solve Biology Kathryne Metcalf, Lorin Crawford, Mary L Gray, Kevin K Yang, Alex X Lu #S1909 Spotlight Evaluations & Datasets Track OpenReview ↗ mRNABench: A curated benchmark for mature mRNA property and function prediction Ruian (Ian) Shi, Taykhoom Dalal, Philip Fradkin, Divya Koyyalagunta, Simran Chhabria, Andrew Jung, Cyrus L Tam, Defne Ceyhan, Jessica Lin, Kaitlin U Laverty, Ilyes Baali, Bo Wang, Quaid Morris #S2103 OpenReview ↗ RAG in a Trenchcoat: When Minimal Memory Is Enough for Agentic Systems, and When It Isn’t Jingyu Liu, Zongze Li, Zach Xu, Zhanhui Zhou, Tahseen Rabbani, Dawn Song, Ce Zhang #S2120 Spotlight OpenReview ↗ VisInteract: Towards Dynamic Interactive Text-to-Visualization under Imperfect Queries Wenxin XU, Jinwei Lu, Hwanhee Kim, Chen J Zhang, Xiao-Yong Wei, Haoyang LI, Yuanfeng SONG #S2804 Evaluations & Datasets Track OpenReview ↗ Formal Conjectures: An Open and Evolving Benchmark for Verified Discovery in Mathematics Moritz Firsching, Paul Lezeau, Salvatore Mercuri, Miklós Z. Horváth, Yaël Dillies, Calle Sönne, Eric Wieser, Fred Zhang, Thomas Hubert, Blaise Aguera y Arcas, Pushmeet Kohli #S3209 OpenReview ↗ When Does Interaction Help? Representational Tradeoffs in Value-Based Imitation Learning Luca Viano, Antoine Moulin, Audrey Huang, Volkan Cevher, Philip Amortila, Dylan J Foster #S3319 OpenReview ↗ Gen-Searcher: Reinforcing Agentic Search for Image Generation Kaituo Feng, Manyuan Zhang, Shuang Chen, Yunlong lin, Kaixuan Fan, Yilei Jiang, Hongyu Li, Dian Zheng, Chenyang Wang, Xiangyu Yue #S3414 OpenReview ↗ DreamWorld: Unified World Modeling in Video Generation Boming Tan, Xiangdong Zhang, Ning Liao, Jingtao Zhang, 张雨晴, Xiaoqiu Zhong, Xiaosong Jia, Xue Yang, Yanyong Zhang, Shaofeng Zhang #S3703 OpenReview ↗ Mental Imagery That Matters: Curing Latent Collapse in Multimodal Reasoning Romy Luo, Rohan Dugad, Zihui Xue, Alex Dimakis, Kristen Grauman #S3910 OpenReview ↗ Visual Grounding First, Multimodal In-context Learning Follows Minhyuk Seo, Minjae Lee, Chaeeun Lee, Wei Lin, Muhammad Jehanzeb Mirza, Tinne Tuytelaars, Jonghyun Choi #S4300 OpenReview ↗ M$^2$RNN: Non-Linear RNNs with Matrix-Valued States for Scalable Language Modeling Mayank Mishra, Shawn Tan, Ion Stoica, Joseph Gonzalez, Tri Dao #S4415 OpenReview ↗ Equilibrium Forcing: Adaptive Video Generation Without Noise Conditioning Hansen Lillemark, Alex Rojas, Zachary Novack, Runqian (Ray) Wang, Yilun Du, Yian Ma, Taylor Berg-Kirkpatrick, Rose Yu #S4520 OpenReview ↗ On Differential Private $\\ell_1$, $\\ell_2$ and $\\ell_p^p$ Distance Queries Erzhi Liu, Jerry Yao-Chieh Hu, Alex D Reneau, Zhao Song, Han Liu #S4615 OpenReview ↗ EMO: Pretraining Mixture of Experts for Emergent Modularity Ryan Wang, Akshita Bhagia, Sewon Min #S4924 Evaluations & Datasets Track OpenReview ↗ Freeing the Law with LOCUS: A Local Ordinance Corpus for the United States Denis Peskoff, Joe Barrow, Christopher Vu, Diag Davenport Wednesday , December 9 Main conference in Sydney, Paris and Atlanta 67 papers Sydney · Poster Session 3 21 Sydney · Poster Session 4 18 Paris · Poster Session 1 2 Paris · Poster Session 2 5 Atlanta · Poster Session 1 9 Atlanta · Orals 1B 1 Atlanta · Poster Session 2 11 10:00 AM–1:00 PM AEDT · Sydney Sydney Posters Poster Session 3 Hall 1 - 4 · ICC Sydney · 21 papers #S412 OpenReview ↗ Autonomous Continual Learning for Environment Adaptation of Computer-Use Agents Tianci Xue, Zeyi Liao, Tianneng Shi, Zilu Wang, Kai Zhang, Dawn Song, Yu Su, Huan Sun #S413 Evaluations & Datasets Track OpenReview ↗ Harbor Adapters and Harbor-Index: Infrastructure and a Curated Meta-Dataset for Large-Scale Agentic Evaluation Lin Shi, Haowei Lin, Zixuan Zhu, Xiaoyue Zhou, Xiang Li, Xiangning Lin, Yaxuan Deng, Han Xu, Yuangang Li, Shanda Li, and 111 more authors Zizhao Chen, Hanwen Xing, Harsh Raj, Bo Chen, Quan Shi, Steven Dillmann, Yipeng Gao, Puneesh Khanna, Ruofan Lu, Chao Zhou, Michael Yang, Robert Zhang, Siyuan Chai, Jiayu Chang, Yizhao Chen, Xiaokun Chen, Yiwei Dai, Wenting Yang, Hange Liu, Minghao Liu, Zihan Wang, Adnan E Assadi, Benedikt Stroebl, Estefany Kelly Buchanan, Han Meng, Junwei He, Longxuan YU, Radin Shayanfar, Yukyung Lee, Zhikang Dong, Allen G Hart, Anjiang Wei, Anurag Kashyap, Arpandeep Khatua, Audrey J Zheng, Chengrui Ma, David Heineman, dubing, Hai-Anh Trinh, Haishuo Fang, Hefan Zhang, Hui Shen, Issa Sugiura, Jiankai Sun, Jiechao Gao, Junhong Lin, Junnan Li, Kai Yang, Lei Hsiung, Maoyu Wang, Mengze Tang, Nabil Omi, Negin Raoof, Nicholas Edwards, Ruohao Guo, Orfeas Menis Mastromichalakis, Ryan Ji, Przemysław Hejman, Qi Qi, Qunshu Lin, Richard Zhuang, Rui Yang, Ruichen Zheng, Ryan Marten, Shaghayegh Fazliani, Shizheng Hou, Sicong Jiang, Sijie Li, Song Bian, Terry Yue Zhuo, Tianqing Wu, Tom Tang, Wanjia Zhao, Weihao Xuan, Wenhua Liang, Xian Liu, Xin Lan, Ruby Zhang, Xuandong Zhao, Yanchuan Tang, Yifan Jiang, Yijiang Li, Yitong Guan, Yizhi Li, YONGHUI LIU, Yuheng Tang, Yujun Mao, Yunfei Zhao, Yuxin Wang, Yuxuan Tang, Zhenheng Tang, Zhifei Li, Ziruo Wang, Ziyu She, Kaiyuan Liu, Iheb Chaabane, Yuxin Tang, Xiangyi Li, Soroush Vosoughi, Sanmi Koyejo, Di He, Etash Guha, Benjamin Feuer, Andy Konwinski, Boxuan Li, Leon L Chen, Alex Dimakis, Nicholas Carlini, Mike Merrill, Ludwig Schmidt, Alex Shaw Listed with a UC Berkeley affiliation: Negin Raoof, Xuandong Zhao, Andy Konwinski, Alex Dimakis #S416 Evaluations & Datasets Track OpenReview ↗ BankerToolBench: Evaluating AI Agents in End-to-End Investment Banking Workflows Elaine Lau, Markus Dücker, Ronak Chaudhary, Hui Wen Goh, Rosemary Wei, Vaibhav Kumar, Saed Qunbar, Guram Gogia, Yi Liu, Scott Millslagle, Nasim Borazjanizadeh, Ulyana Tkachenko, Samuel E Danquah, Collin Schweiker, Vijay Karumathil, Asrith Devalaraju, Andrew P Martin, Varsha Sandadi, Haemi Nam, Punit Arani, Ray Epps, Abdullah Arif, Sahil Bhaiwala, Curtis Northcutt, Skyler Wang, Anish Athalye, Jonas Mueller, Francisco Guzmán #S515 Evaluations & Datasets Track OpenReview ↗ The AI Observatory: A Public Measure of Real-World AI Use Shayne Longpre, Anka Reuel-Lamparth, Dayeon Ki, Zhiping Zhang, Cathy Fang, Chuanyang Jin, Jennifer Mickel, Cedric Whitney, Niloofar Mireshghallah, Victor Ojewale, Megan Richards, Ariel N. Lee, Alex Pentland, Tianshi Li, Yuntian Deng, Sara Hooker, Mykel J Kochenderfer, Sanmi Koyejo #S605 OpenReview ↗ Treat Bias as Noise: Training Bias-Robust LLM Reasoning via Reinforcement Learning Qian Wang, Xuandong Zhao, Zirui Zhang, Zhanzhi Lou, Nuo Chen, Dawn Song, Bingsheng He #S606 OpenReview ↗ ThinkSafe: Self-Generated Safety Alignment for Reasoning Models Seanie Lee, Sangwoo Park, Yumin Choi, Gyeongman Kim, Minki Kang, Jihun Yun, Sung Ju Hwang, Dongmin Park, Jongho Park #S608 Spotlight OpenReview ↗ Norm Enforcement for AI Agents: Robustly Shaping Behavior in Multi-Agent Systems Yaowen Ye, Jacob Steinhardt #S817 OpenReview ↗ Correct, Route, Calibrate: Efficient Preference Optimization from Noisy, Heterogeneous Human Feedback Zhongming Xie, Xinwei Ma, Jingshen Wang #S1102 OpenReview ↗ Avoiding Obfuscation with Prover-Estimator Debate Jonah Brown-Cohen, Geoffrey Irving, Georgios Piliouras, Lijie Chen, Jiawei Li, Zhiyang Xun #S1106 OpenReview ↗ Large Language Models Enhanced Covariate-adjusted Response-adaptive Randomization Design Yanping Li, Xinrui Ruan, Jingshen Wang, Waverly Wei #S1600 OpenReview ↗ Z-AXIS: From Deterministic Ground to Agentic Depth for Enterprise Evaluation Zifan Song, Mianzhi Chang, Ziyang Liao, haiyan xu, Yutong Liu, Cairong Zhao #S2504 OpenReview ↗ FlashPlanner: Real-Time Goal-Conditioned Flow-Matching Planning for Autonomous Driving with Online RL Fine-Tuning Qifeng Li, Yubing Gao, Xiaosong Jia, Zhiliu Liu, Sizhuo Zhou, Wenlong Liao, Tao He, Junchi Yan #S2720 OpenReview ↗ Diffusion Guidance Is a Controllable Policy Improvement Operator Kevin Frans, Seohong Park, Pieter Abbeel, Sergey Levine #S2809 OpenReview ↗ From Chats to Markets: AgenticPay for LLM-Powered Negotiation in Multi-Agent Commerce Xianyang Liu, Shangding Gu, Fan Xu, Manxi Wu, Boyi Li, Jun Wang, Costas J Spanos, Dawn Song #S3102 OpenReview ↗ LaMo: Self-Supervised Latent Motion Priors for Physical Realism in Video Generation Bo Jiang, Depu Meng, yihan hu, Yichen Xie, Tianshuo Xu, Wei Zhan #S3103 OpenReview ↗ Context-Aware Autoregressive Image Generation for Emerging Reasoning Properties Jixuan Ying, Haoyu Liu, Timing Yang, Tingyu Zhu, Predrag Neskovic, Anand Bhattad, Cihang Xie, Zeyu Zheng, Alan Yuille, Feng Wang #S3214 OpenReview ↗ Equilibrium Matching: Generative Modeling with Implicit Energy-Based Models Runqian (Ray) Wang, Yilun Du #S4203 OpenReview ↗ Spectral Feedback for Test-Time Alignment of Protein Diffusion Models Shai Dickman, Mert Cemri, Landon Butler, Kannan Ramchandran #S4216 OpenReview ↗ MAGE: All-[MASK] Block Already Knows Where to Look in Block Diffusion LLM Omin Kwon, Yeonjae Kim, Doyeon Kim, Minseo Kim, Yeonhong Park, Jae W. Lee #S4503 OpenReview ↗ Manifold-weighted neural networks Junyu Ren, Lek-Heng Lim #S4522 OpenReview ↗ Neuron Populations Exhibit Divergent Selectivity with Scale Amil Dravid, Yasaman Bahri, Alexei Efros, Yossi Gandelsman 5:00–8:00 PM AEDT · Sydney Sydney Posters Poster Session 4 Hall 1 - 4 · ICC Sydney · 18 papers #S320 Evaluations & Datasets Track OpenReview ↗ Verifying Agents in Rubric-Graded Environments Markus Dücker, Vaibhav Kumar, Yi Liu, Ronak Chaudhary, Andreas Plesner, Francisco Guzmán, Anish Athalye #S412 Evaluations & Datasets Track OpenReview ↗ TwinRouterBench: Fast Static and Live Dynamic Evaluation for Realistic Agentic LLM Routing Pei Yang, Wanyi Chen, Tongyun Yang, Pengbin Feng, Jiarong Xing, Wentao Guo, Yuhang Yao, Yuhang Han, Hanchen Li, Xu Wang, Jie Xiao, Anjie Yang, Lynn Ai, Eric Yang, TIANYU SHI #S508 OpenReview ↗ Incorporating Hierarchical Semantics in Sparse Autoencoder Architectures Mark Muchane, Sean M Richardson, Kiho Park, Victor Veitch #S804 OpenReview ↗ Learning to Recommend in Unknown Games Arwa Alanqary, Zakaria Baba, Manxi Wu, Alexandre Bayen #S908 OpenReview ↗ Pooling Versus Ensembling for Ridge Regression Under Covariate Shift Maya Ramchandran, Rajarshi Mukherjee #S1019 OpenReview ↗ Sharp Capacity Scaling of Spectral Optimizers in Learning Associative Memory Juno Kim, Eshaan Nichani, Denny Wu, Alberto Bietti, Jason Lee #S2107 Evaluations & Datasets Track OpenReview ↗ Global PIQA: Evaluating Commonsense Reasoning Across 100+ Languages and Cultures Tyler Chang, Catherine Arnett, Abdelrahman Sadallah, Abdelrahman Eldesokey, Abeer Kashar, Daud Abolade, Abosede G Olanihun, Adam Labaran M, Adhikarimayum Meerajita Sharma, Aditi Gupta, and 327 more authors Adril P Merin, Adwoa A Bremang, Afitab Iyigun, Afonso Simplício, Ahmed Essouaied, Aicha Chorana, Akhil Eppa, Akintunde Oladipo, Akriti Kuri, Akshay Ramesh, Aleksei Dorkin, Alfred M Kondoro, Alham Aji, Ali E Çetintaş, Allan Hanbury, Alp Niksarli, Alvaro Arroyo, Amin Bajand, Amol Khanna, Ana Chkhaidze, Ana C Condez, Anamaria Roberta Hartl, Andiswa Mkhonto, Andrew Hoblitzell, Angelos Poulis, Anirban Majumder, Anjali Chaudhary, Anna Vacalopoulou, Annika Simonsen, Anton Kovalev, Anupam Nayak, Ashvanth.S, Ayodeji Lana, Ayu Purwarianti, Bashar Alhafni, C. Benedict C. Busole, Bernard Ghanem, Bharti Nathani, Biljana Stojanovska Đurić, Ogundipe B Funmilola, Bolaotan Agbonile, Bruce Torres Fischer, Burak Tutar, Burcu Çınar, Cade Kane, Can Udomcharoenchaikit, Chadi Helwe, Cecilia Liu, Chiamaka G Nwokolo, Christopher Homan, Clément Sampebgo, Cristina España-Bonet, Cynthia Amol, Daeyeop Lee, Dan Saattrup Smart, Dana Arad, Daniil Dzenhaliou, Dasol Choi, David Liu, David Semedo, David Anugraha, OLAOYE D Oluwaseun, Deborah Popoola, Deividas Mataciunas, Dennis Asamoah Owusu, Dhyuthy Krishna Kumar, Diogo Tavares, Diogo Glória-Silva, Divyanshu Goyal, DongGeon Lee, Estefany Kelly Buchanan, Ebele N Anajemba, Ngozi G Egonu, Elias Herranen, Eman Nisar, Emile Anand, Emuobonuvie M Ajiboye, Eryawan P Yulianrifat, Esther Adenuga, Ewa Rudnicka, Faith O Itiola, Fareeha Fayyaz Sheikh, Fathima Thekkekara, Fatima Haouari, Faustin NSENGIYUMVA, Fenal A Ilasariya, Filbert A Tjiaranata, Firas Laakom, Francesca Grasso, Francesco Periti, Francesco Orabona, Gbenga K Solomon, Genta Winata, Nghia G Ngo, Gloria Udhedhe-oze, Gonçalo Vinagre, Gopi N Challagolla, Gorka Urbizu-Garmendia, Gouthami Vadithya, Guijin Son, Gyan S Mohapatra, Hafeez Ullah, Hafsteinn Einarsson, Hai Hu, Hamidreza Saffari, Hamza Zaidi, Haopeng Zhang, Harethah Abu Shairah, Hele-Andra Kuulmets, Hitesh Patel, Houda Bouamor, Hwanjo Yu, Iben N Debess, İbrahim Ethem Deveci, Ikhlasul A Hanif, Ikhyun Cho, Inês Vieira, Inês Calvo, Ismail O Daud, Yusuf I Abayomi, Itay Itzhak, Ivan Zhelyazkov, Ivan Belashkin, Ivan Spada, Jacob Brinton, Jafar Isbarov, Jaka Čibej, Jan Kocon, Jan Cuhel, Jauza A Krito, Jebish Purbey, Jennifer Za, Jennifer Mickel, Jenny Kunz, Jessica Ratovondranto, Jeyarajalingam Varsha, Jihae Jeong, Jimena T Dávalos, Jinu Lee, Joao Magalhaes, John S Yi, Jongin Kim, Joseph Chataignon, Joseph Marvin Imperial, Jubeerathan Thevakumar, Judith Land, Iuliia Alekseenko, Jiang Junchen, Jungwhan Kim, Kairit Sirts, Kamesh R, Kanda Patrick Tshinu, Kätriin Kukk, Kaustubh Ponkshe, Kavsar Huseynova, Ke He, Kenneth Enevoldsen, Kent J Alvarez, Kerem Zaman, Khalil Mrini, Kian Kyars, Komal Gour, Krishnakumar Lainitha, Krister Kruusmaa, Kunal Mukherjee, Kusum Chouhan, Laura Castro, Laura M Porrino-Moscoso, Lenny S Nzambi, Leshem Choshen, Lilja Øvrelid, Lisa Alazraki, Lovina Ehimen-Ugbede, Luheerathan Thevakumar, Luxshan Thavarasa, Mamadou K KEITA, Mansi Jangid, Marco De Santis, Marcos Garcia, Marek Suppa, Mariam D'Ciofalo, Marii Ojastu, Marium Atta, Maryam Sikander, Maximos Skandalis, Mehak Soomro, Mehmet İlteriş Bozkurt, Melaku Bayu, Menan Velayuthan, Michael Leventhal, Michał Marcińczuk, Mina Almasi, Mirna Potočnjak, Mithil Bangera, Mohammadamin Shafiei, MOHIBA ANSARI, Mridul Sharma, Mrityunjaya Indoria, Mughees U Rehman, Muhammad Ravi Shulthan Habibi, Murat B Kınay, Nada Galant, Naina S Rathore, Narada Maugin, Nathalie H Norman, Nicholas Kluge Corrêa, Nikola Ljubešić, Nirmal Thomas, Nisansa de Silva, Nisheeth Joshi, Nitish Ponkshe, Nizar Habash, Nneoma C Udeze, Noel Thomas, Noémi Ligeti-Nagy, Odunayo Ogundepo, Odunayo K Buliaminu, God'spraise Okechukwu, Olanrewaju Samuel, Olga Snissarenko, Onyinye A Chiemezie, Orkun Kınay, osman tursun, Pablo Rodríguez, Pablo Gamallo, Pedro Valente, Peter Rupnik, Philip O. EKIUGBO, Prakhar Agarwal, Prokopis Prokopidis, Quadri Yahya, Rachele Mignone, Raghav Singhal, Rahul Raja, Ram Mohan Rao Kadiyala, Raphaël Merx, Rasmus Larsen, Ratnavel Rajalakshmi, Rishav Ghosh, Romina Oji, Rui P Guerra, Rushikesh Zawar, Sa'ad N Bashir, Saeed Alzaabi, Sahil Sandeep, Sai Sandeep Kantareddy, Saleha Muzammil, Salsabila Z Pranida, Sam Buchanan, Samuel Rutunda, Sander Land, Sarah Sulollari, Sardar Ali, Kengatharaiyer Sarveswaran, Saulius Tautvaisas, Sayambhu Sen, Sayantani Banerjee, Sebastien Diarra, Sewoong Lee, Shaan Shah, Shankar Venkitachalam, Sharifa Djurabaeva, Sharon Ibejih, Shivanya S Dutta, Siddhant Gupta, Silvia P Suárez, Sina Ahmadi, Sivasuthan Sukumar, Siyuan Song, Sokratis Sofianopoulos, Sona E Simon, Sonja Benčina, Sophie Gvasalia, Sphurti K More, Spyridon Konstantinos Dragazis, Stefan Milosavljević, Stephan Kaufhold, AlRashed, Surangika Ranathunga, Taiga Someya, Taja Kuzman Pungeršek, Tal Haklay, Tasi'u Jibril, Tatsuya Aoyama, Tea Abashidze, Terenz Jomar Dela Cruz, Terra Blevins, Themistoklis Nikas, Theresa D Idoko, Tilek Chubakov, Tina Munda, Tobiloba Moses Owoeye, Tommaso Gargiani, Uni Johannesen, Vallerie A Putra, Vanya BK, Varvara Arzt, Vasily Konovalov, Vasudevan Nedumpozhimana, Viktória Ondrejová, Viktoryia Horbik, Vuk Dinić, Walelign Sewunetie, Winston Wu, Xiaojing Zhao, Yacouba Diarra, Yaniv Nikankin, Yash Mathur, Yash Bagla, Yeshil Bangera, Yixi Chen, Yiyuan Li, Yolanda Xavier, Yonatan Belinkov, Zaid Alyafeai, Zhengyang Shan, Zhi Rui Tam, Zilu Tang, Zuzana Nadova, Baber Abbasi, Stella Biderman, David Stap, Duygu Ataman, Fabian D Schmidt, Hila Gonen, Jiayi Wang, David Adelani Listed with a UC Berkeley affiliation: Jennifer Mickel, Sam Buchanan #S2220 OpenReview ↗ Fine-tuning speech models on slow fMRI improves prediction for fast ECoG Aditya R Vaidya, Richard Antonello, Alexander Huth #S2404 Spotlight OpenReview ↗ World Motion Models: Flexible Sequence Modeling of SE(3) Trajectories Jiahui Lei, Qianqian Wang, Trevor Darrell, Angjoo Kanazawa #S2406 OpenReview ↗ Large Discrete Policy: Advancing Explicit Behavior Modeling with Stochastic Iterative Scoring Zhenxin Li, Nadine Chang, Xinglong Sun, Jingde Chen, Wenhao Yao, Zi Wang, Maying Shen, Yu-Gang Jiang, Zuxuan Wu, Shiyi Lan, Jose M. Alvarez #S3215 OpenReview ↗ Teaching Video Generators to Remember: Eliciting Dynamic Memory for Out-of-Sight State Evolution Tianshuo Xu, Yichen Xie, Depu Meng, Chensheng Peng, Quentin HERAU, Bo Jiang, yihan hu, Wei Zhan #S3619 OpenReview ↗ Do We Really Need Diffusion for Generative Object Detection? A Minimal Prototype Perspective Yu Hong, Xiaosong Jia, Yihan Wang, Wenlong Liao, Tao He, Junchi Yan #S3907 OpenReview ↗ MixForensics: Blend Before You Encode for Generalizable AI-Generated Video Detection Ruiqi Liu, ZiAn Wang, Ruoxin Chen, Xuehai Bai, Manni Cui, Ziheng Qin, Zhiyuan Yan, Shu Wu, Wenhao Wang #S4012 OpenReview ↗ SPECS: Faster Test-Time Scaling through Speculative Drafts and Dynamic Switching Mert Cemri, Nived Rajaraman, Rishabh Tiwari, Xiaoxuan Liu, Kurt Keutzer, Ion Stoica, Kannan Ramchandran, Ahmad Beirami, Ziteng Sun #S4014 OpenReview ↗ AsyncOPD: How Stale Can On-Policy Distillation Be? Wonjun Kang, Kevin Galim, Seunghyuk Oh, Minjun Kang, Sanghyun Park, Donghoon Kim, Minjae Lee, Minseo Kim, Rishabh Tiwari, Yuchen Zeng, HYUNG IL KOO, Kangwook Lee #S4110 OpenReview ↗ RCSTAT: A Statistical Framework of Relative Contextualization in Transformers Debabrata Mahapatra, Shubham Agarwal, Apoorv Saxena, Subrata Mitra #S4216 OpenReview ↗ VGB for Masked Diffusion Model: Efficient Test-time Scaling for Reward Satisfaction and Sample Editing Kijung Jeon, Thuy-Duong Vuong, Molei Tao #S4901 Evaluations & Datasets Track OpenReview ↗ BioSafetyBench: Agentic Evaluation for Bio-AI Safety Yang Cao, Xiaogeng Liu, Shengchao Liu, Chaowei Xiao 11:00 AM–1:00 PM CET · Paris Paris Posters Poster Session 1 Palais des congrès Poster Hall · 2 papers #P256 Evaluations & Datasets Track OpenReview ↗ Aligning Language Model Benchmarks with Pairwise Preferences Marco Gutierrez, Xinyi Leng, Hannah Chen, Jonathan Richard Schwarz, Ahmed Alaa, Tom Hartvigsen #P287 Evaluations & Datasets Track OpenReview ↗ Evaluating Multimodal Narrative Understanding of Popular Hollywood Films David Bamman, Kent K Chang, Allison Cooper, Juishan Hsu, Reina Kushihashi, Madison Mar, Arnav Podichetty, Rachael G Samberg, Ipek N Sancak, Yuhan Shao 3:00–5:00 PM CET · Paris Paris Posters Poster Session 2 Palais des congrès Poster Hall · 5 papers #P170 OpenReview ↗ The Grounding Gap: How LLMs Anchor the Meaning of Abstract Concepts Differently from Humans Odysseas S. Chlapanis, Orfeas Menis Mastromichalakis, Christos H Papadimitriou #P225 OpenReview ↗ P-EAGLE: Parallel-Drafting EAGLE with Scalable Training Xin Huang, Mude Hui, Jaime Campos Salas, Yue Sun, Nathan Pemberton, Ashish Khetan, Xiang song, George Karypis #P256 OpenReview ↗ Balancing Frequencies and Pixels in Flow Matching Lucas Degeorge, Paul Couairon, Arijit Ghosh, Alexei Efros, David Picard, Vicky Kalogeiton #P263 Oral OpenReview ↗ Surflo: Consistent 3D Surface Flow Model with Global State Antoine Guedon, Shu Nakamura, Nicolas Dufour, Jiahui Lei, Ko Nishino, Angjoo Kanazawa Oral presentation: Oral Session 3 · Fri Dec 11, 10:15–10:30 AM CET · Grand Amphithéâtre #P314 OpenReview ↗ RubiConv - Efficient Boundary-Respecting Convolutions Linda Friso, Annie Marsden, Xinyi Chen, Arushi Gupta, Peter Bartlett, Mark Braverman, Elad Hazan 10:00 AM–1:00 PM EST · Atlanta Atlanta Posters Poster Session 1 Hall C1 · Georgia World Congress Center · 9 papers #A300 Evaluations & Datasets Track OpenReview ↗ SlackBench: Benchmarking Agents on Collaborative Projects Grounded in Real Code Repositories Mingxuan (Aldous) Li, Huanzhi Mao, Ruitao Zheng, Jarod Stanbury James, Yunze Li, Natanya Anderson, Joseph Gonzalez, Alex Dimakis #A323 Position Paper Track OpenReview ↗ Long-Context Language Models Require Extreme Sparsity in Context Dimension Prithvi Dixit, Sahil Joshi, Agniva Chowdhury, Anshumali Shrivastava, Joseph Gonzalez, Ion Stoica, Kumar Krishna Agrawal, Aditya Desai #A409 OpenReview ↗ Transformers Provably Learn Graph Search: Training Dynamics and the Exponential Power of Depth Xutao Ma, Somayeh Sojoudi #A520 OpenReview ↗ Sublinear Time Quantum Sensitivity Sampling Zhao Song, David Woodruff, Lichen Zhang #A618 OpenReview ↗ Gradient Descent on Two ReLU Neurons: Global Landscape and Bifurcation Dynamics Binghua Li, Mengzhe Li, Denny Wu, Tianhao Wang #A907 OpenReview ↗ On Neural Scaling Laws for Weather Emulation through Continual Training Shashank Subramanian, Alexander Kiefer, Arnur Nigmetov, Amir Gholami, Dmitriy Morozov, Michael Mahoney #A1106 OpenReview ↗ Do Reasoning LLMs Refuse What They Infer in Long Contexts? Yu Fu, Haz Sameen Shahgir, Zhipeng Wei, Huanli Gong, N. Benjamin Erichson, Yue Dong #A1203 Evaluations & Datasets Track OpenReview ↗ TherapyGym: Evaluating and Aligning Clinical Fidelity and Safety in Therapy Chatbots Fangrui Huang, Souhad Chbeir, Arpandeep Khatua, Sheng Wang, Sijun Tan, Kenan Ye, Lillian A Bailey, Merryn Daniel, Ryan Louie, Sanmi Koyejo, Ehsan Adeli #A1204 Evaluations & Datasets Track OpenReview ↗ ExploitGym: Can AI Agents Turn Security Vulnerabilities into Real Attacks? Zhun Wang, Nico Schiller, Hongwei Li, Srijiith S Narayana, Milad Nasr, Nicholas Carlini, Xiangyu Qi, Eric Wallace, Elie Bursztein, Luca Invernizzi, Kurt Thomas, Yan Shoshitaishvili, Wenbo Guo, Jingxuan He, Thorsten Holz, Dawn Song 3:30–4:30 PM EST · Atlanta Atlanta Oral Orals 1B · Theory: Online Algorithms, Dynamics & Complexity C111-112 · Georgia World Congress Center · 1 paper 3:30–3:45 PM EST Oral OpenReview ↗ The Power of a Random Sample in Online Algorithms Omer Wasim, Sami Davies, Shallu Tomer, Rathish Das Also at Poster Session 4 · Thu Dec 10, 4:30–7:30 PM EST · #A520 4:30–7:30 PM EST · Atlanta Atlanta Posters Poster Session 2 Hall C1 · Georgia World Congress Center · 11 papers #A202 OpenReview ↗ I-PTC: Interactive Programmatic Tool Calling for Stateful Tool-Augmented Agents Huanzhi Mao, Chengkun Cao, Shuo Yuan, Joseph Gonzalez #A223 OpenReview ↗ BenchEvolver: Frontier Task Synthesis Via Solution-Centric Evolution Yangzhen Wu, Aaron Li, Wenjie Ma, Li Cao, Ziheng Zhou, Mert Cemri, Shu Liu, Yuran Xiu, Chenxiao Yan, Haikun Zhao, Bin Yu, Ion Stoica, Dawn Song #A306 OpenReview ↗ Nearest-Neighbor Radii under Dependent Sampling Yuanyuan Gao, Yilong Hou, Zhexiao Lin #A311 OpenReview ↗ Fast Accurate Quantum Monte Carlo without Metropolis Adjustment Reuben Cohn-Gordon, Gabriel Pescia, Sumner N Hearth, Jakob Robnik, Uros Seljak, Peter Lunts #A420 OpenReview ↗ Reject, Resample, Repeat: Understanding Parallel Reasoning in Language Model Inference Noah Golowich, Fan Chen, Dhruv Rohatgi, Raghav Singhal, Carles Domingo i Enrich, Dylan J Foster, Akshay Krishnamurthy #A425 OpenReview ↗ GenEnv: Difficulty-Aligned Co-Evolution Between LLM Agents and Environment Simulators Jiacheng Guo, Ling Yang, Peter Chen, Qixin Xiao, Yinjie Wang, Xinzhe Juan, Ke Shen, Mengdi Wang #A1111 Evaluations & Datasets Track OpenReview ↗ Precise Debugging Benchmark: Is Your LLM Debugging or Regenerating Code? Miaosen Chai, Wang B Zhu, Shangshang Wang, Yejia Liu, Song Bian, Honghua Dong, Willie Neiswanger, Robin Jia #A1215 OpenReview ↗ Learning to Follow In-Context Watermark Instructions via Self-Distillation Yepeng Liu, Tianyi Chen, Xuandong Zhao, Dawn Song, Yuheng Bu #A1219 OpenReview ↗ Is Decentralized LLM Agent RL Robust to Heterogeneity? An Asymmetric Tale Canyu Chen, Kangyu Zhu, Zhaorun Chen, Zhanhui Zhou, Shizhe Diao, Yiping Lu, Tian Li, Manling Li, Dawn Song #A1308 OpenReview ↗ Flash-KMeans: Fast and Memory-Efficient Exact K-Means Shuo Yang, Haocheng Xi, Yilong Zhao, Muyang Li, Xiaoze Fan, Jintao Zhang, Han Cai, Yujun Lin, Xiuyu Li, Kurt Keutzer, Song Han, Chenfeng Xu, Ion Stoica #A1317 Oral Evaluations & Datasets Track OpenReview ↗ MLS-Bench: A Holistic and Rigorous Assessment of AI Systems on Building Better AI Bohan Lyu, Yucheng Yang, Siqiao Huang, Jiaru Zhang, Qixin Xu, Xinghan Li, Xinyang Han, Yicheng Zhang, Huaqing Zhang, Runhan Huang, Kaicheng Yang, Zitao Chen, Wentao Guo, Junlin Yang, Xinyue Ai, Wenhao Chai, Yadi Cao, Ziran Yang, Kun Wang, Dapeng Jiang, Huan-ang Gao, Shange Tang, Chengshuai Shi, Simon Du, Max Simchowitz, Jiantao Jiao, Dawn Song, Chi Jin Oral presentation: Orals 3B · Fri Dec 11, 3:30–3:45 PM EST · C111-112 Thursday , December 10 Main conference in Sydney, Paris and Atlanta 85 papers Sydney · Poster Session 5 25 Sydney · Orals 3F 1 Sydney · Orals 3A 1 Sydney · Poster Session 6 27 Paris · Poster Session 3 3 Paris · Poster Session 4 6 Atlanta · Poster Session 3 12 Atlanta · Poster Session 4 12 10:00 AM–1:00 PM AEDT · Sydney Sydney Posters Poster Session 5 Hall 1 - 4 · ICC Sydney · 25 papers #S210 Oral OpenReview ↗ Free Decompression with Algebraic Spectral Curves Siavash Ameli, Chris van der Heide, Liam Hodgkinson, Michael Mahoney Oral presentation: Orals 3F · Thu Dec 10, 4:30–4:45 PM AEDT · Grand Ballroom B1 #S319 Evaluations & Datasets Track OpenReview ↗ Frontier-Eng: Benchmarking Self-Evolving Agents on Real-World Engineering with Generative Optimization Dapeng Jiang, Yizhe Chi, Kaisen Yang, Tianwei Luo, Boshi Zhang, Deyao Hong, Dianqiao Lei, Yifan Zhou, Weiyang Jin, Xiaoyan Fan, Han Hao, Zhe Cao, Qian Houde, Qingle Liu, Bohan Lyu, Bowen Wang, Situ Wang, Youjie Zheng, Bingxiang He, Eren Cai, Calvin Xiao, Qinhuai Na #S403 OpenReview ↗ Extracting Search Trees from LLM Reasoning Traces Reveals Myopic Planning Sixing Chen, Ji-An Li, Saner Cakir, Sinan Akcali, Kayla Lee, Marcelo G Mattar #S818 OpenReview ↗ Inadvertent Context Leakage in Language Models Jaiden Fairoze, Neal Mangaokar, Kamalika Chaudhuri, Sanjam Garg, Saeed Mahloujifar #S820 OpenReview ↗ Beyond the Training Distribution: Evaluating Predictions Under Distribution Shift and Selection Bias Annie Ulichney, Amanda L Coston #S920 OpenReview ↗ Assistive Dueling Bandits: No-Regret Algorithms for Assisting No-Regret Users Mark Bedaywi, Cassidy Laidlaw, Austin Tripp, Nika Haghtalab #S1416 Evaluations & Datasets Track OpenReview ↗ Continual Learning Bench: Evaluating Frontier AI Systems in Real-World Stateful Environments Parth Asawa, Christopher M Glaze, Gabriel Orlanski, Ramya Ramakrishnan, Benji Xu, Asim Biswal, Vincent Chen, Frederic Sala, Matei A Zaharia, Joseph Gonzalez #S1418 OpenReview ↗ Online Quantile Omniprediction for Proper Losses Hyunsuk Kim, Isaac Gibbs, Michael Mahoney, Ryan Tibshirani #S2111 Evaluations & Datasets Track OpenReview ↗ PitchBench: Measuring Pitch Hearing in Audio-Language Models Milan Liessens Dujardin, Song-Ze Yu, Craver C Thomas-Smith, David Chan, Karina Nguyen #S2212 OpenReview ↗ What Is Worth Representing? Representational Empowerment for Continual Model Construction Fei Dai, Hanqi Zhou, Alison Gopnik, Charley M Wu #S2302 OpenReview ↗ Learning the Entropic Relaxation: Stable Coarse-Grid Emulation with Neural Discrete Equilibrium Jose Antonio Lara Benitez, Kareem Hegazy, Anastasis Kratsios, Ivan Dokmanić, Maarten V. de Hoop, Michael Mahoney #S2920 Spotlight OpenReview ↗ GramStatTexNet: Efficient, Interpretable, and Neuro-Inspired Texture Analysis-by-Synthesis Vasha DuTell, Zeyu Yun, Anne Harrington, Yuan Sheng Fang, Mark Hamilton, Christian Koevesdi, Edward Adelson, Bill Freeman, Ruth Rosenholtz #S3301 OpenReview ↗ Resolving Representation Ambiguity in Feedforward Novel View Synthesis Transformer via Semantic-Spatial Decoupling Yihang Wu, Yihang Sun, Shaofeng Zhang, Zuxuan Wu, Junchi Yan, Xiaosong Jia, Yu-Gang Jiang #S3507 OpenReview ↗ GRASP: Learning to Ground Social Reasoning in Multi-Person Non-Verbal Interactions Junho Kim, Xu Cao, Houze Yang, Bikram Boote, Ana Jojic, Fiona Ryan, Bolin Lai, Sangmin Lee, James Rehg #S3510 OpenReview ↗ The Many Senses of Visual Similarity: A Text-Prompted Image Perceptual Metric Sheng-Yu Wang, Yotam Nitzan, Aaron Hertzmann, Jun-Yan Zhu, Eli Shechtman, Alexei Efros, Richard Zhang #S3616 OpenReview ↗ FusionNeXt: Sequence-First 3D Multi-Modal Fusion in the Era of LLMs Yu Hong, Songbur Wong, Yanhao Liu, Wenlong Liao, Tao He, Xiaosong Jia, Junchi Yan #S3704 Evaluations & Datasets Track OpenReview ↗ VisGym: Diverse, Customizable, Scalable Environments for Multimodal Agents Zirui Wang, Junyi Zhang, Jiaxin Ge, Long Lian, Max Fu, Lisa Dunlap, Ken Goldberg, XuDong Wang, Ion Stoica, David Chan, Sewon Min, Joseph Gonzalez #S3706 Evaluations & Datasets Track OpenReview ↗ LAION-BVD: A 13-Million-Hour Open Video Dataset for Multimodal Pre-training Andreas Hochlehnert, Marianna Nezhurina, Mehdi Cherti, Andrej Radonjic, Thaddäus Wiedemer, Christoph Schuhmann, Romain Beaumont, Wieland Brendel, Bernhard Schölkopf, A. Sophia Koepke, Jenia Jitsev, Matthias Bethge #S3717 Evaluations & Datasets Track OpenReview ↗ Animation2Code: Evaluating Temporal Visual Reasoning in Video-to-Code Generation Anya Ji, Abhijith Varma Mudunuri, David Chan, Alane Suhr #S4107 OpenReview ↗ SpargeAttention2: Trainable Sparse Attention via Hybrid Top-k+Top-p Masking and Distillation Fine-Tuning Jintao Zhang, Kai Jiang, Chendong Xiang, Weiqi Feng, Yuezhou Hu, Haocheng Xi, Shuo Yang, Mengfei Xia, Jianfei Chen, Jun Zhu #S4519 OpenReview ↗ Interleaved Head Attention Sai Surya Duvvuri, Chanakya Ekbote, Rachit Bansal, Rishabh Tiwari, Devvrit Khatri, David Brandfonbrener, Paul Liang, Inderjit Dhillon, Manzil Zaheer #S4614 OpenReview ↗ Looped Diffusion Language Models Sanghyun Lee, Chunsan Hong, Seungryong Kim, Jonghyun Lee, Jongho Park, Dongmin Park #S4711 OpenReview ↗ Ad-Hoc Teamwork from Human Demonstrations Darius Muglich, Niklas Lauffer, Tin Dizdarević, Jakob Foerster #S4713 OpenReview ↗ Near-Optimal Affine-Equivariant Robust Mean Estimation Zihao Chen, Yeshwanth Cherapanamjeri #S4714 OpenReview ↗ Asymmetric Hierarchical Anchoring for Robust Audio–Visual Cross-Modal Generalization Bixing Wu, Yuhong Zhao, Zongli Ye, Jiachen Lian, Xiangyu Yue, Gopala Anumanchipalli 3:30–4:45 PM AEDT · Sydney Sydney Oral Orals 3F · Graphs, Sketching & Scalable Algorithms Grand Ballroom B1 · ICC Sydney · 1 paper 4:30–4:45 PM AEDT Oral OpenReview ↗ Free Decompression with Algebraic Spectral Curves Siavash Ameli, Chris van der Heide, Liam Hodgkinson, Michael Mahoney Authors listed under Thursday, Sydney Poster Session 5 Also at Poster Session 5 · Thu Dec 10, 10:00 AM–1:00 PM AEDT · #S210 3:30–4:45 PM AEDT · Sydney Sydney Oral Orals 3A · LLM Agents & Program Synthesis TikTok Entertainment Center · ICC Sydney · 1 paper 4:00–4:15 PM AEDT Oral OpenReview ↗ Inductive Deductive Synthesis: Co-Evolving Code-and-Proof Generation Shubham Agarwal, Alexander Krentsel, Shu Liu, Mert Cemri, Audrey Cheng, Rui Meng, Tomas Pfister, Chun-Liang Li, Sylvia Ratnasamy, Aditya Parameswaran, Matei A Zaharia, Ion Stoica, Mohsen Lesani Also at Poster Session 6 · Thu Dec 10, 5:00–8:00 PM AEDT · #S2317 5:00–8:00 PM AEDT · Sydney Sydney Posters Poster Session 6 Hall 1 - 4 · ICC Sydney · 27 papers #S306 OpenReview ↗ The Piggyback Hypothesis of Generalization: Explaining and Mitigating Emergent Misalignment Jiachen Zhao, Zhengxuan Wu, Aryaman Arora, Yiyou Sun, David Bau, Weiyan Shi #S309 Evaluations & Datasets Track OpenReview ↗ SCDBench: A Benchmark for LLM-Based Smart Contract Decompilers Kaihua Qin, Dawn Song, Arthur Gervais #S507 OpenReview ↗ Long-Term Risks of Risk-Based Allocation Jivat Neet Kaur, Jane Lee, Manolis Zampetakis #S509 OpenReview ↗ Self-Modeling Interventions Modulate Emergent Misalignment Arush Tagade, Shaoheng Zhou, Jiaxin Wen, Shi Feng #S515 OpenReview ↗ An Axiomatic Analysis of DPO and NLHF as Reference-Dependent Probabilistic Voting Rules Wesley H Holliday, Adam Lesnikowski, Roberto-Rafael Maura-Rivero #S718 Evaluations & Datasets Track OpenReview ↗ IntegrityBench: Can LLMs Be Trusted as Co-Scientists? A Research Integrity Benchmark Sai Sidhanth Manoharan Jayanthi, Yash Tripathi, Silu Sharma, Shivank Garg, Lin Li #S720 OpenReview ↗ When Does Online Imitation Learning Help in LLM Post-Training? The Role of (Non-)Realizability Beyond Horizon Huaqing Zhang, Jingchu Gai, Juno Kim, Bingbin Liu, Andrej Risteski #S817 OpenReview ↗ Where Should Society Draw the Line? A Social Choice Approach to Collective Consent Chris Dong, Sonja Kraiczy, Rohit Prashanth Vasishta, Markus Brill, Wesley H Holliday, Niclas Boehmer #S912 OpenReview ↗ Explaining and Preventing Alignment Collapse in Iterative RLHF Etienne Gauthier, Francis Bach, Michael Jordan #S914 OpenReview ↗ Spectral Estimation with Deformed Decompression Siavash Ameli, Chris van der Heide, Liam Hodgkinson, Michael Mahoney #S1305 OpenReview ↗ A Unifying View of Anchoring via Operator-Side Tikhonov Regularization Zihao Chen #S2106 Evaluations & Datasets Track OpenReview ↗ InformedXRD: Reproducible Benchmarks and Physics-Informed Evaluation for Powder Diffraction Symmetry Classification Edward G Friedman, Elizabeth J Baggett, Abhishek Shetty, Derrick Chan-Sew, Vanellsa Acha, Harshitha Dwaracherla, P. A Kienzle, William Ratcliff #S2205 Evaluations & Datasets Track OpenReview ↗ HandEdit: A Unified Benchmark for Egocentric Human-to-Robot Dexterous Hand Image Editing Zhenjie Yang, Xingyu Jiao, Guopeng Zhong, Shuzhe Yang, Shi Che, Chao Wu, Chenyu Jiang, Dongjie Zhang, Yideng Zhang, Zheng Zhang, Muyun Jiang, Haisheng Su, Shuang Jin, Donghang Zhang, Chao Yang, Li Chen, Hongyang Li, Zuxuan Wu, Yu-Gang Jiang, Xiaosong Jia, Junchi Yan #S2216 OpenReview ↗ WorldComposer: Generative High-Fidelity Simulation with Digital Cousins for Generalizable Robot Learning and Evaluation Jasper Lu, Zhenhao Shen, Yuanfei Wang, Shugao Liu, Shengqiang Xu, Shawn Xie, Jingkai Xu, Feng Jiang, Jade Yang, Chen Xie, Ruihai Wu #S2317 Oral OpenReview ↗ Inductive Deductive Synthesis: Co-Evolving Code-and-Proof Generation Shubham Agarwal, Alexander Krentsel, Shu Liu, Mert Cemri, Audrey Cheng, Rui Meng, Tomas Pfister, Chun-Liang Li, Sylvia Ratnasamy, Aditya Parameswaran, Matei A Zaharia, Ion Stoica, Mohsen Lesani Authors listed under Thursday, Sydney Orals 3A Oral presentation: Orals 3A · Thu Dec 10, 4:00–4:15 PM AEDT · TikTok Entertainment Center #S2402 Spotlight OpenReview ↗ When Does Non-Uniform Replay Matter in Reinforcement Learning? Michal Korniak, Mikołaj Czarnecki, Yarden As, Piotr Miłoś, Pieter Abbeel, Michal Nauman #S2420 Evaluations & Datasets Track OpenReview ↗ WiREBench: Evaluating AI Agents' Capabilities in Reverse-Engineering Black-Box Applications in the Real World Alexandra Maxwell, Robin Rheem, Mona Wang, Benjamin Mixon-Baca, Tianneng Shi, Jeffrey Knockel, Ali Aldakheel, Basel Alomair, Prateek Mittal, Dawn Song #S3019 OpenReview ↗ Attention Itself Could Retrieve. RetrieveVGGT: Training-Free Long Context Streaming 3D Reconstruction via Query-Key Similarity Retrieval Zichen Zou, Xiaosong Jia, Zuxuan Wu, Yu-Gang Jiang #S3507 OpenReview ↗ ReGuidance: Diffusion Steering with Strong Latent Initializations Solves Hard Inverse Problems Aayush Karan, Kulin Shah, Sitan Chen #S3517 OpenReview ↗ AlphaQ: Calibration-Free Bit Allocation for Mixture-of-Experts Quantization Wanqi Yang, Yuexiao Ma, Alexander Conzelmann, Xiawu Zheng, Michael Mahoney, T. Konstantin Rusch, Shiwei Liu #S3602 OpenReview ↗ SLA2: Sparse-Linear Attention with Learnable Routing and Quantization-aware Training Jintao Zhang, Haoxu Wang, Kai Jiang, Kaiwen Zheng, Youhe Jiang, Ion Stoica, Jianfei Chen, Jun Zhu, Joseph Gonzalez #S3603 OpenReview ↗ No More Free Lunch: Corpus Task Complexity Matters as Corpora Grow Prasann Singhal, Amanda Bertsch, Jacob Steinhardt, Sewon Min #S3610 OpenReview ↗ Can Language Models Actually Retrieve In-Context? Drowning in Documents at Million Token Scale Siddharth Gollapudi, Prasann Singhal, Nilesh Gupta, Sewon Min #S3801 Spotlight OpenReview ↗ Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples Alexandra Souly, Javier Rando, Ed Chapman, Xander Davies, Burak Hasircioglu, Ezzeldin Shereen, Carlos Mougan, Vasilios Mavroudis, Erik Jones, Chris Hicks, Nicholas Carlini, Yarin Gal, Robert Kirk #S4125 OpenReview ↗ Training Language Models to Explain Their Own Computations Belinda Z Li, Zifan Carl Guo, Vincent Huang, Jacob Steinhardt, Jacob Andreas #S4204 OpenReview ↗ Natural Language Actor-Critic: Scalable Off-Policy Learning in Language Space Joey Hong, Kang Liu, Zhan Ling, Jiecao Chen, Sergey Levine #S4313 OpenReview ↗ On-Policy Counterfactual Influence Rhys Gould, Yaowen Ye, Stuart J Russell, Jacob Steinhardt 11:00 AM–1:00 PM CET · Paris Paris Posters Poster Session 3 Palais des congrès Poster Hall · 3 papers #P126 OpenReview ↗ On the Existence of Uniformly Optimal Policies in MDPs under Epistemic Uncertainty Axel Benyamine, Julien Grand-Clément, Marek Petrik, Michael Jordan, Alain Durmus #P180 OpenReview ↗ Recon: Reconstruction-Guided Reasoning Synthesis for User Modeling Alan Zhu, Mihran Miroyan, Carolyn Wang, Andrew Zhou, Lisa Dunlap, Narges Norouzi, Joseph Gonzalez #P222 Evaluations & Datasets Track OpenReview ↗ CalArena: A Large Scale Post-Hoc Calibration Benchmark Eugène Berta, David Holzmüller, Francis Bach, Michael Jordan 3:00–5:00 PM CET · Paris Paris Posters Poster Session 4 Palais des congrès Poster Hall · 6 papers #P124 OpenReview ↗ Your Group-Relative Advantage Is Biased Fengkai Yang, Zherui Chen, Xiaohan Wang, Xiaodong Lu, Jiajun Chai, Guojun Yin, Wei Lin, Fuzhen Zhuang, Shuai Ma, deqing wang, Yaodong Yang, Yikun Ban #P160 OpenReview ↗ Momentum Smooths the Path to Gradient Equilibrium João Vitor Romano, Margaux Zaffran, Ryan Tibshirani #P169 Evaluations & Datasets Track OpenReview ↗ TabBioMed: A Large-Scale Benchmark for Biomedical Tabular Learning Pau Mateo-Bernadó, Saivenkata Nagavyjayanthi Polapragada, David Bonet, Pol Arbiol Rakuljic, Laia M Pladevall, Marçal Comajoan Cara, Jesus Gonzalez Ferrer, Jordi Abante, Daniel Mas Montserrat, David Haussler, Alexander Ioannidis #P193 OpenReview ↗ AgentRoom: Concurrent Multi-Agent Coding in a CRDT-Backed Shared Workspace Seonglae Cho, Donghyun Lee #P212 OpenReview ↗ GradShield: Alignment Preserving Finetuning Zhanhao Hu, Xiao Huang, Patrick Mendoza, Emad A Alghamdi, Basel Alomair, Raluca Popa, David Wagner #P300 OpenReview ↗ Qrita: High-performance Top-k and Top-p Algorithm for GPUs using Pivot-based Truncation and Selection Jongseok Park, Sunga Kim, Alvin Cheung, Ion Stoica 10:00 AM–1:00 PM EST · Atlanta Atlanta Posters Poster Session 3 Hall C1 · Georgia World Congress Center · 12 papers #A213 Evaluations & Datasets Track OpenReview ↗ HERO: Improving the Reliability and Sensitivity of Generative Model Evaluation Using Historical Data Xinrui Ruan, Zhenyu Zhao, Waverly Wei, Yueshan Zhang, Zeyu Zheng, Sui Huang, Jingshen Wang #A219 OpenReview ↗ VICO: Visual Environments Co-Evolving for Vision-Language Model Reasoning Meng Lu, Ligeng Zhu, Olivia Xiao, Yuchen Zhuang, Zihan Wang, Kuncheng Wu, Bangya Liu, Yu Wang, Charles Fleming, Wenqi Shi, Xuan Wang #A606 OpenReview ↗ Reward-Conditioned Reinforcement Learning Michal Nauman, Marek Cygan, Pieter Abbeel #A608 OpenReview ↗ SkillRL: Evolving Agents via Recursive Skill-Augmented Reinforcement Learning Peng Xia, Jianwen Chen, Hanyang Wang, Jiaqi Liu, Kaide Zeng, Yu Wang, Siwei Han, Yiyang Zhou, Xujiang Zhao, Haifeng Chen, Zeyu Zheng, Cihang Xie, Huaxiu Yao #A619 OpenReview ↗ Is $\\sqrt{d}$ Separation Necessary for Gradient EM to Learn Gaussian Mixtures in High Dimensions? Yiran Zhang, Mo Zhou, Weihang Xu, Maryam Fazel, Simon Du #A907 OpenReview ↗ MIRROR: Manifold Ideal Reference ReconstructOR for AI-Generated Image Detection Ruiqi Liu, Manni Cui, Ziheng Qin, Zhiyuan Yan, Ruoxin Chen, Yi Han, Zhiheng Li, Junkai Chen, ZhiJin Chen, Kaiqing Lin, Jialiang Shen, Lubin Weng, Yan Wang, Shu Wu #A1014 Evaluations & Datasets Track OpenReview ↗ Measuring and Mitigating the Distributional Gap Between Real and Simulated User Behaviors Shuhaib Mehri, Philippe Laban, Sumuk Shashidhar, Marwa Abdulhai, Sergey Levine, Michel Galley, Dilek Hakkani-Tur #A1203 Evaluations & Datasets Track OpenReview ↗ MetaPI: Constructing Prompt Injection Benchmarks from Any Agent Benchmarks Peiran Wang, Chong Xiang, Wenjie Qu, Ying Li, Jiaheng Zhang, G. Edward Suh, Yuan Tian #A1209 OpenReview ↗ Response Time Enhances Alignment with Heterogeneous Preferences Federico Echenique, Alireza Fallah, Baihe Huang, Michael Jordan #A1314 OpenReview ↗ Learning What to Remember: Test-Time Training via Context Distillation Zixuan Wang, Xingyu Dang, Rui-Jie Zhu, Zixin Wen, Hengyu Fu, Wenhao Chai, Jason Lee #A1321 OpenReview ↗ Prompt Driven Exploration: Language as an Exploration Space for VLA Reinforcement Learning Sunshine Jiang, John Marangola, David Zhang, Raghuram Kowdeed, Ruiyang Luo, Nitish Dashora, Richard Li, Pulkit Agrawal, Zhang-Wei Hong #A1326 Evaluations & Datasets Track OpenReview ↗ SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks Xiangyi Li, Yimin Liu, Wenbo Chen, Bingran You, Yifeng He, Binxu Li, Kyoung Whan Choe, Jiankai Sun, Chujun Tao, Shuyi Wang, and 51 more authors Zonglin Di, Shenghan Zheng, Xuandong Zhao, Hejia Geng, Junwei Zhou, Xiaokun Chen, Hanwen Xing, Yubo Li, Qunhong Zeng, Di Wang, Yuanli Wang, Roey B Chaim, Penghao Jiang, Haotian Shen, Chris Kong, Xinyi Liu, Runhui Wang, Xuanqing Liu, Jiachen Li, Xin Lan, Yueqian Lin, Wengao Ye, Junwei He, Songlin Li, Yue Zhang, Yipeng Gao, Yijiang Li, Ze Ma, Liqiang Jing, Tianyu Wang, Kaixin Li, Yiqi Xue, Yizhuo He, Yuchen Tian, Yixuan Gao, Bo Chen, Litong Liu, Sikai Cheng, Jiajun Bao, Shuaicheng Tong, Shuwen Xu, Terry Yue Zhuo, Tinghan Ye, Qi Qi, Miao Li, Longtai Liao, Zelin Tan, Chang Shi, Zhikang Dong, Steven Dillmann, Han-chung Lee Listed with a UC Berkeley affiliation: Xuandong Zhao 4:30–7:30 PM EST · Atlanta Atlanta Posters Poster Session 4 Hall C1 · Georgia World Congress Center · 12 papers #A323 OpenReview ↗ Expanding LLM Reasoning Rian Atri, Evan Luo #A520 Oral OpenReview ↗ The Power of a Random Sample in Online Algorithms Omer Wasim, Sami Davies, Shallu Tomer, Rathish Das Authors listed under Wednesday, Atlanta Orals 1B Oral presentation: Orals 1B · Wed Dec 9, 3:30–3:45 PM EST · C111-112 #A612 OpenReview ↗ Signature Approach for Contextual Bandits with Nonlinear and Path-dependent Rewards Xin Guo, Grace He, Xinyu Li #A721 OpenReview ↗ 2FFS: 2-fidelity best-arm identification for minimax tree search Peter Chen, Xi Chen #A809 OpenReview ↗ Aligning Forest and Trees in Images & Long Captions for Visually Grounded Understanding Byeongju Woo, Zilin Wang, Byeonghyun Pak, Sangwoo Mo, Stella X. Yu #A906 Evaluations & Datasets Track OpenReview ↗ Acting Without Knowing: Multimodal Models Do Not Yet Understand the Consequences of Their Actions Eunice Yiu, Shiry Ginosar, Alison Gopnik, Kevin Murphy, Kelsey Allen #A910 OpenReview ↗ Rethinking the Readout: Unlocking Video Backbones for AI-Generated Video Detection Manni Cui, Ziheng Qin, ZiAn Wang, Ruiqi Liu, Dianyuan Zou, Jianglan Wei, Han Zhou, Yu Liu, Xu Jingrui, Wenhao Wang, Zhenyu Zhang #A913 OpenReview ↗ Dense Flow from Adaptive Correspondence Cheng-Lin Hsieh, Stella X. Yu #A1008 Position Paper Track OpenReview ↗ Introspection Tools Help LLMs Understand and Control Themselves Xiao Liu, Junsol Kim, Shiyang Lai, Jacy Anthis, Siyang Wu, Chenhao Tan, James Evans #A1115 Evaluations & Datasets Track OpenReview ↗ Vero: Can AI Agents Build Formally Verified Software Repositories? Zhe Ye, Hantao Lou, Yuechun Sun, Peiyang Song, Zhengxu Yan, Timothe Kasriel, Qingyang Zhang, Kaiyu Yang, Soonho Kong, Jingxuan He, Dawn Song #A1118 Evaluations & Datasets Track OpenReview ↗ MT-JailBench: A Modular Benchmark for Understanding Multi-Turn Jailbreak Attacks Xinkai Zhang, Zhipeng Wei, Huanli Gong, Jing Ting Zheng, Yuchen Zhang, Yue Dong, N. Benjamin Erichson #A1312 OpenReview ↗ StyleStream 2.0: Fast and Controllable Streaming Voice Style Conversion Louis Liu, Nicholas Lee, Gopala Anumanchipalli Friday , December 11 Main conference in Paris and Atlanta · Workshops in Sydney 25 papers + 1 workshop Sydney · Workshop Paris · Oral Session 3 1 Paris · Poster Session 5 2 Paris · Poster Session 6 2 Atlanta · Poster Session 5 6 Atlanta · Orals 3B 1 Atlanta · Poster Session 6 13 8:00 AM–5:00 PM AEDT · Sydney Sydney Workshop NeurIPS 2026 Workshop on Dynamic Alignment in Human-AI Coupled Systems Cockle Bay Room 1 · ICC Sydney Dawn Song Workshop organizer, with Hua Shen, Divy Thakkar, Gordon Dai, Vivek Myers, Nick Haber, Joan Bruna and Yoshua Bengio. Workshop page on neurips.cc ↗ 10:00–11:00 AM CET · Paris Paris Oral Oral Session 3 Grand Amphithéâtre · Palais des Congrès de Paris · 1 paper 10:15–10:30 AM CET Oral OpenReview ↗ Surflo: Consistent 3D Surface Flow Model with Global State Antoine Guedon, Shu Nakamura, Nicolas Dufour, Jiahui Lei, Ko Nishino, Angjoo Kanazawa Authors listed under Wednesday, Paris Poster Session 2 Also at Poster Session 2 · Wed Dec 9, 3:00–5:00 PM CET · #P263 11:00 AM–1:00 PM CET · Paris Paris Posters Poster Session 5 Palais des congrès Poster Hall · 2 papers #P136 OpenReview ↗ Super-Level-Set Regression: Conditional Quantiles via Volume Minimization Sacha Braun, Michael Jordan, Francis Bach #P243 OpenReview ↗ NTK Regression under dual power-law model: Deterministic Equivalents via SDE and PDE Methods Collin Cranston, Zhichao Wang, Todd Kemp 3:00–5:00 PM CET · Paris Paris Posters Poster Session 6 Palais des congrès Poster Hall · 2 papers #P172 Evaluations & Datasets Track OpenReview ↗ PieArena: Ranking and Profiling Language Agents in Realistic Negotiation Scenarios Yu Zhu, Sasha Cui, Will S Dufallo, Runzhi Jin, Zhen Xu, Linjun Zhang, Daylian M Cain #P295 OpenReview ↗ Learning to Discover Iterative Spectral Algorithms Zihang Liu, Oleg Balabanov, Yaoqing Yang, Michael Mahoney 10:00 AM–1:00 PM EST · Atlanta Atlanta Posters Poster Session 5 Hall C1 · Georgia World Congress Center · 6 papers #A316 OpenReview ↗ Frontier Language Models Struggle to Copy: Text Can Be Better Viewed in 2D Haodong Wen, Yiran Zhang, Yingfa Chen, Kaifeng Lyu #A319 OpenReview ↗ Demystifying Numerical Errors in LLM Inference: Achieving Reproducible Inference for Mission-Critical Tasks with HEAL Zhenting Zhu, Lucas Thai, Shan Yu, Yicheng Liu, Yifan Qiao, Chenxi Wang, Harry Xu, Junyi Shu #A607 OpenReview ↗ Test-Time Gradient Guidance of Flow Policies in Reinforcement Learning Zhiyuan (Paul) Zhou, Andy Peng, Charles Xu, Qiyang Li, Jost Springenberg, Kevin Frans, Sergey Levine #A613 OpenReview ↗ Approximation Algorithms for GPU Pricing under Finite Capacity Yaolong Yu, Hanrui Zhang, Zeyu Zheng, Kirthevasan Kandasamy #A1019 OpenReview ↗ Language Model Goal Selection Differs from Humans' in a Self-Directed Learning Task Gaia Molinaro, Dave August, Danielle Perszyk, Anne Collins #A1117 Spotlight Evaluations & Datasets Track OpenReview ↗ EVALUATION CARDS: An Interpretive Layer for AI Evaluation Reporting Avijit Ghosh, Anka Reuel-Lamparth, Wm. Matthew Kennedy, Jenny Chim, Yilin Huang, Srishti Yadav, Anastassia Kornilova, Damian Stachura, Kevin Klyman, Jennifer Mickel, and 38 more authors Felix Friedrich, Max Lamparth, Jan Batzner, Anoop Mishra, Jeba Sania, Eliya Habba, Nathan Heath, Shalaleh Rismani, Usman Gohar, Andrea Loehr, David Manheim, Ruchira Dhar, Sree Harsha Nelaturu, Aarush Sinha, Leshem Choshen, Yixiong Hao, Yanan Long, Andrew Tran, Drishti Sharma, Ishan Khire, Amit Saha, Subramanyam Sahoo, Michael Hardy, Michael A. Riegler, Kabir Manghnani, Michelle Lin, Nancy Jiang, Asaf Yehudai, Nuno Moniz, Yacine Jernite, Zeerak Talat, Stella Biderman, Mubashara Akhtar, Jessica Ji, Aris Hofmann, Mykel J Kochenderfer, Sanmi Koyejo, Irene Solaiman Listed with a UC Berkeley affiliation: Jennifer Mickel 3:30–4:30 PM EST · Atlanta Atlanta Oral Orals 3B · Benchmarks & Evaluation Methodology C111-112 · Georgia World Congress Center · 1 paper 3:30–3:45 PM EST Oral Evaluations & Datasets Track OpenReview ↗ MLS-Bench: A Holistic and Rigorous Assessment of AI Systems on Building Better AI Bohan Lyu, Yucheng Yang, Siqiao Huang, Jiaru Zhang, Qixin Xu, Xinghan Li, Xinyang Han, Yicheng Zhang, Huaqing Zhang, Runhan Huang, Kaicheng Yang, Zitao Chen, Wentao Guo, Junlin Yang, Xinyue Ai, Wenhao Chai, Yadi Cao, Ziran Yang, Kun Wang, Dapeng Jiang, Huan-ang Gao, Shange Tang, Chengshuai Shi, Simon Du, Max Simchowitz, Jiantao Jiao, Dawn Song, Chi Jin Authors listed under Wednesday, Atlanta Poster Session 2 Also at Poster Session 2 · Wed Dec 9, 4:30–7:30 PM EST · #A1317 4:30–7:30 PM EST · Atlanta Atlanta Posters Poster Session 6 Hall C1 · Georgia World Congress Center · 13 papers #A213 Evaluations & Datasets Track OpenReview ↗ MCP-Atlas: A Large-Scale Benchmark for Tool-Use Competency with Real MCP Servers Chaithanya Bandi, Razvan-Gabriel Dumitru, Ben Hertzberg, Divyansh Agarwal, Geobio Boo, Tejas Polakam, Jeff Da, HiJae Kim, Vipul Gupta, Manasi Sharma, Andrew Park, Martin Villanueva Dimakis, Ernesto G Montoya, Rafael Cruz, MohammadHossein Rezaei, Chetan Rane, Daniel Y Zhang, Brad Kenstler, Bing Liu #A406 OpenReview ↗ Continuity Laws for Sequential Models Annan Yu, Dongwei Lyu, N. Benjamin Erichson #A606 OpenReview ↗ Learning Process Rewards via Visitation Matching for Efficient RL Raymond Tsao, Andrew Wagenmaker, Sergey Levine #A610 OpenReview ↗ Evolving Agent Teams Shiyi Cao, Ziming Mao, Dacheng Li, Joseph Gonzalez, Ion Stoica #A709 Evaluations & Datasets Track OpenReview ↗ GPT-Image-Edit-1M: An Auditable Million-Scale Dataset for Instruction-Guided Image Editing Yuhan Wang, Siwei Yang, Bingchen Zhao, Letian Zhang, Jiawei Mao, Juncheng Wu, Zeyu Zheng, Huaxiu Yao, Qing Liu, Cihang Xie, Yuyin Zhou #A812 OpenReview ↗ PM1: A Multimodal Foundation Model for Genomes, Phenotypes, and Images at Biobank Scale Christophe Thomassin, Marçal Comajoan Cara, Margarita Geleta, David Bonet, Benet O Sabat, Daniel Mas Montserrat, Alexander Ioannidis #A905 OpenReview ↗ Prototypes of the Mind: A Unified Framework for Probing the Visual Brain Shi Chen, Seoyoung Ahn, Doris Tsao #A926 Evaluations & Datasets Track OpenReview ↗ JobBench: Aligning Agent Work With Human Will Yuetai Li, Yichen Feng, Zhangchen Xu, Zixian Ma, Kaiyuan Zheng, Fengqing Jiang, Xinghua Sun, Rulin Shao, Zichen Chen, Yue Huang, Xinyang Han, Brian Lee, Kayla Xu, Shenglai Zeng, Hang Hua, Xiangliang Zhang, Basel Alomair, Ranjay Krishna, Luke Zettlemoyer, Pang Wei Koh, Bhaskar Ramasubramanian, Luyao Niu, Xiang Yue, Radha Poovendran #A1022 OpenReview ↗ How to Have a Sensitive Debate: An Instance-Optimal Protocol for AI Debate Jiawei Li, Zhiyang Xun, Lijie Chen, Jonah Brown-Cohen #A1118 OpenReview ↗ AstraFlow: Dataflow-Oriented Reinforcement Learning for Agentic LLMs Haizhong Zheng, Yizhuo Di, Jiahui Wang, Shuowei Jin, Xueshen Liu, Yongji Wu, Zhuoqing Morley Mao, Ion Stoica, Jiawei Zhao, Beidi Chen #A1125 Spotlight OpenReview ↗ Arena-T2I Hard: Benchmarking and Improving Faithfulness with Dependency-Aware Checklist Rewards Yuanhao Ban, Tong Xie, Sohyun An, Yunqi Hong, Evan Frick, I-Hung Hsu, Wei-Lin Chiang, Ion Stoica, Cho-Jui Hsieh #A1212 Evaluations & Datasets Track OpenReview ↗ Agents' Last Exam Yiyou Sun, Xinyang Han, Weichen Zhang, Yuanbo Pang, Tianyu Wang, Yuhan Cao, Yixiao Huang, Christopher Duroiu, Haoyun Zhang, Jeffrey Lin, and 252 more authors Weishu Zhang, Tianren Zeng, Ying Yan, Bo Liu, Hanson Wen, Mingyang Xu, Xiaoyuan Liu, Zimeng Chen, Weiyan Shi, Amanda Dsouza, Vincent Chen, Yushan Li, Wenxi Deng, Huiqi Wang, Justin Xu, Tao Sun, Zhun Wang, Chris Liu, Yafei Cheng, Rongwang Hu, Aras Bacho, Shengcao Cao, Zengyi Qin, Yixiong Chen, Hengduan Fan, Hao Liu, Lin Zeng, Shashank M Bharadwaj, Litian Gong, Maojia Song, Ruheng Wang, Zongzheng Zhang, Jianhong Tu, Zhonghua Wang, Zheng Zhang, Zijiao Chen, Yanqiong Jiang, Zhendong Li, Bohan Lyu, Ma Chang, Peiran Xu, Benran Zhang, Shangding Gu, Haoyue Hua, Haoyang Li, Wanzhe Liao, Chengzhi Liu, Junbo Peng, Zechen Xu, Bo Chen, Jiayi Cheng, Yi Jiang, Maggie Kuang, Yuan Li, Youbang Pan, Ziyan Rao, Alexander Schubert, Ivan Shen, Vincent Siu, Xiatao Sun, Xiaopan Zhang, Yuchen Zhu, Ishaan S Chandok, Lei Ding, Jingxuan Fan, Andrew Glover, Jiaming Hu, Yiran HU, Wenbo Huang, Haoran Jin, Lukas Kim, Ming Liu, Alireza Rafiei, Kunyang Sun, Ting Sun, Yingze Wang, Yixin Wang, Hanwen Xing, Sihan Xu, Yuzheng Xu, Zhongxing Xu, Zhiling Yan, Boqin Yuan, Ruiqi Zhang, Yifan Zhang, Zibo Zhao, Haoyue Bai, Carlo Bosio, Joe Cavanagh, Tianxing Chen, Yipu Chen, CHENYU ZHU, Chen Dai, Stefano De Castro, Yunfu Deng, Kaustubh Dhole, Jiayuan Ding, Chenchen Du, Zhehang Du, Hao Fan, Run-Ze Fan, Hengyu Fu, Shi Gu, Yifan Gu, Baihe Huang, Baixiang Huang, Ran Jin, Xin Lan, Joseph Lee, Deren Lei, Chenyu Li, Daofeng Li, Jingyan Li, Yi Li, Yuangang Li, Zhixu Li, Yinsheng Li, Wenyu Liang, Longtai Liao, Kevin Qinghong Lin, Zeyi (Andy) Liu, Jiaming Liu, Kaiyuan Liu, Xuan Liu, Pan Lu, Yicheng Lyu, Qiuyang Mang, Kyle Montgomery, Ruoxi Ning, Jorin Overwiening, Xu Pan, Core Francisco Park, Justin Purnomo, Scott Rankin, Bixuan Ren, HaoYang Shang, Hejia Shen, JIAWEI SHEN, Shi Qiu, Tianneng Shi, Jonah So, Vladislav Susoy, Haocheng Wang, Jialu Wang, Wei Wang, Xinyu J Wang, Zehao Wang, Ruoxi Wu, Dehao Wu, Fangyu Wu, Mengyuan Wu, Yu Wu, Yuchen Wu, Yuhao Wu, Qingpo Wuwu, Weihang Xiao, Yongyi Xiong, Fan Xu, Ruiling Xu, Mingxuan Yan, Benjamin Yang, Jirong Yang, Xiaoli Yang, Yushi Yang, Haoran Ye, Xiaohu Yu, Zhengming Yu, Chenlong Zhang, Chi Zhang, Hanning Zhang, Hanwen Zhang, Junge Zhang, Kunpeng Zhang, Song Zhang, Wenjin Zhang, Wenshuo Zhang, Qijian Zhao, Yimin Zhao, Yuhaohua Zheng, Liwei Zhou, Tianyue Zhou, Sichen Zhu, Yan Zhu, Yishu Zhu, Jerry Zuo, Chonghao Cai, Helena Casademunt, Cheng Cheng, Nawen Deng, Rao Fu, Yifan Han, He Ren, Zhenyu He, Qiao Jin, Langlang Li, Yuetai Li, Lu Lu, Luqing Zhou, Subhabrata Mukherjee, Yunqi Ouyang, Yin Ren, Dawei Shi, Haoran Wu, Zhiyue Wu, Hannah Yao, Zhuoran Yi, Jenny Yu, Rhea Zhan, Hang Zhou, Shiqiao Zhu, Junfan Zhu, Zhen Dong, Ali Emami, Yanjun Gao, Haimin Hu, Erika J Schneider, Zhenglu Li, Jiachen Li, Lihui Liu, Murphy Niu, Yi Shao, Wenqi Shi, Lichao Sun, Jianxin Sun, Chenguang Wang, Xuhai \"Orson\" Xu, Huaxiu Yao, Aylin Caliskan, Jing Huang, Yang Liu, Mark W Mueller, Russell Poldrack, Sanjiv R Das, Zhiyong Lu, Radha Poovendran, Somayeh Sojoudi, Costas J Spanos, Molei Tao, Mikko Tolonen, Ting Wang, Alan Yuille, Patrick Bryant, Carl Boettiger, Arvind Rao, Tapio Schneider, Georgios N Yannakakis, Laure Zanna, Ida Sim, Tarek Zohdi, Jack Gallant, Teresa Head-Gordon, Dawn Song Listed with a UC Berkeley affiliation: Yiyou Sun, Xinyang Han, Yuanbo Pang, Yuhan Cao, Yixiao Huang, Jeffrey Lin, Weishu Zhang, Tianren Zeng, Hanson Wen, Xiaoyuan Liu, Yushan Li, Wenxi Deng, Huiqi Wang, Tao Sun, Zhun Wang, Bohan Lyu, Maggie Kuang, Alexander Schubert, Lukas Kim, Kunyang Sun, Yingze Wang, Ruiqi Zhang, Carlo Bosio, Joe Cavanagh, Stefano De Castro, Hengyu Fu, Yi Li, Qiuyang Mang, Justin Purnomo, Scott Rankin, Tianneng Shi, Haocheng Wang, Ruoxi Wu, Fan Xu, Tianyue Zhou, Yan Zhu, Yishu Zhu, Rao Fu, Zhenyu He, Langlang Li, Lu Lu, Rhea Zhan, Mark W Mueller, Somayeh Sojoudi, Costas J Spanos, Carl Boettiger, Ida Sim, Tarek Zohdi, Teresa Head-Gordon, Dawn Song #A1218 OpenReview ↗ NitroBox: Lightning-Fast Sandbox for Large-Scale RL Training Yuzhou Nie, Ruilin Zhou, Zhaorun Chen, Jingyang Zhang, Yan Shao, Hongwei Li, Bo Li, Dawn Song, Wenbo Guo Saturday , December 12 Workshops 1 workshop 8:00 AM–5:00 PM EST · Atlanta Atlanta Workshop Dynamics at the Frontiers of Optimization, Sampling, and Games C101 (Aud) · Georgia World Congress Center Michael I. Jordan Workshop organizer, with Zhiyu He, Jiaming Liang, Wenlong Mou, Michael Muehlebach, Purnamrita Sarkar, Molei Tao and Andre Wibisono. Workshop page on neurips.cc ↗ About this schedule Schedule compiled from the official NeurIPS 2026 program on neurips.cc (the orals and posters data feed, the tutorial and workshop listings, and the dates and committees pages), retrieved December 2, 2026. Session times, rooms and poster positions may change; check the official program on the day. Coverage includes 224 papers accepted to the main track, the Evaluations & Datasets Track and the Position Paper Track. Workshop papers, workshop speakers, competitions and expo events are not covered. The program lists tutorial presenters and workshop organizers by name only, so BAIR faculty were identified there by matching names against the BAIR faculty list. Affiliations come from each author's NeurIPS profile as published in the program data. 24 of the 2,366 author entries on these papers have no affiliation listed, and a paper whose Berkeley authors list a different institution, or none, will be missing from this page. NeurIPS 2026 ↗ Official dates ↗ Official paper list ↗ BAIR faculty ↗ Back to top ↑ (function () { \"use strict\"; var root = document.querySelector(\".neurips\"); if (!root) return; function byId(id) { return document.getElementById(id); } function list(sel, el) { return Array.prototype.slice.call((el || root).querySelectorAll(sel)); } function norm(s) { return s.normalize(\"NFKD\").replace(/[̀-ͯ]/g, \"\").toLowerCase(); } var search = byId(\"neurips-search\"), site = byId(\"neurips-site\"), type = byId(\"neurips-type\"); var status = byId(\"neurips-status\"), empty = byId(\"neurips-empty\"); var all = {}; /* Search text is built once, before the page's math typesetting rewrites any titles. */ var sessions = list(\".neurips-session\").map(function (el) { var head = norm(el.querySelector(\".neurips-time\").textContent + \" \" + el.querySelector(\".neurips-head\").textContent); var cards = list(\".neurips-paper\", el).map(function (c) { all[c.getAttribute(\"data-paper\")] = 1; return { el: c, id: c.getAttribute(\"data-paper\"), tier: c.getAttribute(\"data-tier\") || \"\", track: c.getAttribute(\"data-track\") || \"\", hay: head + \" \" + norm(c.textContent) }; }); var n = el.querySelector(\".neurips-n\"); return { el: el, kind: el.getAttribute(\"data-kind\"), site: el.getAttribute(\"data-site\"), cards: cards, n: n, label: n ? n.textContent : \"\", hay: norm(el.textContent), chip: root.querySelector('.neurips-jump a[href=\"#' + el.id + '\"]') }; }); var days = list(\".neurips-day\").map(function (el) { return { el: el, sessions: list(\".neurips-session\", el), jump: el.querySelector(\".neurips-jump\") }; }); var total = Object.keys(all).length; function plural(n, word) { return n + \" \" + word + (n === 1 ? \"\" : \"s\"); } function filter() { var tokens = norm(search.value.trim()).split(/\\s+/).filter(Boolean), t = type.value, where = site.value; var perPaper = t === \"spotlight\" || t === \"ed\" || t === \"position\"; var shown = {}, visible = 0; function has(hay) { return tokens.every(function (k) { return hay.indexOf(k) !== -1; }); } sessions.forEach(function (s) { var ok = !where || s.site === where; if (ok && t && !perPaper) ok = t === \"event\" ? (s.kind === \"tutorial\" || s.kind === \"workshop\") : s.kind === t; var any = false; if (s.cards.length) { var m = 0; s.cards.forEach(function (c) { var hit = ok && (!perPaper || c.tier === t || c.track === t) && has(c.hay); c.el.hidden = !hit; if (hit) { m++; shown[c.id] = 1; } }); any = m > 0; if (s.n) s.n.textContent = m === s.cards.length || m === 0 ? s.label : m + \" of \" + s.label; } else { any = ok && !perPaper && has(s.hay); } s.el.hidden = !any; if (s.chip) s.chip.hidden = !any; if (any) visible++; }); days.forEach(function (d) { var left = d.sessions.filter(function (s) { return !s.hidden; }).length; d.el.hidden = left === 0; if (d.jump) d.jump.hidden = left 0; status.textContent = (!tokens.length && !t && !where) ? \"Showing all \" + plural(total, \"paper\") + \" in \" + plural(visible, \"session\") : plural(Object.keys(shown).length, \"paper\") + \" in \" + plural(visible, \"matching session\"); } function reset() { search.value = \"\"; site.value = \"\"; type.value = \"\"; filter(); } root.querySelector(\".neurips-tools\").hidden = false; search.addEventListener(\"input\", filter); site.addEventListener(\"change\", filter); type.addEventListener(\"change\", filter); byId(\"neurips-reset\").addEventListener(\"click\", function () { reset(); search.focus(); }); list(\".neurips-nav a, .neurips-see a\").forEach(function (a) { a.addEventListener(\"click\", reset); }); window.addEventListener(\"beforeprint\", reset); filter(); })();",
+      "summary_ko": "BAIR Blog가 공개한 소식으로, 파운데이션 모델 분야의 언어 모델 변화에 초점을 둡니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다. 실제 환경으로 옮겼을 때 발생하는 성능 저하를 줄이는 것이 핵심 동기입니다.",
+      "contribution_ko": "새 데이터셋 또는 데이터 구성 절차를 제시해 학습과 평가에 사용할 수 있는 재현 가능한 기반을 넓힙니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
+      "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
+      "published_at": "2026-12-04T09:00:00+00:00",
+      "date_label": "2026.12.04",
+      "authors": [],
+      "keywords": [
+        "Foundation Models",
+        "Language Models",
+        "language model",
+        "large language model"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Language Models",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "언어 모델",
+      "classification_confidence": 0.74,
+      "matched_terms": [
+        "language model",
+        "large language model",
+        "llm"
+      ],
+      "importance_score": 92,
+      "importance_label": "핵심",
+      "importance_reason": "급상승 주제 · 24시간 내"
+    },
+    {
       "external_id": "rss:hugging-face:5eca8860eaebf67e99754b5d",
       "type": "news",
       "source": "Hugging Face",
@@ -1480,9 +1573,9 @@ window.RESEARCH_DATA = {
       "secondary_topic_ko": "분류 검토 필요",
       "classification_confidence": 0.18,
       "matched_terms": [],
-      "importance_score": 49,
+      "importance_score": 45,
       "importance_label": "일반",
-      "importance_reason": "24시간 내"
+      "importance_reason": "최신 자료"
     },
     {
       "external_id": "rss:openai-news:d5586bff1aad9fb6a4c5d0d1",
@@ -1507,9 +1600,9 @@ window.RESEARCH_DATA = {
       "secondary_topic_ko": "분류 검토 필요",
       "classification_confidence": 0.18,
       "matched_terms": [],
-      "importance_score": 53,
-      "importance_label": "주목",
-      "importance_reason": "24시간 내 · 주요 연구 채널"
+      "importance_score": 49,
+      "importance_label": "일반",
+      "importance_reason": "최신 자료 · 주요 연구 채널"
     },
     {
       "external_id": "rss:nvidia-technical-blog:177d0048292d5280d0fbf5a6",
@@ -1541,9 +1634,9 @@ window.RESEARCH_DATA = {
         "protein",
         "drug discovery"
       ],
-      "importance_score": 59,
+      "importance_score": 55,
       "importance_label": "주목",
-      "importance_reason": "24시간 내 · 주요 연구 채널"
+      "importance_reason": "최신 자료 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.06322",
@@ -1590,9 +1683,9 @@ window.RESEARCH_DATA = {
         "agentic",
         "ai agent"
       ],
-      "importance_score": 87,
+      "importance_score": 81,
       "importance_label": "핵심",
-      "importance_reason": "급상승 주제 · 신규 논문"
+      "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
       "external_id": "arxiv:2612.06321",
@@ -1623,7 +1716,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.CL"
       ],
-      "importance_score": 93,
+      "importance_score": 89,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -1658,9 +1751,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "robustness"
       ],
-      "importance_score": 61,
+      "importance_score": 57,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.06319",
@@ -1697,7 +1790,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "language model"
       ],
-      "importance_score": 95,
+      "importance_score": 91,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -1734,9 +1827,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "low-rank"
       ],
-      "importance_score": 61,
+      "importance_score": 57,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.06316",
@@ -1774,9 +1867,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "model compression"
       ],
-      "importance_score": 61,
+      "importance_score": 57,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.06315",
@@ -1823,9 +1916,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "image generation"
       ],
-      "importance_score": 62,
+      "importance_score": 58,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.06314",
@@ -1859,9 +1952,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.CV"
       ],
-      "importance_score": 59,
+      "importance_score": 55,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.06312",
@@ -1893,7 +1986,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "video diffusion"
       ],
-      "importance_score": 77,
+      "importance_score": 73,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -1931,9 +2024,9 @@ window.RESEARCH_DATA = {
         "text-to-image",
         "diffusion model"
       ],
-      "importance_score": 64,
+      "importance_score": 60,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.06310",
@@ -1966,7 +2059,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "video generation"
       ],
-      "importance_score": 76,
+      "importance_score": 72,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -2000,7 +2093,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "vision-language"
       ],
-      "importance_score": 77,
+      "importance_score": 72,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -2033,7 +2126,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.LG"
       ],
-      "importance_score": 75,
+      "importance_score": 70,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -2069,7 +2162,7 @@ window.RESEARCH_DATA = {
         "manipulation",
         "grasping"
       ],
-      "importance_score": 89,
+      "importance_score": 85,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -2102,7 +2195,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.LG"
       ],
-      "importance_score": 75,
+      "importance_score": 70,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -2135,8 +2228,8 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 80,
-      "importance_label": "핵심",
+      "importance_score": 76,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -2169,7 +2262,7 @@ window.RESEARCH_DATA = {
         "language model",
         "transformer language"
       ],
-      "importance_score": 96,
+      "importance_score": 92,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -2207,9 +2300,9 @@ window.RESEARCH_DATA = {
         "text-to-image",
         "diffusion model"
       ],
-      "importance_score": 62,
+      "importance_score": 58,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.06301",
@@ -2241,9 +2334,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "agentic"
       ],
-      "importance_score": 86,
+      "importance_score": 80,
       "importance_label": "핵심",
-      "importance_reason": "급상승 주제 · 신규 논문"
+      "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
       "external_id": "arxiv:2612.06298",
@@ -2279,9 +2372,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "diffusion model"
       ],
-      "importance_score": 62,
+      "importance_score": 58,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.06297",
@@ -2321,7 +2414,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "multimodal"
       ],
-      "importance_score": 76,
+      "importance_score": 71,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -2356,9 +2449,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "reasoning"
       ],
-      "importance_score": 62,
+      "importance_score": 58,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.06292",
@@ -2392,9 +2485,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "spatial intelligence"
       ],
-      "importance_score": 61,
+      "importance_score": 57,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "rss:nvidia-technical-blog:770d67b2e426ec0ff7b879c8",
@@ -2421,9 +2514,9 @@ window.RESEARCH_DATA = {
       "secondary_topic_ko": "분류 검토 필요",
       "classification_confidence": 0.18,
       "matched_terms": [],
-      "importance_score": 53,
-      "importance_label": "주목",
-      "importance_reason": "24시간 내 · 주요 연구 채널"
+      "importance_score": 49,
+      "importance_label": "일반",
+      "importance_reason": "최신 자료 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.06289",
@@ -2460,7 +2553,7 @@ window.RESEARCH_DATA = {
         "robotic",
         "manipulation"
       ],
-      "importance_score": 90,
+      "importance_score": 86,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -2507,9 +2600,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "agentic"
       ],
-      "importance_score": 86,
+      "importance_score": 80,
       "importance_label": "핵심",
-      "importance_reason": "급상승 주제 · 신규 논문"
+      "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
       "external_id": "arxiv:2612.06281",
@@ -2539,7 +2632,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "alignment"
       ],
-      "importance_score": 79,
+      "importance_score": 74,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -2579,8 +2672,8 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 80,
-      "importance_label": "핵심",
+      "importance_score": 76,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -2616,8 +2709,8 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 80,
-      "importance_label": "핵심",
+      "importance_score": 76,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -2656,7 +2749,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.LG"
       ],
-      "importance_score": 75,
+      "importance_score": 70,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -2694,8 +2787,8 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 80,
-      "importance_label": "핵심",
+      "importance_score": 76,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -2732,9 +2825,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.CV"
       ],
-      "importance_score": 59,
+      "importance_score": 55,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.06272",
@@ -2767,7 +2860,7 @@ window.RESEARCH_DATA = {
         "robot",
         "robotic"
       ],
-      "importance_score": 91,
+      "importance_score": 87,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -2796,9 +2889,9 @@ window.RESEARCH_DATA = {
       "secondary_topic_ko": "분류 검토 필요",
       "classification_confidence": 0.18,
       "matched_terms": [],
-      "importance_score": 53,
-      "importance_label": "주목",
-      "importance_reason": "24시간 내 · 주요 연구 채널"
+      "importance_score": 49,
+      "importance_label": "일반",
+      "importance_reason": "최신 자료 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.06259",
@@ -2831,7 +2924,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "robot"
       ],
-      "importance_score": 89,
+      "importance_score": 85,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -2869,9 +2962,9 @@ window.RESEARCH_DATA = {
         "reasoning",
         "verifier"
       ],
-      "importance_score": 63,
+      "importance_score": 59,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.06255",
@@ -2903,9 +2996,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "gaussian splatting"
       ],
-      "importance_score": 62,
+      "importance_score": 58,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.06254",
@@ -2939,8 +3032,8 @@ window.RESEARCH_DATA = {
         "benchmark",
         "evaluation"
       ],
-      "importance_score": 82,
-      "importance_label": "핵심",
+      "importance_score": 78,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -2978,9 +3071,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "agentic"
       ],
-      "importance_score": 86,
+      "importance_score": 80,
       "importance_label": "핵심",
-      "importance_reason": "급상승 주제 · 신규 논문"
+      "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
       "external_id": "arxiv:2612.06251",
@@ -3011,8 +3104,8 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 80,
-      "importance_label": "핵심",
+      "importance_score": 76,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -3048,8 +3141,8 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 80,
-      "importance_label": "핵심",
+      "importance_score": 76,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -3081,7 +3174,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "llm"
       ],
-      "importance_score": 96,
+      "importance_score": 92,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -3116,9 +3209,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "representation learning"
       ],
-      "importance_score": 62,
+      "importance_score": 58,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.06237",
@@ -3151,7 +3244,7 @@ window.RESEARCH_DATA = {
         "vision-language",
         "vlm"
       ],
-      "importance_score": 78,
+      "importance_score": 73,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -3186,7 +3279,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "robot"
       ],
-      "importance_score": 88,
+      "importance_score": 84,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -3221,7 +3314,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "alignment"
       ],
-      "importance_score": 79,
+      "importance_score": 74,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -3254,9 +3347,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "proof assistant"
       ],
-      "importance_score": 61,
+      "importance_score": 57,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.06227",
@@ -3288,9 +3381,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "verifier"
       ],
-      "importance_score": 62,
+      "importance_score": 58,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.06225",
@@ -3326,8 +3419,8 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "alignment"
       ],
-      "importance_score": 80,
-      "importance_label": "핵심",
+      "importance_score": 75,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -3369,7 +3462,7 @@ window.RESEARCH_DATA = {
         "robotic",
         "manipulation"
       ],
-      "importance_score": 89,
+      "importance_score": 85,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -3408,8 +3501,8 @@ window.RESEARCH_DATA = {
         "benchmark",
         "evaluation"
       ],
-      "importance_score": 82,
-      "importance_label": "핵심",
+      "importance_score": 78,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -3444,7 +3537,7 @@ window.RESEARCH_DATA = {
         "large language model",
         "llm"
       ],
-      "importance_score": 98,
+      "importance_score": 94,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -3484,9 +3577,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "diffusion model"
       ],
-      "importance_score": 61,
+      "importance_score": 57,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.06206",
@@ -3516,8 +3609,8 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "evaluation"
       ],
-      "importance_score": 80,
-      "importance_label": "핵심",
+      "importance_score": 76,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -3550,9 +3643,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "3d reconstruction"
       ],
-      "importance_score": 62,
+      "importance_score": 58,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.06200",
@@ -3584,7 +3677,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "neural network"
       ],
-      "importance_score": 77,
+      "importance_score": 72,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -3623,9 +3716,9 @@ window.RESEARCH_DATA = {
         "world model",
         "world-model"
       ],
-      "importance_score": 62,
+      "importance_score": 58,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "rss:nvidia-technical-blog:e6217595a31a70e5247e9461",
@@ -3655,9 +3748,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "agentic"
       ],
-      "importance_score": 81,
-      "importance_label": "핵심",
-      "importance_reason": "급상승 주제 · 24시간 내"
+      "importance_score": 75,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.06192",
@@ -3699,7 +3792,7 @@ window.RESEARCH_DATA = {
         "language model",
         "llm"
       ],
-      "importance_score": 97,
+      "importance_score": 93,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -3734,9 +3827,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "model predictive control"
       ],
-      "importance_score": 61,
+      "importance_score": 57,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.06186",
@@ -3767,7 +3860,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.LG"
       ],
-      "importance_score": 75,
+      "importance_score": 70,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -3811,7 +3904,7 @@ window.RESEARCH_DATA = {
         "robot",
         "manipulation"
       ],
-      "importance_score": 90,
+      "importance_score": 86,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -3851,8 +3944,8 @@ window.RESEARCH_DATA = {
         "benchmark",
         "evaluation"
       ],
-      "importance_score": 82,
-      "importance_label": "핵심",
+      "importance_score": 78,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -3884,7 +3977,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.LG"
       ],
-      "importance_score": 75,
+      "importance_score": 70,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -3920,7 +4013,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "optimization"
       ],
-      "importance_score": 77,
+      "importance_score": 72,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -3955,9 +4048,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "graph neural"
       ],
-      "importance_score": 61,
+      "importance_score": 57,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.06175",
@@ -3988,7 +4081,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "optimization"
       ],
-      "importance_score": 78,
+      "importance_score": 73,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -4025,9 +4118,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.AI"
       ],
-      "importance_score": 83,
-      "importance_label": "핵심",
-      "importance_reason": "급상승 주제 · 신규 논문"
+      "importance_score": 77,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
       "external_id": "arxiv:2612.06170",
@@ -4058,9 +4151,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "verifier"
       ],
-      "importance_score": 61,
+      "importance_score": 57,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.06169",
@@ -4100,7 +4193,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "vision-language"
       ],
-      "importance_score": 76,
+      "importance_score": 71,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -4129,9 +4222,9 @@ window.RESEARCH_DATA = {
       "secondary_topic_ko": "분류 검토 필요",
       "classification_confidence": 0.18,
       "matched_terms": [],
-      "importance_score": 53,
-      "importance_label": "주목",
-      "importance_reason": "24시간 내 · 주요 연구 채널"
+      "importance_score": 49,
+      "importance_label": "일반",
+      "importance_reason": "최신 자료 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.06167",
@@ -4166,8 +4259,8 @@ window.RESEARCH_DATA = {
         "benchmark",
         "evaluation"
       ],
-      "importance_score": 81,
-      "importance_label": "핵심",
+      "importance_score": 77,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -4202,8 +4295,8 @@ window.RESEARCH_DATA = {
         "benchmark",
         "leaderboard"
       ],
-      "importance_score": 81,
-      "importance_label": "핵심",
+      "importance_score": 77,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -4240,9 +4333,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "world model"
       ],
-      "importance_score": 62,
+      "importance_score": 58,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.06157",
@@ -4277,7 +4370,7 @@ window.RESEARCH_DATA = {
         "large language model",
         "llm"
       ],
-      "importance_score": 96,
+      "importance_score": 92,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -4310,9 +4403,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "object detection"
       ],
-      "importance_score": 62,
+      "importance_score": 58,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.06153",
@@ -4359,7 +4452,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "robot"
       ],
-      "importance_score": 88,
+      "importance_score": 84,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -4395,7 +4488,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "machine learning"
       ],
-      "importance_score": 78,
+      "importance_score": 73,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -4448,7 +4541,7 @@ window.RESEARCH_DATA = {
         "robot",
         "manipulation"
       ],
-      "importance_score": 90,
+      "importance_score": 86,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -4493,9 +4586,9 @@ window.RESEARCH_DATA = {
         "retrieval-augmented",
         "rag"
       ],
-      "importance_score": 62,
+      "importance_score": 58,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.06139",
@@ -4526,9 +4619,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "ai agent"
       ],
-      "importance_score": 86,
+      "importance_score": 80,
       "importance_label": "핵심",
-      "importance_reason": "급상승 주제 · 신규 논문"
+      "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
       "external_id": "arxiv:2612.06138",
@@ -4561,8 +4654,8 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "evaluation"
       ],
-      "importance_score": 80,
-      "importance_label": "핵심",
+      "importance_score": 76,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -4605,9 +4698,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "tool-using"
       ],
-      "importance_score": 86,
+      "importance_score": 80,
       "importance_label": "핵심",
-      "importance_reason": "급상승 주제 · 신규 논문"
+      "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
       "external_id": "arxiv:2612.06134",
@@ -4648,9 +4741,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "agentic"
       ],
-      "importance_score": 86,
+      "importance_score": 80,
       "importance_label": "핵심",
-      "importance_reason": "급상승 주제 · 신규 논문"
+      "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
       "external_id": "rss:nvidia-technical-blog:cf37e461639ff7567a274d88",
@@ -4682,9 +4775,9 @@ window.RESEARCH_DATA = {
         "robot",
         "robotic"
       ],
-      "importance_score": 87,
+      "importance_score": 83,
       "importance_label": "핵심",
-      "importance_reason": "급상승 주제 · 24시간 내"
+      "importance_reason": "급상승 주제 · 최신 자료"
     },
     {
       "external_id": "rss:hugging-face:c86dc9c84cf7f4909bc18a79",
@@ -4712,9 +4805,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "language model"
       ],
-      "importance_score": 88,
+      "importance_score": 84,
       "importance_label": "핵심",
-      "importance_reason": "급상승 주제 · 24시간 내"
+      "importance_reason": "급상승 주제 · 최신 자료"
     },
     {
       "external_id": "rss:openai-news:4cb875fa8c036c79f5f03afb",
@@ -4739,9 +4832,9 @@ window.RESEARCH_DATA = {
       "secondary_topic_ko": "분류 검토 필요",
       "classification_confidence": 0.18,
       "matched_terms": [],
-      "importance_score": 53,
-      "importance_label": "주목",
-      "importance_reason": "24시간 내 · 주요 연구 채널"
+      "importance_score": 49,
+      "importance_label": "일반",
+      "importance_reason": "최신 자료 · 주요 연구 채널"
     },
     {
       "external_id": "rss:openai-news:945434b71ed25cba06492454",
@@ -4769,9 +4862,42 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "alignment"
       ],
-      "importance_score": 76,
+      "importance_score": 71,
       "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 24시간 내"
+      "importance_reason": "주제 모멘텀 · 최신 자료"
+    },
+    {
+      "external_id": "rss:bair-blog:519edb7577475dd8d7ea5f0e",
+      "type": "news",
+      "source": "BAIR Blog",
+      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+      "summary": "FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics. Each task is built from a published paper: we delete the paper’s key contribution from its repository and ask an agent to write it back. The agent passes only if its version is better than the authors’ own code. … The 48 public tasks, grouped by domain: from databases, MLSys and HPC to cryptography, security and robotics. An agent has five hours on each task. While it works, a judge scores its patches on development workloads, and at the end it makes a single submission to a hidden suite. That submission must beat the authors’ code on every metric and every held-out workload. We evaluated 20 models. Claude Opus 5.5 passes the most tasks, 28 of 48 (58%), followed by Gemini 4 Carbon and Gemini 4 Argon with 26 each and Claude Sonnet 5.5 with 24. The lead is narrow: less than one point separates the top three models on our capability index (FCI). The question we actually care about Think about what a second-year PhD student does most weeks. They pick up a published system, inherit its codebase, swap out one component, rerun the paper’s workloads, and check whether they beat the original numbers. A huge share of computer science R&D looks exactly like this. So the question we wanted to answer is not “can an agent solve a puzzle?” but “can an agent do that week of work?” Existing benchmarks don’t quite get there. Open-ended contest benchmarks, including our own FrontierCS 1, hand the agent a problem statement and grade one program after the run ends. Benchmarks that do drop the agent into a real environment tend to grade against unit tests or a leaderboard, stay inside machine learning, or compare against a rubric or a re-implementation instead of the authors’ actual code. FrontierCS 2 closes that gap: the bar is the code the paper’s authors released, measured on the paper’s own workloads, inside the paper’s own repository. FrontierCS 1 FrontierCS 2 Task A problem statement A real repo with the paper’s contribution deleted Agent output One program Patches, submitted any time The bar No known optimum The authors’ code, on held-out workloads Feedback during the run None A development-suite score for every patch Coverage Algorithms + six research areas 13 CS domains Headline metrics Mean score Pass rate, mean score, FCI Building tasks by subtraction Every task starts from a published paper and the code its authors released. We find the code that implements the paper’s contribution, delete it, and leave everything it depends on untouched. The deleted code becomes the human reference: a private oracle that already runs in this repository on these workloads. No re-implementation, no rubric, no guessing what the authors meant. A concrete example: SVG-EAR , an ECCV 2026 sparse-attention method for video diffusion. From the Sparse VideoGen repo we remove the error-aware attention class and three routines (cluster averaging, choosing which cluster pairs to compute exactly, and estimating the rest). The agent gets the repo with those functions still declared and called, and may only edit the files that held them. To pass, its latency must be at most 0.96× the reference’s, with PSNR within 0.25 dB, SSIM within 0.01 and LPIPS within 0.005, on every held-out clip. Pass thresholds come from the reference’s own measurements. The judge scores every submission on a development suite, but the final submission is graded on a hidden suite that adds held-out instances (different seeds, queries or input graphs) the agent never sees. The agent works like a researcher, not a test-taker Inside a run, the agent holds the repository and the judge holds everything that decides the outcome: the evaluator, the hidden suite and the reference. They run in separate sandboxes connected only by a driver, and the agent’s sandbox has no network access beyond it, so it cannot simply download the original code. On GPU tasks the agent can spin up its own development GPUs, while scoring happens on separate verifier hardware. Five hours of wall-clock time per run. Submit a patch whenever you like. Each one returns a development score plus a sanitized message counting how many dev workloads meet each threshold—never the reference’s score or the evaluator’s raw output. Pick your own final answer. At the end the agent names one patch as final, and only that patch is graded on the hidden suite. We don’t rescue it by picking its best dev submission: deciding what to ship is part of research. The judge. The agent reaches only the driver; the evaluator, the held-out suite and the reference stay on the judge side. A higher score is not a pass A run passes only when its final patch beats the human reference on every metric and every held-out workload. That is deliberately strict. We want results the paper’s authors would accept as better, not a speedup bought with a quality regression or a fit to a few workloads. This matters more than we expected. Most runs whose combined final score beats the reference still miss a threshold somewhere. On KV Compaction, for example, Claude Opus 5.5 posts the top score and sits above the human reference, yet falls short of the reference’s accuracy on 2 of 24 articles, so the run fails. A single averaged score would have called that a win. Results: 28 of 48 at the top, and a three-way tie on FCI The leaderboard now covers 20 models, each paired with its own harness (Claude Code, Codex CLI and others) and run once on every task. The headline numbers: Claude Opus 5.5 in Claude Code passes 28 of 48 tasks (58%). Gemini 4 Carbon and Gemini 4 Argon follow at 26, Claude Sonnet 5.5 at 24, and GPT-6 Astra at 22. Below the top eight, no model passes more than 11. A third of the benchmark is out of reach. In the paper’s 12-agent evaluation, 16 of the 48 tasks were not passed by any run. The harness is part of what we measure. We name agents by model, but the same model in a different harness is a different agent. Tasks where each model beats the human reference on every metric and every hidden workload, out of 48. FCI: putting agents and tasks on one scale Pass rate treats an easy task like a hard one and saturates once a model passes everything. So we also fit the FrontierCS Capabilities Index (FCI), an item-response model forked from Epoch AI’s Epoch Capabilities Index. Instead of raw scores, it learns from two things in every run: which of the task’s metrics the run beat, and how far its final score landed from the reference’s. The same fit gives each task a FrontierCS Difficulty Index (FDI): the FCI at which an agent passes it half the time. On FCI, the top of the board is a dead heat: Claude Opus 5.5 at 51.3, Gemini 4 Carbon at 51.0 and Claude Sonnet 5.5 at 50.7, with GPT-6 Astra and Gemini 4 Argon close behind at 48.6 and 48.4. Kimi K2.7 anchors the scale, and ten points equal one logit, so the 0.6-point spread across the top three is well within the bootstrap intervals. The more interesting finding is on the task side: the median task sits at roughly the strongest agent’s FCI. The benchmark spans a wider difficulty range than the agents do, so there is real headroom above today’s best. FrontierCS Capabilities Index (FCI) on the 48 public tasks. What a pass costs Pass rate alone hides a 400× spread in cost. The top cluster (Claude Opus 5.5, both Gemini 4 models, Claude Sonnet 5.5 and GPT-6 Astra) all spend roughly $17–40 per run, with Gemini 4 Carbon the most expensive of the group despite passing two fewer tasks than Opus. The best value is GPT-6.1 Terra and Sol, which pass about 40% of tasks for around $3 a run, roughly a sixth of the frontier’s cost. At the cheap end, DeepSeek V4.1 Flash costs about a dime per run and still passes about one task in eight. Pass rate against mean cost per run (US$, log scale). Costs are estimates; Gemini 4 Carbon is priced at Gemini 4 Argon's rates. The leader depends on your budget In the paper’s cost analysis, capping spending per run changes the ranking. A run still going when the budget runs out counts as having no final submission. At the smallest budgets, DeepSeek V4.1 Flash leads (with the caveat that its costs are lower bounds and depend on token pricing); at the largest, Claude Opus 5.5 does. What the agents actually invented Pass rates tell you how often. Reading the patches tells you what. Three runs stood out, each with its own deep-dive post. Two checksums shrink private lookups by 27%. In QuarterPIR, a private information retrieval scheme, the reference server returns a parity value for every database group, though the client needs only one. Muse Wonder 1.0 replaced them with two checksums, the same construction RAID-6 uses to rebuild two failed disks. Because the client already knows the only two groups where its values can differ, two checksums suffice. Bytes per lookup fell from 1,760 to 1,280, with privacy unchanged. Read the deep dive → QuarterPIR: bytes per lookup at 67 million entries. Hollow points fail the task. Two faster clocks for a hardware priority queue. BBQ is an FPGA priority queue for packet scheduling. Gemini 4 Argon kept the memory layout but resolved the read-after-write check while the read was still in flight. Claude Opus 5.5 moved every counter into registers and updated a whole tree level per cycle—up to 1.84× the reference’s operations per second, versus 1.56× for Argon at the same memory. The catch: Opus’s circuit is among the largest, and the final score doesn’t charge for size. Read the deep dive → BBQ: operations per second as a multiple of the human reference, by tree size. Green: Gemini 4 Argon. Orange: Claude Opus 5.5. The baseline no model could beat. On SVG-EAR, nobody passed. GPT-6 Astra came closest by measuring attention error rather than predicting it, picking the smallest per-head budget under an error bound, and fixing a centroid-estimate bias the paper leaves in. It was faster on every clip and closer to full attention on average—and still failed image quality on two clips, clearing 43 of 48 checks. Speed was never the bottleneck on this task; quality bands were. Read the deep dive → SVG-EAR: mean PSNR against mean time per clip on the twelve hidden clips. No run passes. GPT-6 Astra's 48 checks on SVG-EAR: 43 passed, with misses on two Wan 2.1 clips. What our metrics still miss The case studies are also a confession. The pass/fail bit can’t tell a 27% byte reduction from a marginal one; on QuarterPIR, GPT-6.1 Sol actually scores slightly higher than Muse Wonder with a much smaller saving. The final score on BBQ rewards speed and ignores circuit area. On SVG-EAR, a run that is better on average fails on two clips. We think benchmarks of this kind need to report side costs like these next to the pass, and that FCI with honest intervals is a better summary than any single averaged number. Run it, submit to it, help us extend it Run it yourself. All 48 tasks, evaluators and the judge are public at github.com/FrontierCS/FrontierCS-2 . It installs into your own AWS account; GPU tasks also use Modal, and any OpenAI-compatible model endpoint works. Know the cost. A full 48-task evaluation of Claude Opus 5.5 runs about $1,000 in API fees, $300 in GPU time and $100 in CPU. Get on the leaderboard. Email per-task scores to both qmang@berkeley.edu and wenhao.chai@princeton.edu . Inspect every run. Full trajectories are on Hugging Face and the Kaggle benchmark page. A private set is coming. Beyond the public 48, we hold more than 100 private tasks, to be announced later, that keep the benchmark ahead of contamination. Blog correspondence: lihanc@berkeley.edu Acknowledgments Special thanks to Modal, our lead sponsor, for the compute behind FrontierCS 2, and to Kaggle, the Laude Institute’s Slingshot program, Scale AI, Handshake and Snorkel AI for their support. Thanks to Epoch AI for the ECI and its released code, and to the authors of all 48 source papers whose open code made these tasks possible. Citation @article { mang2026frontiercs2 , title = {FrontierCS 2: A Benchmark for Computer Science R\\&D} , author = {Mang, Qiuyang and Chai, Wenhao and He, Runyuan and Li, Dongruixuan and Zheng, Zihan and He, Yujun and Zhou, Xuanyi and Wang, Hao and Ray, Siddhant and Peng, Bo and Ji, Ruyi and Yang, Shuo and Xi, Haocheng and Chen, Boru and Han, Xinyang David and Pan, Melissa and Mishra, Mayank and Yu, Boxi and Liu, Sijia and Akillioglu, Kerem and Pan, Yi and Wang, Zirui and Cemri, Mert and Antunes, Diogo and Wang, Yichuan and Zhang, Aiwei Ivy and Chen, Zhenyang and Zhang, Qizheng and Liu, Kaiyuan and Huang, Wenyuan and Ruan, Sherry and Liu, Shu and Li, Dacheng and Cheng, Zerui and Shen, Zeyu and Zhou, Shang and Chen, Hanfei and Zhang, Yuzhong and Lyu, Bohan and Ao, Qu and Zheng, Han and Jiang, Chonghe and Hu, Jingzhuo and Chen, Xiaokun and Li, Kunjun and Zhong, Zhiqing and Tian, Haoye and Zhao, Tong and He, Yunzhong and Li, Hanchen and Press, Ofir and Jiao, Jiantao and Olukotun, Kunle and Narasimhan, Karthik R. and Shang, Jingbo and Sen, Koushik and Zaharia, Matei and Dimakis, Alex and Stoica, Ion and Gonzalez, Joseph E. and Cheung, Alvin} , journal = {arXiv preprint arXiv:2610.29932} , year = {2026} }",
+      "summary_ko": "BAIR Blog가 공개한 소식으로, AI 시스템·평가 분야의 평가·벤치마크 변화에 초점을 둡니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "기존 지표가 실제 사용 능력과 실패 유형을 충분히 반영하지 못해 모델 간 공정한 비교가 어렵습니다.",
+      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
+      "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+      "published_at": "2026-12-03T09:00:00+00:00",
+      "date_label": "2026.12.03",
+      "authors": [],
+      "keywords": [
+        "AI Systems & Evaluation",
+        "Evaluation & Benchmarks",
+        "benchmark",
+        "evaluation"
+      ],
+      "primary_topic": "AI Systems & Evaluation",
+      "secondary_topic": "Evaluation & Benchmarks",
+      "primary_topic_ko": "AI 시스템·평가",
+      "secondary_topic_ko": "평가·벤치마크",
+      "classification_confidence": 0.74,
+      "matched_terms": [
+        "benchmark",
+        "evaluation",
+        "leaderboard"
+      ],
+      "importance_score": 73,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 최신 자료"
     },
     {
       "external_id": "rss:openai-news:3e66faa090f5761e701ab1de",
@@ -4796,9 +4922,9 @@ window.RESEARCH_DATA = {
       "secondary_topic_ko": "분류 검토 필요",
       "classification_confidence": 0.18,
       "matched_terms": [],
-      "importance_score": 53,
-      "importance_label": "주목",
-      "importance_reason": "24시간 내 · 주요 연구 채널"
+      "importance_score": 49,
+      "importance_label": "일반",
+      "importance_reason": "최신 자료 · 주요 연구 채널"
     },
     {
       "external_id": "rss:hugging-face:cbe7fe7c43bf2c4248c737e9",
@@ -4826,9 +4952,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "vlm"
       ],
-      "importance_score": 69,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 24시간 내"
+      "importance_score": 64,
+      "importance_label": "주목",
+      "importance_reason": "주제 모멘텀 · 최신 자료"
     },
     {
       "external_id": "rss:nvidia-technical-blog:79f2add6efee9e0ed6f7df29",
@@ -4860,9 +4986,9 @@ window.RESEARCH_DATA = {
         "agentic",
         "ai agent"
       ],
-      "importance_score": 79,
+      "importance_score": 77,
       "importance_label": "높음",
-      "importance_reason": "급상승 주제 · 최신 자료"
+      "importance_reason": "주제 모멘텀 · 최신 자료"
     },
     {
       "external_id": "rss:openai-news:b29cd02dde08de0185ebe863",
@@ -4951,9 +5077,9 @@ window.RESEARCH_DATA = {
         "agentic",
         "ai agent"
       ],
-      "importance_score": 78,
+      "importance_score": 76,
       "importance_label": "높음",
-      "importance_reason": "급상승 주제 · 최신 자료"
+      "importance_reason": "주제 모멘텀 · 최신 자료"
     },
     {
       "external_id": "rss:nvidia-technical-blog:c345afd9529dbcab4380a649",
@@ -4983,9 +5109,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "agentic"
       ],
-      "importance_score": 77,
+      "importance_score": 75,
       "importance_label": "높음",
-      "importance_reason": "급상승 주제 · 최신 자료"
+      "importance_reason": "주제 모멘텀 · 최신 자료"
     },
     {
       "external_id": "rss:hugging-face:b63be8ae138dbd99f726b2ad",
@@ -5072,9 +5198,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "agentic"
       ],
-      "importance_score": 77,
+      "importance_score": 75,
       "importance_label": "높음",
-      "importance_reason": "급상승 주제 · 최신 자료"
+      "importance_reason": "주제 모멘텀 · 최신 자료"
     },
     {
       "external_id": "rss:bair-blog:d7a8a5d007e07653f0681242",
@@ -5110,11 +5236,44 @@ window.RESEARCH_DATA = {
       "importance_reason": "주제 모멘텀 · 최신 자료"
     },
     {
+      "external_id": "rss:bair-blog:34f75bef3386272f98d5ad6e",
+      "type": "news",
+      "source": "BAIR Blog",
+      "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
+      "summary": "Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems. What makes these tasks so difficult? Unlike standard operations (e.g. pick-and-place) where success is binary, tasks like peeling a potato are characterized by contact-rich, force-sensitive dynamics and defined by implicit success criteria. In these domains, the notion of “success” is continuous and highly subjective (e.g. smoothness of motion, aesthetics of peel). The difficulty of collecting high-quality demonstration data and explicitly engineering a reward function for these fine-grained tasks thus presents a massive challenge for robot learning. In our recent paper – “How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference” – we tackle this challenge using peeling with a real kitchen knife as a representative example. We introduce a two-stage learning framework that combines force-aware imitation learning with preference-based finetuning, enabling a robot to peel various produce with over 90% success rates and remarkable zero-shot generalization capabilities. A Simple Idea: Learn Physics First, Then Learn Taste Our key idea is straightforward: first learn how to do the task, then learn what good looks like. We implement this as a two-stage learning framework that cleanly decomposes the problem: learn complex contact dynamics from demonstrations, and subjective task quality from human preferences. Stage 1: Learn the Physics (Imitation Learning) For this task, we use a 7-DoF Kinova Gen3 arm equipped with impedance control to safely handle the complex contact dynamics. A custom-designed mount holds a standard kitchen knife at the end-effector. To provide the policy with rich contextual information, we attach a 6-axis force-torque sensor to the wrist, as well as two wrist cameras pointing directly towards the knife and the produce. First, we want the robot to acquire a robust, general baseline behavior. We collect a small number (50~200) of human demonstrations of peeling using the robot arm. By integrating visual, proprioceptive, and force-torque sensor streams, we train a base diffusion policy via imitation learning. Using a relative end-effector trajectory for proprioception and featuring the raw visual inputs enable the base policy to better generalize across produce variations. This initial imitation learning phase allows the robot to learn the fundamental motions and force modulation required to safely interact with the produce and reliably execute the peeling motion. Stage 2: Learn What “Good” Means (Preference-Based Finetuning) While the base policy learns to peel, it doesn’t necessarily understand the quality of the peel. Specific parameters like peel thickness can be measured objectively, but factors like peel smoothness or visually appealing results require holistic human judgment. To bridge the gap between raw sensor data and perceived task excellence, we ask human annotators to evaluate complete peeling episodes on a Likert-type scale based on overall visual fidelity. We use this qualitative human feedback, combined with quantitative task metrics (e.g. peel thickness per step), to train a reward model. Peeling quality varies across complete episodes: cuts can miss the peel or produce strips of different lengths and thicknesses. Human ratings help the reward model capture these differences. Finally, we freeze our base diffusion policy and learn a residual policy that predicts fine action corrections guided by the learned reward model. This effectively aligns the robot’s behavior with human notions of task quality. Results: Capable and Generalizable Peeling Policies With only 50~200 demonstrations per produce, our system achieves over 90% average success rates across challenging items including cucumbers, apples, and potatoes. Crucially, the preference-based finetuning stage improves performance by up to 40% over the base policy alone. Our policies also generalize zero-shot in two distinct ways: 1. Robustness to In-Category Variations Produce is inherently diverse. For produce types seen during training (e.g. apples), our policy successfully generalizes to novel start poses and diverse instances with varying sizes, geometries, compliance levels, and surface textures. The policy dynamically adapts its forces and motions to maintain a consistent peel. 2. Zero-Shot Cross-Category Generalization What happens if we take a policy trained only on apples and test it on a potato or a cucumber? Without any further training or supervision, we subjected our system to substantial domain shifts in geometry and mechanical properties. Surprisingly, the learned policies exhibit remarkable transferability. They maintain stable contact, adaptive force modulation, and consistent task execution across entirely novel produce classes, maintaining over 90% success rates. Looking Forward: The Shift from Task Completion to Task Quality Our empirical findings point to a broader pattern for learning fine-grained manipulation: imitation learning → reward modeling → preference-based finetuning (alignment). This decomposition bears a striking conceptual resemblance to recent trends in large language models, where pretraining is followed by instruction tuning and reinforcement learning from human feedback (RLHF). For robots to operate effectively in human environments, we must move beyond the binary question of whether a task has been completed, toward a nuanced evaluation of how the task is performed. However, in physical domains, reward functions are severely bottlenecked by complex contact dynamics, partial observability, and the high cost of errors (which can irreversibly damage objects or the environment). By allowing humans to directly express comparative judgments over outcomes, the role of the human shifts from that of a reward designer to that of an evaluator. This is a vastly more intuitive and scalable interaction paradigm for tasks where quality is difficult to formalize but easy to recognize. Despite these promising results, several exciting challenges remain open for the community: Data Efficiency: Our approach relies on a nontrivial amount of human preference data. How can we reduce the human-in-the-loop bottleneck? Passive Preference Learning: Can preferences be learned without explicit human annotation, for example passively from large-scale, unstructured video data? Long-Horizon Credit Assignment: Scaling this framework to highly compositional tasks introduces complexity in assigning credit across extended, multi-step sequences of actions. Autonomous Exploration: Integrating preference-based alignment with autonomous exploration will be critical for enabling continual, unsupervised improvement in real-world settings. The central insight, however, is clear: progress in robotics will increasingly depend not just on learning effective control policies, but on aligning those policies with human intent. The future of robot learning lies not merely in learning to act, but in learning to act well. Citation @article { lin2026how , author = {Lin, Toru and Deng, Shuying and Yin, Zhao-Heng and Abbeel, Pieter and Malik, Jitendra} , title = {How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference} , journal = {arXiv:2603.03280} , year = {2026} }",
+      "summary_ko": "BAIR Blog가 공개한 소식으로, 로보틱스·의사결정 AI 분야의 로보틱스·조작 변화에 초점을 둡니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "시뮬레이션과 실제 환경의 차이, 장기 행동 계획의 오차 때문에 로봇 정책을 현실에 안정적으로 적용하기 어렵습니다. 실제 환경으로 옮겼을 때 발생하는 성능 저하를 줄이는 것이 핵심 동기입니다.",
+      "contribution_ko": "여러 구성 요소를 연결한 시스템 또는 파이프라인을 구현해 실제 사용과 반복 실험이 가능한 형태로 제시합니다. 특히 안전성·강건성·신뢰성 측면의 실패를 줄이는 데 기여합니다.",
+      "url": "https://bair.berkeley.edu/blog/2026/12/02/peel/",
+      "published_at": "2026-12-02T09:00:00+00:00",
+      "date_label": "2026.12.02",
+      "authors": [],
+      "keywords": [
+        "Embodied & Decision AI",
+        "Robotics & Manipulation",
+        "robot",
+        "robotic"
+      ],
+      "primary_topic": "Embodied & Decision AI",
+      "secondary_topic": "Robotics & Manipulation",
+      "primary_topic_ko": "로보틱스·의사결정 AI",
+      "secondary_topic_ko": "로보틱스·조작",
+      "classification_confidence": 0.834,
+      "matched_terms": [
+        "robot",
+        "robotic",
+        "manipulation"
+      ],
+      "importance_score": 82,
+      "importance_label": "핵심",
+      "importance_reason": "급상승 주제 · 최신 자료"
+    },
+    {
       "external_id": "rss:openai-news:5bd1befd09e03063d77ca0e1",
       "type": "news",
       "source": "OpenAI News",
       "title": "Joint statement on transition to post-quantum cryptography",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
       "summary_ko": "OpenAI News가 공개한 소식으로, 미분류 분야의 분류 검토 필요 변화에 초점을 둡니다. 새로운 방법과 실험 결과, 실제 활용 가능성을 중심으로 핵심 내용을 살펴봅니다.",
       "motivation_ko": "새 연구 결과나 시스템이 기존 접근법의 어떤 한계를 해결하며 실제 적용에 어떤 변화를 만드는지 확인할 필요가 있습니다.",
       "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 핵심 검증 대상은 제안된 접근법의 성능과 실제 적용 가능성입니다.",
@@ -5159,9 +5318,9 @@ window.RESEARCH_DATA = {
       "secondary_topic_ko": "분류 검토 필요",
       "classification_confidence": 0.18,
       "matched_terms": [],
-      "importance_score": 49,
+      "importance_score": 46,
       "importance_label": "일반",
-      "importance_reason": "최신 자료 · 주요 연구 채널"
+      "importance_reason": "주요 연구 채널"
     },
     {
       "external_id": "rss:openai-news:02aec8b53abe4b2322f6e84c",
@@ -5186,9 +5345,9 @@ window.RESEARCH_DATA = {
       "secondary_topic_ko": "분류 검토 필요",
       "classification_confidence": 0.18,
       "matched_terms": [],
-      "importance_score": 49,
+      "importance_score": 46,
       "importance_label": "일반",
-      "importance_reason": "최신 자료 · 주요 연구 채널"
+      "importance_reason": "주요 연구 채널"
     },
     {
       "external_id": "rss:openai-news:29451cfad35c65c6713a33b4",
@@ -5216,9 +5375,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "red teaming"
       ],
-      "importance_score": 71,
+      "importance_score": 67,
       "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 최신 자료"
+      "importance_reason": "주제 모멘텀 · 주요 연구 채널"
     },
     {
       "external_id": "rss:openai-news:b0b0d8a03e09294cc39e6c1f",
@@ -5243,9 +5402,9 @@ window.RESEARCH_DATA = {
       "secondary_topic_ko": "분류 검토 필요",
       "classification_confidence": 0.18,
       "matched_terms": [],
-      "importance_score": 49,
+      "importance_score": 46,
       "importance_label": "일반",
-      "importance_reason": "최신 자료 · 주요 연구 채널"
+      "importance_reason": "주요 연구 채널"
     },
     {
       "external_id": "rss:hugging-face:8fe571ad384ef01f083e9297",
@@ -5273,9 +5432,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "leaderboard"
       ],
-      "importance_score": 69,
+      "importance_score": 66,
       "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 최신 자료"
+      "importance_reason": "주제 모멘텀"
     },
     {
       "external_id": "rss:nvidia-technical-blog:9ce2c269505a35bec73bdf21",
@@ -5305,9 +5464,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "agentic"
       ],
-      "importance_score": 77,
+      "importance_score": 72,
       "importance_label": "높음",
-      "importance_reason": "급상승 주제 · 최신 자료"
+      "importance_reason": "주제 모멘텀 · 주요 연구 채널"
     },
     {
       "external_id": "rss:nvidia-technical-blog:e72a90e5e3a60a5e152017c9",
@@ -5334,9 +5493,9 @@ window.RESEARCH_DATA = {
       "secondary_topic_ko": "분류 검토 필요",
       "classification_confidence": 0.18,
       "matched_terms": [],
-      "importance_score": 49,
+      "importance_score": 46,
       "importance_label": "일반",
-      "importance_reason": "최신 자료 · 주요 연구 채널"
+      "importance_reason": "주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.02457",
@@ -5373,9 +5532,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.CV"
       ],
-      "importance_score": 55,
+      "importance_score": 52,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.02456",
@@ -5412,7 +5571,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "multimodal"
       ],
-      "importance_score": 73,
+      "importance_score": 69,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -5452,9 +5611,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.CV"
       ],
-      "importance_score": 55,
+      "importance_score": 52,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.02452",
@@ -5498,9 +5657,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "world model"
       ],
-      "importance_score": 58,
+      "importance_score": 55,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.02451",
@@ -5532,9 +5691,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.CV"
       ],
-      "importance_score": 55,
+      "importance_score": 52,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.02450",
@@ -5568,7 +5727,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "robot"
       ],
-      "importance_score": 84,
+      "importance_score": 81,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -5602,7 +5761,7 @@ window.RESEARCH_DATA = {
         "language model",
         "llm"
       ],
-      "importance_score": 93,
+      "importance_score": 90,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -5641,7 +5800,7 @@ window.RESEARCH_DATA = {
         "robot",
         "robotic"
       ],
-      "importance_score": 85,
+      "importance_score": 82,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -5684,9 +5843,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "reasoning"
       ],
-      "importance_score": 58,
+      "importance_score": 55,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.02445",
@@ -5718,9 +5877,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.CV"
       ],
-      "importance_score": 55,
+      "importance_score": 52,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.02444",
@@ -5759,9 +5918,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "3d reconstruction"
       ],
-      "importance_score": 57,
+      "importance_score": 54,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.02443",
@@ -5797,9 +5956,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "robustness"
       ],
-      "importance_score": 57,
+      "importance_score": 54,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.02442",
@@ -5838,9 +5997,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.AI"
       ],
-      "importance_score": 79,
+      "importance_score": 74,
       "importance_label": "높음",
-      "importance_reason": "급상승 주제 · 신규 논문"
+      "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
       "external_id": "arxiv:2612.02440",
@@ -5871,9 +6030,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.CV"
       ],
-      "importance_score": 55,
+      "importance_score": 52,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.02439",
@@ -5905,7 +6064,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "language model"
       ],
-      "importance_score": 91,
+      "importance_score": 88,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -5941,9 +6100,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "reasoning"
       ],
-      "importance_score": 58,
+      "importance_score": 55,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.02437",
@@ -5982,7 +6141,7 @@ window.RESEARCH_DATA = {
         "large language model",
         "llm"
       ],
-      "importance_score": 93,
+      "importance_score": 90,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -6014,9 +6173,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "reasoning"
       ],
-      "importance_score": 57,
+      "importance_score": 54,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.02434",
@@ -6049,9 +6208,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "image generation"
       ],
-      "importance_score": 58,
+      "importance_score": 55,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.02433",
@@ -6088,7 +6247,7 @@ window.RESEARCH_DATA = {
         "robot",
         "manipulation"
       ],
-      "importance_score": 86,
+      "importance_score": 83,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -6127,7 +6286,7 @@ window.RESEARCH_DATA = {
         "multimodal",
         "vlm"
       ],
-      "importance_score": 74,
+      "importance_score": 70,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -6174,7 +6333,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "evaluation"
       ],
-      "importance_score": 76,
+      "importance_score": 73,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -6249,7 +6408,7 @@ window.RESEARCH_DATA = {
         "video generation",
         "text-to-video"
       ],
-      "importance_score": 73,
+      "importance_score": 70,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -6283,9 +6442,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "image classification"
       ],
-      "importance_score": 57,
+      "importance_score": 54,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.02425",
@@ -6321,9 +6480,9 @@ window.RESEARCH_DATA = {
         "reasoning",
         "inference-time"
       ],
-      "importance_score": 59,
+      "importance_score": 56,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.02421",
@@ -6355,7 +6514,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "llm"
       ],
-      "importance_score": 92,
+      "importance_score": 89,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -6388,7 +6547,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "llm"
       ],
-      "importance_score": 92,
+      "importance_score": 89,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -6424,7 +6583,7 @@ window.RESEARCH_DATA = {
         "vision-language",
         "vlm"
       ],
-      "importance_score": 74,
+      "importance_score": 70,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -6466,7 +6625,7 @@ window.RESEARCH_DATA = {
         "large language model",
         "llm"
       ],
-      "importance_score": 93,
+      "importance_score": 90,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -6508,7 +6667,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "video generation"
       ],
-      "importance_score": 73,
+      "importance_score": 70,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -6541,7 +6700,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.LG"
       ],
-      "importance_score": 71,
+      "importance_score": 67,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -6575,9 +6734,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "healthcare"
       ],
-      "importance_score": 57,
+      "importance_score": 54,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.02391",
@@ -6609,7 +6768,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.CL"
       ],
-      "importance_score": 89,
+      "importance_score": 86,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -6642,7 +6801,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "evaluation"
       ],
-      "importance_score": 76,
+      "importance_score": 73,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -6684,7 +6843,7 @@ window.RESEARCH_DATA = {
         "robotic",
         "manipulation"
       ],
-      "importance_score": 86,
+      "importance_score": 83,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -6717,7 +6876,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "language model"
       ],
-      "importance_score": 92,
+      "importance_score": 89,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -6753,7 +6912,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "vision-language"
       ],
-      "importance_score": 73,
+      "importance_score": 69,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -6786,7 +6945,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "llm"
       ],
-      "importance_score": 91,
+      "importance_score": 88,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -6821,7 +6980,7 @@ window.RESEARCH_DATA = {
         "robot",
         "robotic"
       ],
-      "importance_score": 87,
+      "importance_score": 84,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -6859,7 +7018,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "multimodal"
       ],
-      "importance_score": 73,
+      "importance_score": 69,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -6896,9 +7055,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "robustness"
       ],
-      "importance_score": 57,
+      "importance_score": 54,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.02373",
@@ -6934,9 +7093,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.AI"
       ],
-      "importance_score": 79,
+      "importance_score": 74,
       "importance_label": "높음",
-      "importance_reason": "급상승 주제 · 신규 논문"
+      "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
       "external_id": "arxiv:2612.02370",
@@ -6971,7 +7130,7 @@ window.RESEARCH_DATA = {
         "large language model",
         "llm"
       ],
-      "importance_score": 93,
+      "importance_score": 90,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -7003,7 +7162,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "llm"
       ],
-      "importance_score": 92,
+      "importance_score": 89,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -7035,7 +7194,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "llm"
       ],
-      "importance_score": 91,
+      "importance_score": 88,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -7072,7 +7231,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "llm"
       ],
-      "importance_score": 91,
+      "importance_score": 88,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -7139,9 +7298,9 @@ window.RESEARCH_DATA = {
         "clinical",
         "genomics"
       ],
-      "importance_score": 58,
+      "importance_score": 55,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.02354",
@@ -7178,9 +7337,9 @@ window.RESEARCH_DATA = {
         "clinical",
         "healthcare"
       ],
-      "importance_score": 59,
+      "importance_score": 56,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.02353",
@@ -7213,9 +7372,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "verifier"
       ],
-      "importance_score": 57,
+      "importance_score": 54,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.02350",
@@ -7249,7 +7408,7 @@ window.RESEARCH_DATA = {
         "benchmark",
         "evaluation"
       ],
-      "importance_score": 78,
+      "importance_score": 75,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -7287,7 +7446,7 @@ window.RESEARCH_DATA = {
         "language model",
         "llm"
       ],
-      "importance_score": 93,
+      "importance_score": 90,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -7319,7 +7478,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "robot"
       ],
-      "importance_score": 84,
+      "importance_score": 81,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -7353,9 +7512,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "diffusion model"
       ],
-      "importance_score": 57,
+      "importance_score": 54,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.02345",
@@ -7385,7 +7544,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "machine learning"
       ],
-      "importance_score": 74,
+      "importance_score": 70,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -7420,7 +7579,7 @@ window.RESEARCH_DATA = {
         "benchmark",
         "leaderboard"
       ],
-      "importance_score": 78,
+      "importance_score": 75,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -7452,9 +7611,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.AI"
       ],
-      "importance_score": 79,
+      "importance_score": 74,
       "importance_label": "높음",
-      "importance_reason": "급상승 주제 · 신규 논문"
+      "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
       "external_id": "arxiv:2612.02334",
@@ -7486,9 +7645,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "synthetic data"
       ],
-      "importance_score": 57,
+      "importance_score": 54,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.02332",
@@ -7534,7 +7693,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "multimodal"
       ],
-      "importance_score": 72,
+      "importance_score": 68,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -7572,7 +7731,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "video generation"
       ],
-      "importance_score": 73,
+      "importance_score": 70,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -7606,9 +7765,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "robustness"
       ],
-      "importance_score": 57,
+      "importance_score": 54,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.02327",
@@ -7641,7 +7800,7 @@ window.RESEARCH_DATA = {
         "large language model",
         "llm"
       ],
-      "importance_score": 92,
+      "importance_score": 89,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -7676,9 +7835,9 @@ window.RESEARCH_DATA = {
         "adversarial",
         "robustness"
       ],
-      "importance_score": 59,
+      "importance_score": 56,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.02323",
@@ -7713,7 +7872,7 @@ window.RESEARCH_DATA = {
         "vision-language",
         "vlm"
       ],
-      "importance_score": 73,
+      "importance_score": 69,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -7751,7 +7910,7 @@ window.RESEARCH_DATA = {
         "large language model",
         "llm"
       ],
-      "importance_score": 93,
+      "importance_score": 90,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -7790,7 +7949,7 @@ window.RESEARCH_DATA = {
         "robot",
         "manipulation"
       ],
-      "importance_score": 86,
+      "importance_score": 83,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -7828,7 +7987,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "llm"
       ],
-      "importance_score": 91,
+      "importance_score": 88,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -7863,7 +8022,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "evaluation"
       ],
-      "importance_score": 76,
+      "importance_score": 73,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -7896,7 +8055,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.CL"
       ],
-      "importance_score": 89,
+      "importance_score": 86,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -7935,9 +8094,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "low-rank"
       ],
-      "importance_score": 57,
+      "importance_score": 54,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.02306",
@@ -7972,7 +8131,7 @@ window.RESEARCH_DATA = {
         "large language model",
         "llm"
       ],
-      "importance_score": 92,
+      "importance_score": 89,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -8007,7 +8166,7 @@ window.RESEARCH_DATA = {
         "deep learning",
         "neural network"
       ],
-      "importance_score": 75,
+      "importance_score": 71,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -8044,7 +8203,7 @@ window.RESEARCH_DATA = {
         "benchmark",
         "evaluation"
       ],
-      "importance_score": 77,
+      "importance_score": 74,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -8088,7 +8247,7 @@ window.RESEARCH_DATA = {
         "benchmark",
         "evaluation"
       ],
-      "importance_score": 77,
+      "importance_score": 74,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -8123,7 +8282,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 77,
+      "importance_score": 74,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -8174,7 +8333,7 @@ window.RESEARCH_DATA = {
         "robotic",
         "manipulation"
       ],
-      "importance_score": 87,
+      "importance_score": 84,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -8214,9 +8373,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "agentic"
       ],
-      "importance_score": 81,
-      "importance_label": "핵심",
-      "importance_reason": "급상승 주제 · 신규 논문"
+      "importance_score": 76,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
       "external_id": "arxiv:2612.02283",
@@ -8253,7 +8412,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "llm"
       ],
-      "importance_score": 91,
+      "importance_score": 88,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -8285,9 +8444,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "gnn"
       ],
-      "importance_score": 58,
+      "importance_score": 55,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.02279",
@@ -8320,7 +8479,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.CL"
       ],
-      "importance_score": 89,
+      "importance_score": 86,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -8354,7 +8513,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "alignment"
       ],
-      "importance_score": 76,
+      "importance_score": 72,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -8381,9 +8540,9 @@ window.RESEARCH_DATA = {
       "secondary_topic_ko": "분류 검토 필요",
       "classification_confidence": 0.18,
       "matched_terms": [],
-      "importance_score": 49,
+      "importance_score": 46,
       "importance_label": "일반",
-      "importance_reason": "최신 자료 · 주요 연구 채널"
+      "importance_reason": "주요 연구 채널"
     },
     {
       "external_id": "rss:google-deepmind:8865f1872d6a4d13141ec0cb",
@@ -8411,9 +8570,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "data curation"
       ],
-      "importance_score": 54,
+      "importance_score": 51,
       "importance_label": "주목",
-      "importance_reason": "최신 자료 · 주요 연구 채널"
+      "importance_reason": "주요 연구 채널"
     },
     {
       "external_id": "rss:openai-news:0578a492dd719d53474689d4",
@@ -8438,9 +8597,9 @@ window.RESEARCH_DATA = {
       "secondary_topic_ko": "분류 검토 필요",
       "classification_confidence": 0.18,
       "matched_terms": [],
-      "importance_score": 49,
+      "importance_score": 46,
       "importance_label": "일반",
-      "importance_reason": "최신 자료 · 주요 연구 채널"
+      "importance_reason": "주요 연구 채널"
     },
     {
       "external_id": "rss:hugging-face:167cc122864d48b1c744ab35",
@@ -8465,9 +8624,9 @@ window.RESEARCH_DATA = {
       "secondary_topic_ko": "분류 검토 필요",
       "classification_confidence": 0.18,
       "matched_terms": [],
-      "importance_score": 45,
+      "importance_score": 42,
       "importance_label": "일반",
-      "importance_reason": "최신 자료"
+      "importance_reason": "일반 연구 신호"
     },
     {
       "external_id": "rss:hugging-face:10d2162787d225ebcdd5949b",
@@ -8532,7 +8691,7 @@ window.RESEARCH_DATA = {
         "alignment",
         "jailbreak"
       ],
-      "importance_score": 74,
+      "importance_score": 73,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -8692,7 +8851,7 @@ window.RESEARCH_DATA = {
         "neural network",
         "optimization"
       ],
-      "importance_score": 71,
+      "importance_score": 70,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -8851,7 +9010,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "optimization"
       ],
-      "importance_score": 71,
+      "importance_score": 70,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -8887,7 +9046,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "neural network"
       ],
-      "importance_score": 71,
+      "importance_score": 70,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -8990,7 +9149,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.LG"
       ],
-      "importance_score": 68,
+      "importance_score": 67,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -9242,7 +9401,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "alignment"
       ],
-      "importance_score": 73,
+      "importance_score": 72,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -9276,9 +9435,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "agentic"
       ],
-      "importance_score": 79,
+      "importance_score": 77,
       "importance_label": "높음",
-      "importance_reason": "급상승 주제 · 신규 논문"
+      "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
       "external_id": "arxiv:2611.41864",
@@ -9381,7 +9540,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "stat.ML"
       ],
-      "importance_score": 68,
+      "importance_score": 67,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -9415,7 +9574,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "alignment"
       ],
-      "importance_score": 72,
+      "importance_score": 71,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -9533,7 +9692,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "alignment"
       ],
-      "importance_score": 72,
+      "importance_score": 71,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -9679,7 +9838,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "alignment"
       ],
-      "importance_score": 72,
+      "importance_score": 71,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -9717,7 +9876,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "alignment"
       ],
-      "importance_score": 73,
+      "importance_score": 72,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -9900,9 +10059,9 @@ window.RESEARCH_DATA = {
         "agentic",
         "multi-agent"
       ],
-      "importance_score": 80,
-      "importance_label": "핵심",
-      "importance_reason": "급상승 주제 · 신규 논문"
+      "importance_score": 78,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
       "external_id": "arxiv:2611.41807",
@@ -9970,7 +10129,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "vlm"
       ],
-      "importance_score": 69,
+      "importance_score": 68,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -10050,7 +10209,7 @@ window.RESEARCH_DATA = {
         "vision-language",
         "vlm"
       ],
-      "importance_score": 71,
+      "importance_score": 70,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -10128,7 +10287,7 @@ window.RESEARCH_DATA = {
         "neural network",
         "optimization"
       ],
-      "importance_score": 72,
+      "importance_score": 71,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -10198,9 +10357,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "ai agent"
       ],
-      "importance_score": 78,
+      "importance_score": 76,
       "importance_label": "높음",
-      "importance_reason": "급상승 주제 · 신규 논문"
+      "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
       "external_id": "arxiv:2611.41781",
@@ -10422,9 +10581,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "tool use"
       ],
-      "importance_score": 79,
+      "importance_score": 77,
       "importance_label": "높음",
-      "importance_reason": "급상승 주제 · 신규 논문"
+      "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
       "external_id": "arxiv:2611.41767",
@@ -10455,7 +10614,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "neural network"
       ],
-      "importance_score": 71,
+      "importance_score": 70,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -10488,7 +10647,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "stat.ML"
       ],
-      "importance_score": 68,
+      "importance_score": 67,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -10759,7 +10918,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "multimodal"
       ],
-      "importance_score": 70,
+      "importance_score": 69,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -11192,7 +11351,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.LG"
       ],
-      "importance_score": 68,
+      "importance_score": 67,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -11258,9 +11417,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.AI"
       ],
-      "importance_score": 76,
+      "importance_score": 74,
       "importance_label": "높음",
-      "importance_reason": "급상승 주제 · 신규 논문"
+      "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
       "external_id": "arxiv:2611.41697",
@@ -11338,7 +11497,7 @@ window.RESEARCH_DATA = {
         "multimodal",
         "vlm"
       ],
-      "importance_score": 71,
+      "importance_score": 70,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -11627,9 +11786,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "agentic"
       ],
-      "importance_score": 75,
+      "importance_score": 73,
       "importance_label": "높음",
-      "importance_reason": "급상승 주제 · 주요 연구 채널"
+      "importance_reason": "주제 모멘텀 · 주요 연구 채널"
     },
     {
       "external_id": "rss:openai-news:ed36a6f663ddfbb00cf66c5e",
@@ -11657,7 +11816,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "ai safety"
       ],
-      "importance_score": 68,
+      "importance_score": 67,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 주요 연구 채널"
     },
@@ -11711,7 +11870,7 @@ window.RESEARCH_DATA = {
       "secondary_topic_ko": "분류 검토 필요",
       "classification_confidence": 0.18,
       "matched_terms": [],
-      "importance_score": 42,
+      "importance_score": 38,
       "importance_label": "일반",
       "importance_reason": "일반 연구 신호"
     },
@@ -11781,196 +11940,6 @@ window.RESEARCH_DATA = {
       "importance_score": 84,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2611.36091",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "TAPD: TTS-Guided Acoustic Policy Distillation for Paralinguistic Generation in Speech Language Models",
-      "summary": "TTS-synthesized speech has become a common source of supervision for fine-tuning speech language models. However, this kind of TTS-synthetic SFT treats TTS models only as offline teachers and provides no feedback on the student's online generation, leaving the student's on-policy acoustic errors such as flattened emotion, unstable speaking rate, and inappropriate loudness uncorrected. We propose TAPD, a TTS-guided acoustic policy distillation framework that uses a frozen controllable TTS model as a lightweight acoustic teacher for speech LLM (student) post-training. After each student rollout, TAPD evaluates the cumulative speech prefix at each audio-chunk boundary and assigns the tail-region teacher-forcing NLL associated with the newly appended chunk as localized feedback. This feedback is mapped to the student's audio-token policy without requiring shared tokenization, output space, or teacher logits, enabling heterogeneous acoustic distillation. Experiments on multiple paralinguistic dimensions with two TTS teachers show that TAPD consistently achieves the best student-side average instruction-following rate. It outperforms matched TTS-synthetic SFT by 5.53 and 5.06 percentage points under the two teacher settings, respectively. Score validation and ablation studies further confirm the effectiveness of TTS-derived acoustic feedback, chunk-level credit assignment, and selective distillation.",
-      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 환경을 인식하고 행동을 계획·제어하는 로봇 지능의 성능을 다룹니다.",
-      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다.",
-      "contribution_ko": "이론적 분석과 검증 가능한 조건을 제시해 방법이 작동하는 범위와 한계를 설명합니다. 핵심 검증 대상은 언어 모델의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2611.36091v1",
-      "published_at": "2026-11-26T13:38:23+00:00",
-      "date_label": "2026.11.26",
-      "authors": [
-        "Tianyu Peng",
-        "Yingzhuo Deng",
-        "Jiajun Zhang"
-      ],
-      "keywords": [
-        "Foundation Models",
-        "Language Models",
-        "language model",
-        "llm"
-      ],
-      "primary_topic": "Foundation Models",
-      "secondary_topic": "Language Models",
-      "primary_topic_ko": "파운데이션 모델",
-      "secondary_topic_ko": "언어 모델",
-      "classification_confidence": 0.792,
-      "matched_terms": [
-        "language model",
-        "llm"
-      ],
-      "importance_score": 86,
-      "importance_label": "핵심",
-      "importance_reason": "급상승 주제 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2611.36090",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Latent Class Concept Bottleneck Models",
-      "summary": "Concept bottleneck models (CBMs) are interpretable image models that predict a target through a layer of human-understandable concepts. Because the prediction depends on the input only through these concepts, a user can correct mispredicted concepts at test time and thereby change the prediction. Standard CBMs, however, treat concepts as independent, so a correction never propagates to other concepts. Recently, Stochastic CBMs (SCBMs) have modeled concept dependencies with a Gaussian on the concept logits, but their interventions rely on a heuristic rather than exact conditioning. We propose Latent Class CBMs (LC-CBMs), which model the concepts as an input-dependent mixture of product-Bernoulli distributions. This gives an exact likelihood and exact Bayesian interventions. Across synthetic data, CUB, CIFAR-10 and CIFAR-100, LC-CBM matches or outperforms the baselines in target and concept accuracy, and achieves the most effective interventions on all four datasets. We further show that the latent-class structure is not specific to CBMs: added to concept embedding models, it also improves their interventions.",
-      "summary_ko": "AI 시스템·평가 분야에 속하며 핵심 연구 주제는 데이터·합성 데이터입니다. 학습·평가용 데이터의 구성과 품질, 활용 방법을 핵심적으로 살펴봅니다.",
-      "motivation_ko": "학습 데이터의 품질·대표성·라이선스 문제가 성능과 안전성에 직접 영향을 줍니다.",
-      "contribution_ko": "새 데이터셋 또는 데이터 구성 절차를 제시해 학습과 평가에 사용할 수 있는 재현 가능한 기반을 넓힙니다. 핵심 검증 대상은 데이터·합성 데이터의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2611.36090v1",
-      "published_at": "2026-11-26T13:37:23+00:00",
-      "date_label": "2026.11.26",
-      "authors": [
-        "Seokhun Park"
-      ],
-      "keywords": [
-        "AI Systems & Evaluation",
-        "Data & Synthetic Data",
-        "synthetic data"
-      ],
-      "primary_topic": "AI Systems & Evaluation",
-      "secondary_topic": "Data & Synthetic Data",
-      "primary_topic_ko": "AI 시스템·평가",
-      "secondary_topic_ko": "데이터·합성 데이터",
-      "classification_confidence": 0.58,
-      "matched_terms": [
-        "synthetic data"
-      ],
-      "importance_score": 50,
-      "importance_label": "주목",
-      "importance_reason": "신규 논문 · 주요 연구 채널"
-    },
-    {
-      "external_id": "arxiv:2611.36088",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
-      "summary": "Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks with target rollout durations of 60-180 seconds. Two task suites evaluate sustained control and revisit memory through combined inputs, repeated changes in control, and six families of trajectories with delayed and repeated revisits. We combine automatic visual and motion measurements with checklists tailored to each scene to assess visual quality, temporal consistency, revisit retention, physical and causal validity, and camera responses to actions. Evaluating 12 interactive world models reveals distinct capability profiles: models with similar appearance consistency differ substantially in revisit retention, while accurate camera responses can coexist with weak physical and causal validity. Coherent scene evolution remains a common weakness in our evaluation. These findings highlight the need to evaluate whether generated worlds remain controllable, retain previously observed content, and evolve coherently throughout interaction.",
-      "summary_ko": "AI 시스템·평가 분야에 속하며 핵심 연구 주제는 평가·벤치마크입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "기존 지표가 실제 사용 능력과 실패 유형을 충분히 반영하지 못해 모델 간 공정한 비교가 어렵습니다.",
-      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
-      "url": "https://arxiv.org/abs/2611.36088v1",
-      "published_at": "2026-11-26T13:36:38+00:00",
-      "date_label": "2026.11.26",
-      "authors": [
-        "Jiaming Wang",
-        "Yufei Chen",
-        "Jiangtao Wu",
-        "Zhiqi Bai",
-        "Ziming Pan",
-        "Yanghai Wang",
-        "Fangqi Zhu",
-        "Chengting Yu",
-        "Liangyu Yuan",
-        "Qinghe Wang",
-        "Jiaxin Xie",
-        "Wenbo Su",
-        "Zhaoxiang Zhang",
-        "Jiaheng Liu"
-      ],
-      "keywords": [
-        "AI Systems & Evaluation",
-        "Evaluation & Benchmarks",
-        "benchmark",
-        "evaluation"
-      ],
-      "primary_topic": "AI Systems & Evaluation",
-      "secondary_topic": "Evaluation & Benchmarks",
-      "primary_topic_ko": "AI 시스템·평가",
-      "secondary_topic_ko": "평가·벤치마크",
-      "classification_confidence": 0.792,
-      "matched_terms": [
-        "benchmark",
-        "evaluation"
-      ],
-      "importance_score": 71,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2611.36084",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "QuoRem: One Quotient-Remainder Parent for Temporal Precision Switching in Diffusion Transformers",
-      "summary": "Diffusion transformers (DiTs) process thousands of image tokens per step, so speedup requires quantizing both weights and activations for integer Tensor Cores. Static W8A8 caps speedup, while static W4A4 degrades layout and detail. Switching between W8A8 and W4A4 across steps combines 8-bit fidelity with 4-bit speed, yet existing methods hold two separate models in memory, shift 4-bit weights negative via naive bit-slicing, leave token-shared activation shifts uncentered, or use rigid one-way schedules. We present QuoRem, a single-parent framework that runs W8A8 and adapter-free W4A4 from one checkpoint at 1.00 byte per weight (B/w). Offline, an offset quotient-remainder decomposition splits each 8-bit weight losslessly into a nearly unbiased 4-bit quotient plane ($\\mathbf{Q}$) and a 4-bit remainder plane ($\\mathbf{R}$). Online, 4-bit steps subtract the shared token mean before quantization and restore it via one vector-matrix product across $(\\mathbf{Q}, \\mathbf{R})$ without low-rank branches. Along the trajectory, a one-pass Waterline profiler models early layout drift and late detail loss to unify one-switch and multi-phase schedules, while PlaneFold folds weight planes in place only at switches with negligible overhead. Across four DiT backbones, QuoRem halves the GPU memory of dual-checkpoint baselines, reaches up to $2.18\\times$ speedup over BF16 with half the steps in 4-bit, and sets the best Pareto frontier of speed and fidelity.",
-      "summary_ko": "AI 시스템·평가 분야에 속하며 핵심 연구 주제는 최적화·압축입니다. 생성 품질과 제어 가능성, 학습·추론 효율을 개선하는 방법을 다룹니다.",
-      "motivation_ko": "모델 크기와 비용을 줄이면 정확도와 강건성이 함께 저하될 수 있는 절충 문제가 있습니다.",
-      "contribution_ko": "새 모델·학습법 또는 프레임워크를 제안하고 기존 접근법과의 실험 비교를 통해 효과를 검증합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
-      "url": "https://arxiv.org/abs/2611.36084v1",
-      "published_at": "2026-11-26T13:32:15+00:00",
-      "date_label": "2026.11.26",
-      "authors": [
-        "Junzhao Huang",
-        "Tai Yu",
-        "Yiming Zhou",
-        "Zhenhua Xu",
-        "Yunyang Lu",
-        "Zhouzhuo Guo",
-        "Changchun Zhou"
-      ],
-      "keywords": [
-        "AI Systems & Evaluation",
-        "Optimization & Compression",
-        "quantization",
-        "low-rank"
-      ],
-      "primary_topic": "AI Systems & Evaluation",
-      "secondary_topic": "Optimization & Compression",
-      "primary_topic_ko": "AI 시스템·평가",
-      "secondary_topic_ko": "최적화·압축",
-      "classification_confidence": 0.674,
-      "matched_terms": [
-        "quantization",
-        "low-rank"
-      ],
-      "importance_score": 51,
-      "importance_label": "주목",
-      "importance_reason": "신규 논문 · 주요 연구 채널"
-    },
-    {
-      "external_id": "arxiv:2611.36079",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "The Target Betrays the Trigger: Defending Multivariate Time-Series Forecasters Against Backdoor Attacks",
-      "summary": "Training-data backdoors make multivariate time-series forecasters produce attacker-chosen futures whenever the input contains a trigger, while preserving ordinary forecasting accuracy. Existing defences assume clean reference data, class labels, attack knowledge, or a trained model, none of which a forecasting-data trainer may have. We observe that the attacker must supply training supervision from which the victim can learn the trigger-dependent forecast. In the published attacks we study, this supervision leaves target-side evidence that exceeds phase-matched natural dynamics, and it continues to do so when an adaptive attacker diversifies individual target shapes. \\textsc{SafeTime} tests candidate target intervals against same-phase natural references and relabels the targets of suspicious channels before victim training. It requires no clean data, reference model, trigger or target specification, poisoning labels, or attacked-channel list. Experiments across five datasets, six forecasting architectures, and four published attacks show that \\textsc{SafeTime} reduces implanted effects (attack success with the trigger minus without it) of up to 0.998 to at most 0.096, while lowering clean forecasting error in most configurations. Under a budgeted adaptive white-box search, full multichannel fixed-goal and outcome-goal poisons retain implanted effects of 0.73 to 0.95 before defence, but only 0.003 to 0.015 after relabelling and retraining.",
-      "summary_ko": "신뢰할 수 있는 AI 분야에 속하며 핵심 연구 주제는 강건성·보안입니다. 학습·평가용 데이터의 구성과 품질, 활용 방법을 핵심적으로 살펴봅니다.",
-      "motivation_ko": "적대적 입력과 분포 변화, 프롬프트 주입 상황에서 성능과 보안이 급격히 저하될 수 있습니다.",
-      "contribution_ko": "새 데이터셋 또는 데이터 구성 절차를 제시해 학습과 평가에 사용할 수 있는 재현 가능한 기반을 넓힙니다. 핵심 검증 대상은 강건성·보안의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2611.36079v1",
-      "published_at": "2026-11-26T13:27:44+00:00",
-      "date_label": "2026.11.26",
-      "authors": [
-        "Chibueze Peace Obioma",
-        "Youcheng Sun",
-        "Edoardo Manino",
-        "Mustafa A. Mustafa"
-      ],
-      "keywords": [
-        "Trustworthy AI",
-        "Robustness & Security",
-        "backdoor attack"
-      ],
-      "primary_topic": "Trustworthy AI",
-      "secondary_topic": "Robustness & Security",
-      "primary_topic_ko": "신뢰할 수 있는 AI",
-      "secondary_topic_ko": "강건성·보안",
-      "classification_confidence": 0.74,
-      "matched_terms": [
-        "backdoor attack"
-      ],
-      "importance_score": 51,
-      "importance_label": "주목",
-      "importance_reason": "신규 논문 · 주요 연구 채널"
     }
   ],
   "conferences": [
@@ -12422,7 +12391,7 @@ window.RESEARCH_DATA = {
       "code": "NeurIPS",
       "name": "Conference on Neural Information Processing Systems",
       "url": "https://neurips.cc/Conferences/2026",
-      "status": "예정",
+      "status": "진행 중",
       "date_label": "2026.12.06–13 · Sydney + Satellites",
       "field": "General AI · Machine Learning",
       "edition": 2026,
