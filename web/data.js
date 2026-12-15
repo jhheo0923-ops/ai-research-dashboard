@@ -1,39 +1,39 @@
 window.RESEARCH_DATA = {
-  "generated_at": "2026-12-14T10:08:25+00:00",
+  "generated_at": "2026-12-15T16:11:01+00:00",
   "metrics": {
-    "today": 0,
+    "today": 10,
     "papers": 4210,
-    "news": 929,
+    "news": 947,
     "conferences": 12
   },
   "briefing": [
     {
-      "title": "Language Models, 최근 신호 89건",
-      "summary": "3개 출처에서 관련 흐름이 포착됐습니다. 대표 자료: ArcheOne-3D: Grounding Any 3D Object in the Wild",
+      "title": "Language Models, 최근 신호 73건",
+      "summary": "5개 출처에서 관련 흐름이 포착됐습니다. 대표 자료: Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
       "tags": [
         "FOUNDATION MODELS",
         "LANGUAGE MODELS"
       ]
     },
     {
-      "title": "Evaluation & Benchmarks, 최근 신호 58건",
-      "summary": "2개 출처에서 관련 흐름이 포착됐습니다. 대표 자료: Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
+      "title": "Evaluation & Benchmarks, 최근 신호 47건",
+      "summary": "1개 출처에서 관련 흐름이 포착됐습니다. 대표 자료: Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
       "tags": [
         "AI SYSTEMS & EVALUATION",
         "EVALUATION & BENCHMARKS"
       ]
     },
     {
-      "title": "Robotics & Manipulation, 최근 신호 46건",
-      "summary": "2개 출처에서 관련 흐름이 포착됐습니다. 대표 자료: PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+      "title": "Robotics & Manipulation, 최근 신호 41건",
+      "summary": "3개 출처에서 관련 흐름이 포착됐습니다. 대표 자료: Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
       "tags": [
         "EMBODIED & DECISION AI",
         "ROBOTICS & MANIPULATION"
       ]
     },
     {
-      "title": "Agents & Tool Use, 최근 신호 40건",
-      "summary": "3개 출처에서 관련 흐름이 포착됐습니다. 대표 자료: Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+      "title": "Agents & Tool Use, 최근 신호 36건",
+      "summary": "3개 출처에서 관련 흐름이 포착됐습니다. 대표 자료: AI use is accelerating. So is the gap between companies.",
       "tags": [
         "FOUNDATION MODELS",
         "AGENTS & TOOL USE"
@@ -46,48 +46,48 @@ window.RESEARCH_DATA = {
       "secondary": "Language Models",
       "label": "Language Models",
       "score": 100,
-      "delta": "↗ 1.4×",
-      "count": 89
+      "delta": "↗ 1.1×",
+      "count": 73
     },
     {
       "primary": "AI Systems & Evaluation",
       "secondary": "Evaluation & Benchmarks",
       "label": "Evaluation & Benchmarks",
       "score": 65,
-      "delta": "↗ 1.1×",
-      "count": 58
+      "delta": "→ 유지",
+      "count": 47
     },
     {
       "primary": "Embodied & Decision AI",
       "secondary": "Robotics & Manipulation",
       "label": "Robotics & Manipulation",
-      "score": 58,
-      "delta": "↗ 1.2×",
-      "count": 46
+      "score": 65,
+      "delta": "↗ 1.1×",
+      "count": 41
     },
     {
       "primary": "Foundation Models",
       "secondary": "Agents & Tool Use",
       "label": "Agents & Tool Use",
-      "score": 55,
-      "delta": "↗ 1.4×",
-      "count": 40
+      "score": 61,
+      "delta": "↗ 1.2×",
+      "count": 36
     },
     {
       "primary": "Learning & Theory",
       "secondary": "General Machine Learning",
       "label": "General Machine Learning",
-      "score": 49,
+      "score": 45,
       "delta": "→ 유지",
-      "count": 39
+      "count": 30
     },
     {
-      "primary": "Foundation Models",
-      "secondary": "Multimodal Foundation Models",
-      "label": "Multimodal Foundation Models",
-      "score": 32,
-      "delta": "→ 유지",
-      "count": 21
+      "primary": "Vision & Generative Media",
+      "secondary": "Image Generation",
+      "label": "Image Generation",
+      "score": 35,
+      "delta": "↗ 1.2×",
+      "count": 14
     },
     {
       "primary": "Foundation Models",
@@ -95,31 +95,25 @@ window.RESEARCH_DATA = {
       "label": "Reasoning & Inference",
       "score": 32,
       "delta": "→ 유지",
-      "count": 18
+      "count": 14
     },
     {
-      "primary": "Vision & Generative Media",
-      "secondary": "Perception & Recognition",
-      "label": "Perception & Recognition",
-      "score": 31,
-      "delta": "↗ 1.2×",
-      "count": 16
+      "primary": "Foundation Models",
+      "secondary": "Multimodal Foundation Models",
+      "label": "Multimodal Foundation Models",
+      "score": 29,
+      "delta": "↓ 0.6×",
+      "count": 15
     }
   ],
   "statistics": {
     "kpis": {
       "archived_items": 5000,
-      "active_sources": 22,
-      "unique_authors": 19618,
+      "active_sources": 21,
+      "unique_authors": 19621,
       "classified_percent": 91
     },
     "daily_volume": [
-      {
-        "day": "2026-11-17",
-        "count": 88,
-        "papers": 80,
-        "news": 8
-      },
       {
         "day": "2026-11-18",
         "count": 97,
@@ -218,9 +212,9 @@ window.RESEARCH_DATA = {
       },
       {
         "day": "2026-12-04",
-        "count": 91,
+        "count": 90,
         "papers": 80,
-        "news": 11
+        "news": 10
       },
       {
         "day": "2026-12-05",
@@ -248,9 +242,9 @@ window.RESEARCH_DATA = {
       },
       {
         "day": "2026-12-09",
-        "count": 87,
+        "count": 88,
         "papers": 80,
-        "news": 7
+        "news": 8
       },
       {
         "day": "2026-12-10",
@@ -260,9 +254,9 @@ window.RESEARCH_DATA = {
       },
       {
         "day": "2026-12-11",
-        "count": 86,
+        "count": 87,
         "papers": 80,
-        "news": 6
+        "news": 7
       },
       {
         "day": "2026-12-12",
@@ -272,15 +266,21 @@ window.RESEARCH_DATA = {
       },
       {
         "day": "2026-12-13",
-        "count": 1,
+        "count": 2,
         "papers": 0,
-        "news": 1
+        "news": 2
       },
       {
         "day": "2026-12-14",
-        "count": 0,
+        "count": 10,
         "papers": 0,
-        "news": 0
+        "news": 10
+      },
+      {
+        "day": "2026-12-15",
+        "count": 6,
+        "papers": 0,
+        "news": 6
       }
     ],
     "types": [
@@ -300,19 +300,19 @@ window.RESEARCH_DATA = {
       },
       {
         "source": "OpenAI News",
-        "count": 307
+        "count": 315
       },
       {
         "source": "NVIDIA Technical Blog",
-        "count": 208
+        "count": 211
       },
       {
         "source": "Hugging Face",
-        "count": 156
+        "count": 153
       },
       {
         "source": "Google DeepMind",
-        "count": 52
+        "count": 46
       },
       {
         "source": "Microsoft Research",
@@ -320,11 +320,11 @@ window.RESEARCH_DATA = {
       },
       {
         "source": "NeurIPS Blog",
-        "count": 22
+        "count": 21
       },
       {
         "source": "BAIR Blog",
-        "count": 11
+        "count": 10
       },
       {
         "source": "ICML Blog",
@@ -338,15 +338,15 @@ window.RESEARCH_DATA = {
     "taxonomy": [
       {
         "primary": "Foundation Models",
-        "count": 1725,
+        "count": 1728,
         "secondaries": [
           {
             "secondary": "Language Models",
-            "count": 889
+            "count": 888
           },
           {
             "secondary": "Agents & Tool Use",
-            "count": 379
+            "count": 383
           },
           {
             "secondary": "Multimodal Foundation Models",
@@ -390,11 +390,11 @@ window.RESEARCH_DATA = {
       },
       {
         "primary": "Embodied & Decision AI",
-        "count": 723,
+        "count": 719,
         "secondaries": [
           {
             "secondary": "Robotics & Manipulation",
-            "count": 505
+            "count": 503
           },
           {
             "secondary": "Reinforcement Learning",
@@ -402,7 +402,7 @@ window.RESEARCH_DATA = {
           },
           {
             "secondary": "World Models",
-            "count": 93
+            "count": 91
           },
           {
             "secondary": "Planning & Control",
@@ -448,7 +448,7 @@ window.RESEARCH_DATA = {
       },
       {
         "primary": "Vision & Generative Media",
-        "count": 419,
+        "count": 420,
         "secondaries": [
           {
             "secondary": "Perception & Recognition",
@@ -456,7 +456,7 @@ window.RESEARCH_DATA = {
           },
           {
             "secondary": "Image Generation",
-            "count": 133
+            "count": 134
           },
           {
             "secondary": "Video Generation",
@@ -474,11 +474,11 @@ window.RESEARCH_DATA = {
       },
       {
         "primary": "Trustworthy AI",
-        "count": 229,
+        "count": 230,
         "secondaries": [
           {
             "secondary": "Safety & Alignment",
-            "count": 96
+            "count": 97
           },
           {
             "secondary": "Robustness & Security",
@@ -500,7 +500,7 @@ window.RESEARCH_DATA = {
       },
       {
         "primary": "Science & Applications",
-        "count": 118,
+        "count": 117,
         "secondaries": [
           {
             "secondary": "Biology & Healthcare",
@@ -516,7 +516,7 @@ window.RESEARCH_DATA = {
           },
           {
             "secondary": "AI for Science",
-            "count": 8
+            "count": 7
           },
           {
             "secondary": "Math & Formal Methods",
@@ -538,7 +538,7 @@ window.RESEARCH_DATA = {
         124695,
         164861,
         198004,
-        254113
+        256274
       ],
       "series": [
         {
@@ -550,7 +550,7 @@ window.RESEARCH_DATA = {
             21741,
             33036,
             45098,
-            62471
+            62924
           ],
           "shares": [
             15.0,
@@ -559,7 +559,7 @@ window.RESEARCH_DATA = {
             22.8,
             24.6
           ],
-          "latest_count": 62471,
+          "latest_count": 62924,
           "delta_pp": 36.5,
           "direction": "증가",
           "source_url": "https://arxiv.org/list/cs.AI/2026"
@@ -573,7 +573,7 @@ window.RESEARCH_DATA = {
             32898,
             39819,
             46097,
-            57850
+            58370
           ],
           "shares": [
             29.0,
@@ -582,7 +582,7 @@ window.RESEARCH_DATA = {
             23.3,
             22.8
           ],
-          "latest_count": 57850,
+          "latest_count": 58370,
           "delta_pp": 15.8,
           "direction": "증가",
           "source_url": "https://arxiv.org/list/cs.LG/2026"
@@ -596,7 +596,7 @@ window.RESEARCH_DATA = {
             24403,
             30676,
             35025,
-            41081
+            41499
           ],
           "shares": [
             19.9,
@@ -605,7 +605,7 @@ window.RESEARCH_DATA = {
             17.7,
             16.2
           ],
-          "latest_count": 41081,
+          "latest_count": 41499,
           "delta_pp": 14.2,
           "direction": "증가",
           "source_url": "https://arxiv.org/list/cs.CV/2026"
@@ -619,7 +619,7 @@ window.RESEARCH_DATA = {
             13565,
             20654,
             23696,
-            28815
+            29019
           ],
           "shares": [
             9.1,
@@ -628,7 +628,7 @@ window.RESEARCH_DATA = {
             12.0,
             11.3
           ],
-          "latest_count": 28815,
+          "latest_count": 29019,
           "delta_pp": 14.7,
           "direction": "증가",
           "source_url": "https://arxiv.org/list/cs.CL/2026"
@@ -642,7 +642,7 @@ window.RESEARCH_DATA = {
             6737,
             8663,
             10564,
-            17057
+            17247
           ],
           "shares": [
             5.3,
@@ -651,7 +651,7 @@ window.RESEARCH_DATA = {
             5.3,
             6.7
           ],
-          "latest_count": 17057,
+          "latest_count": 17247,
           "delta_pp": 21.9,
           "direction": "증가",
           "source_url": "https://arxiv.org/list/cs.RO/2026"
@@ -665,7 +665,7 @@ window.RESEARCH_DATA = {
             5178,
             6547,
             7926,
-            10953
+            11055
           ],
           "shares": [
             4.5,
@@ -674,7 +674,7 @@ window.RESEARCH_DATA = {
             4.0,
             4.3
           ],
-          "latest_count": 10953,
+          "latest_count": 11055,
           "delta_pp": 21.1,
           "direction": "증가",
           "source_url": "https://arxiv.org/list/cs.CR/2026"
@@ -688,7 +688,7 @@ window.RESEARCH_DATA = {
             5326,
             5901,
             6406,
-            7569
+            7632
           ],
           "shares": [
             5.0,
@@ -697,7 +697,7 @@ window.RESEARCH_DATA = {
             3.2,
             3.0
           ],
-          "latest_count": 7569,
+          "latest_count": 7632,
           "delta_pp": 8.6,
           "direction": "증가",
           "source_url": "https://arxiv.org/list/stat.ML/2026"
@@ -711,16 +711,16 @@ window.RESEARCH_DATA = {
             3698,
             5405,
             6517,
-            7498
+            7548
           ],
           "shares": [
             2.5,
             3.0,
             3.3,
             3.3,
-            3.0
+            2.9
           ],
-          "latest_count": 7498,
+          "latest_count": 7548,
           "delta_pp": 20.6,
           "direction": "증가",
           "source_url": "https://arxiv.org/list/cs.HC/2026"
@@ -734,7 +734,7 @@ window.RESEARCH_DATA = {
             3045,
             4111,
             5064,
-            5653
+            5685
           ],
           "shares": [
             2.2,
@@ -743,7 +743,7 @@ window.RESEARCH_DATA = {
             2.6,
             2.2
           ],
-          "latest_count": 5653,
+          "latest_count": 5685,
           "delta_pp": 23.2,
           "direction": "증가",
           "source_url": "https://arxiv.org/list/cs.CY/2026"
@@ -757,7 +757,7 @@ window.RESEARCH_DATA = {
             2619,
             3621,
             4067,
-            5375
+            5420
           ],
           "shares": [
             2.2,
@@ -766,7 +766,7 @@ window.RESEARCH_DATA = {
             2.1,
             2.1
           ],
-          "latest_count": 5375,
+          "latest_count": 5420,
           "delta_pp": 12.3,
           "direction": "증가",
           "source_url": "https://arxiv.org/list/cs.IR/2026"
@@ -780,7 +780,7 @@ window.RESEARCH_DATA = {
             2745,
             3157,
             3486,
-            3968
+            3997
           ],
           "shares": [
             2.7,
@@ -789,7 +789,7 @@ window.RESEARCH_DATA = {
             1.8,
             1.6
           ],
-          "latest_count": 3968,
+          "latest_count": 3997,
           "delta_pp": 10.4,
           "direction": "증가",
           "source_url": "https://arxiv.org/list/cs.SD/2026"
@@ -803,7 +803,7 @@ window.RESEARCH_DATA = {
             1197,
             1398,
             2437,
-            3956
+            3992
           ],
           "shares": [
             1.1,
@@ -812,7 +812,7 @@ window.RESEARCH_DATA = {
             1.2,
             1.6
           ],
-          "latest_count": 3956,
+          "latest_count": 3992,
           "delta_pp": 74.3,
           "direction": "증가",
           "source_url": "https://arxiv.org/list/cs.MA/2026"
@@ -826,7 +826,7 @@ window.RESEARCH_DATA = {
             1543,
             1873,
             1621,
-            1867
+            1886
           ],
           "shares": [
             1.5,
@@ -835,7 +835,7 @@ window.RESEARCH_DATA = {
             0.8,
             0.7
           ],
-          "latest_count": 1867,
+          "latest_count": 1886,
           "delta_pp": -13.5,
           "direction": "감소",
           "source_url": "https://arxiv.org/list/cs.NE/2026"
@@ -860,7 +860,7 @@ window.RESEARCH_DATA = {
           "kind": "sparse",
           "label": "현재 논문 수가 적은 분야",
           "topic": "신경·진화 연산",
-          "value": "1,867편",
+          "value": "1,886편",
           "detail": "2026년 누적 · cs.NE"
         }
       ],
@@ -1182,6 +1182,516 @@ window.RESEARCH_DATA = {
   },
   "items": [
     {
+      "external_id": "rss:hugging-face:b0322f4778df8572a9539599",
+      "type": "news",
+      "source": "Hugging Face",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "summary": "",
+      "summary_ko": "Hugging Face가 공개한 소식으로, 로보틱스·의사결정 AI 분야의 로보틱스·조작 변화에 초점을 둡니다. 환경을 인식하고 행동을 계획·제어하는 로봇 지능의 성능을 다룹니다.",
+      "motivation_ko": "시뮬레이션과 실제 환경의 차이, 장기 행동 계획의 오차 때문에 로봇 정책을 현실에 안정적으로 적용하기 어렵습니다.",
+      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 핵심 검증 대상은 로보틱스·조작의 성능과 실제 적용 가능성입니다.",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "published_at": "2026-12-15T15:47:52+00:00",
+      "date_label": "2026.12.15",
+      "authors": [],
+      "keywords": [
+        "Embodied & Decision AI",
+        "Robotics & Manipulation",
+        "robot"
+      ],
+      "primary_topic": "Embodied & Decision AI",
+      "secondary_topic": "Robotics & Manipulation",
+      "primary_topic_ko": "로보틱스·의사결정 AI",
+      "secondary_topic_ko": "로보틱스·조작",
+      "classification_confidence": 0.74,
+      "matched_terms": [
+        "robot"
+      ],
+      "importance_score": 76,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 24시간 내"
+    },
+    {
+      "external_id": "rss:hugging-face:a83e276b86e03943633c2af1",
+      "type": "news",
+      "source": "Hugging Face",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "summary": "",
+      "summary_ko": "Hugging Face가 공개한 소식으로, 미분류 분야의 분류 검토 필요 변화에 초점을 둡니다. 모델의 안전성, 신뢰성 및 예상하지 못한 입력에 대한 대응을 분석합니다.",
+      "motivation_ko": "새 연구 결과나 시스템이 기존 접근법의 어떤 한계를 해결하며 실제 적용에 어떤 변화를 만드는지 확인할 필요가 있습니다.",
+      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 특히 안전성·강건성·신뢰성 측면의 실패를 줄이는 데 기여합니다.",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "published_at": "2026-12-15T15:13:08+00:00",
+      "date_label": "2026.12.15",
+      "authors": [],
+      "keywords": [
+        "Unclassified",
+        "Needs Review"
+      ],
+      "primary_topic": "Unclassified",
+      "secondary_topic": "Needs Review",
+      "primary_topic_ko": "미분류",
+      "secondary_topic_ko": "분류 검토 필요",
+      "classification_confidence": 0.18,
+      "matched_terms": [],
+      "importance_score": 49,
+      "importance_label": "일반",
+      "importance_reason": "24시간 내"
+    },
+    {
+      "external_id": "rss:openai-news:297804c941d40c1c012f72d7",
+      "type": "news",
+      "source": "OpenAI News",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "summary_ko": "OpenAI News가 공개한 소식으로, 파운데이션 모델 분야의 에이전트·도구 사용 변화에 초점을 둡니다. 에이전트의 계획, 도구 선택과 실행 과정의 정확성·안정성을 살펴봅니다.",
+      "motivation_ko": "에이전트가 계획을 세우고 외부 도구를 호출하는 과정에서 선택 오류가 연쇄적으로 커지고 장기 작업의 안정성이 떨어질 수 있습니다.",
+      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 핵심 검증 대상은 에이전트·도구 사용의 성능과 실제 적용 가능성입니다.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "published_at": "2026-12-15T06:00:00+00:00",
+      "date_label": "2026.12.15",
+      "authors": [],
+      "keywords": [
+        "Foundation Models",
+        "Agents & Tool Use",
+        "agentic"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Agents & Tool Use",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "에이전트·도구 사용",
+      "classification_confidence": 0.58,
+      "matched_terms": [
+        "agentic"
+      ],
+      "importance_score": 78,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 24시간 내"
+    },
+    {
+      "external_id": "rss:nvidia-technical-blog:589fdddf6711acc4dcf1ec9e",
+      "type": "news",
+      "source": "NVIDIA Technical Blog",
+      "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+      "summary": "To do useful work, AI agents need access to company knowledge and the tools to act on it. Proprietary data distributed across enterprise applications,...",
+      "summary_ko": "NVIDIA Technical Blog가 공개한 소식으로, 파운데이션 모델 분야의 에이전트·도구 사용 변화에 초점을 둡니다. 에이전트의 계획, 도구 선택과 실행 과정의 정확성·안정성을 살펴봅니다.",
+      "motivation_ko": "에이전트가 계획을 세우고 외부 도구를 호출하는 과정에서 선택 오류가 연쇄적으로 커지고 장기 작업의 안정성이 떨어질 수 있습니다.",
+      "contribution_ko": "새 모델·학습법 또는 프레임워크를 제안하고 기존 접근법과의 실험 비교를 통해 효과를 검증합니다. 핵심 검증 대상은 에이전트·도구 사용의 성능과 실제 적용 가능성입니다.",
+      "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/",
+      "published_at": "2026-12-15T00:07:43+00:00",
+      "date_label": "2026.12.15",
+      "authors": [
+        "Hiral Jasani"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Agents & Tool Use",
+        "agentic",
+        "ai agent"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Agents & Tool Use",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "에이전트·도구 사용",
+      "classification_confidence": 0.792,
+      "matched_terms": [
+        "agentic",
+        "ai agent"
+      ],
+      "importance_score": 80,
+      "importance_label": "핵심",
+      "importance_reason": "주제 모멘텀 · 24시간 내"
+    },
+    {
+      "external_id": "rss:nvidia-technical-blog:b8104168d6e8c0999fe35cad",
+      "type": "news",
+      "source": "NVIDIA Technical Blog",
+      "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+      "summary": "Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually...",
+      "summary_ko": "NVIDIA Technical Blog가 공개한 소식으로, 파운데이션 모델 분야의 에이전트·도구 사용 변화에 초점을 둡니다. 에이전트의 계획, 도구 선택과 실행 과정의 정확성·안정성을 살펴봅니다.",
+      "motivation_ko": "에이전트가 계획을 세우고 외부 도구를 호출하는 과정에서 선택 오류가 연쇄적으로 커지고 장기 작업의 안정성이 떨어질 수 있습니다.",
+      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 핵심 검증 대상은 에이전트·도구 사용의 성능과 실제 적용 가능성입니다.",
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "published_at": "2026-12-15T00:00:09+00:00",
+      "date_label": "2026.12.15",
+      "authors": [
+        "Udi Karpas"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Agents & Tool Use",
+        "agentic",
+        "ai agent"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Agents & Tool Use",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "에이전트·도구 사용",
+      "classification_confidence": 0.792,
+      "matched_terms": [
+        "agentic",
+        "ai agent"
+      ],
+      "importance_score": 80,
+      "importance_label": "핵심",
+      "importance_reason": "주제 모멘텀 · 24시간 내"
+    },
+    {
+      "external_id": "rss:hugging-face:b8d15c129b8995d54fb4d67d",
+      "type": "news",
+      "source": "Hugging Face",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "summary": "",
+      "summary_ko": "Hugging Face가 공개한 소식으로, 미분류 분야의 분류 검토 필요 변화에 초점을 둡니다. 생성 품질과 제어 가능성, 학습·추론 효율을 개선하는 방법을 다룹니다.",
+      "motivation_ko": "새 연구 결과나 시스템이 기존 접근법의 어떤 한계를 해결하며 실제 적용에 어떤 변화를 만드는지 확인할 필요가 있습니다.",
+      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 핵심 검증 대상은 제안된 접근법의 성능과 실제 적용 가능성입니다.",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "date_label": "2026.12.15",
+      "authors": [],
+      "keywords": [
+        "Unclassified",
+        "Needs Review"
+      ],
+      "primary_topic": "Unclassified",
+      "secondary_topic": "Needs Review",
+      "primary_topic_ko": "미분류",
+      "secondary_topic_ko": "분류 검토 필요",
+      "classification_confidence": 0.18,
+      "matched_terms": [],
+      "importance_score": 49,
+      "importance_label": "일반",
+      "importance_reason": "24시간 내"
+    },
+    {
+      "external_id": "rss:openai-news:974ad9b2839a5e5f6e747d1b",
+      "type": "news",
+      "source": "OpenAI News",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "summary_ko": "OpenAI News가 공개한 소식으로, 미분류 분야의 분류 검토 필요 변화에 초점을 둡니다. 새로운 방법과 실험 결과, 실제 활용 가능성을 중심으로 핵심 내용을 살펴봅니다.",
+      "motivation_ko": "새 연구 결과나 시스템이 기존 접근법의 어떤 한계를 해결하며 실제 적용에 어떤 변화를 만드는지 확인할 필요가 있습니다.",
+      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 핵심 검증 대상은 제안된 접근법의 성능과 실제 적용 가능성입니다.",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "published_at": "2026-12-14T20:00:00+00:00",
+      "date_label": "2026.12.14",
+      "authors": [],
+      "keywords": [
+        "Unclassified",
+        "Needs Review"
+      ],
+      "primary_topic": "Unclassified",
+      "secondary_topic": "Needs Review",
+      "primary_topic_ko": "미분류",
+      "secondary_topic_ko": "분류 검토 필요",
+      "classification_confidence": 0.18,
+      "matched_terms": [],
+      "importance_score": 53,
+      "importance_label": "주목",
+      "importance_reason": "24시간 내 · 주요 연구 채널"
+    },
+    {
+      "external_id": "rss:openai-news:db0dc8bb8f48915592025c28",
+      "type": "news",
+      "source": "OpenAI News",
+      "title": "Meet Skydive",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "summary_ko": "OpenAI News가 공개한 소식으로, 미분류 분야의 분류 검토 필요 변화에 초점을 둡니다. 새로운 방법과 실험 결과, 실제 활용 가능성을 중심으로 핵심 내용을 살펴봅니다.",
+      "motivation_ko": "새 연구 결과나 시스템이 기존 접근법의 어떤 한계를 해결하며 실제 적용에 어떤 변화를 만드는지 확인할 필요가 있습니다.",
+      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 핵심 검증 대상은 제안된 접근법의 성능과 실제 적용 가능성입니다.",
+      "url": "https://openai.com/index/meet-skydive",
+      "published_at": "2026-12-14T18:00:00+00:00",
+      "date_label": "2026.12.14",
+      "authors": [],
+      "keywords": [
+        "Unclassified",
+        "Needs Review"
+      ],
+      "primary_topic": "Unclassified",
+      "secondary_topic": "Needs Review",
+      "primary_topic_ko": "미분류",
+      "secondary_topic_ko": "분류 검토 필요",
+      "classification_confidence": 0.18,
+      "matched_terms": [],
+      "importance_score": 53,
+      "importance_label": "주목",
+      "importance_reason": "24시간 내 · 주요 연구 채널"
+    },
+    {
+      "external_id": "rss:openai-news:07658956d3a447949aaa42a8",
+      "type": "news",
+      "source": "OpenAI News",
+      "title": "Is insurance the answer?",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "summary_ko": "OpenAI News가 공개한 소식으로, 파운데이션 모델 분야의 에이전트·도구 사용 변화에 초점을 둡니다. 에이전트의 계획, 도구 선택과 실행 과정의 정확성·안정성을 살펴봅니다.",
+      "motivation_ko": "에이전트가 계획을 세우고 외부 도구를 호출하는 과정에서 선택 오류가 연쇄적으로 커지고 장기 작업의 안정성이 떨어질 수 있습니다.",
+      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 핵심 검증 대상은 에이전트·도구 사용의 성능과 실제 적용 가능성입니다.",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "published_at": "2026-12-14T18:00:00+00:00",
+      "date_label": "2026.12.14",
+      "authors": [],
+      "keywords": [
+        "Foundation Models",
+        "Agents & Tool Use",
+        "ai agent"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Agents & Tool Use",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "에이전트·도구 사용",
+      "classification_confidence": 0.58,
+      "matched_terms": [
+        "ai agent"
+      ],
+      "importance_score": 78,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 24시간 내"
+    },
+    {
+      "external_id": "rss:microsoft-research:3ad0399ebf9e5b47d7dff9fc",
+      "type": "news",
+      "source": "Microsoft Research",
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "summary": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against Sparbliterate, a new technique that removed refusal more effectively than the existing approaches tested. The results point to AI safeguards that can remain resilient even when refusal fails. The post Small model edits can remove AI refusal behavior, but a training-based defense persists appeared first on Microsoft Research .",
+      "summary_ko": "Microsoft Research가 공개한 소식으로, 신뢰할 수 있는 AI 분야의 안전·정렬 변화에 초점을 둡니다. 모델의 안전성, 신뢰성 및 예상하지 못한 입력에 대한 대응을 분석합니다.",
+      "motivation_ko": "모델의 의도하지 않은 행동과 우회 공격을 줄이면서 유용성을 유지할 수 있는 검증 방법이 필요합니다.",
+      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 특히 안전성·강건성·신뢰성 측면의 실패를 줄이는 데 기여합니다.",
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "published_at": "2026-12-14T17:01:03+00:00",
+      "date_label": "2026.12.14",
+      "authors": [
+        "Mark Russinovich"
+      ],
+      "keywords": [
+        "Trustworthy AI",
+        "Safety & Alignment",
+        "ai safety"
+      ],
+      "primary_topic": "Trustworthy AI",
+      "secondary_topic": "Safety & Alignment",
+      "primary_topic_ko": "신뢰할 수 있는 AI",
+      "secondary_topic_ko": "안전·정렬",
+      "classification_confidence": 0.58,
+      "matched_terms": [
+        "ai safety"
+      ],
+      "importance_score": 57,
+      "importance_label": "주목",
+      "importance_reason": "24시간 내 · 주요 연구 채널"
+    },
+    {
+      "external_id": "rss:openai-news:062ab09e0119b326dbd6b47a",
+      "type": "news",
+      "source": "OpenAI News",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "summary_ko": "OpenAI News가 공개한 소식으로, 미분류 분야의 분류 검토 필요 변화에 초점을 둡니다. 새로운 방법과 실험 결과, 실제 활용 가능성을 중심으로 핵심 내용을 살펴봅니다.",
+      "motivation_ko": "새 연구 결과나 시스템이 기존 접근법의 어떤 한계를 해결하며 실제 적용에 어떤 변화를 만드는지 확인할 필요가 있습니다.",
+      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 핵심 검증 대상은 제안된 접근법의 성능과 실제 적용 가능성입니다.",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "published_at": "2026-12-14T12:00:00+00:00",
+      "date_label": "2026.12.14",
+      "authors": [],
+      "keywords": [
+        "Unclassified",
+        "Needs Review"
+      ],
+      "primary_topic": "Unclassified",
+      "secondary_topic": "Needs Review",
+      "primary_topic_ko": "미분류",
+      "secondary_topic_ko": "분류 검토 필요",
+      "classification_confidence": 0.18,
+      "matched_terms": [],
+      "importance_score": 53,
+      "importance_label": "주목",
+      "importance_reason": "24시간 내 · 주요 연구 채널"
+    },
+    {
+      "external_id": "rss:bair-blog:bb9242e96a16ca91a584039f",
+      "type": "news",
+      "source": "BAIR Blog",
+      "title": "BAIR at CDC 2026",
+      "summary": "The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley researchers are presenting 30 papers on topics including safe learning, predictive control, robotics, and multi-agent systems. Browse the day-by-day schedule below for papers with Berkeley-affiliated authors, along with workshop participation and session-chair roles listed in the official program. .cdc { font-size: 0.95rem; text-align: left; } .cdc [hidden] { display: none !important; } .cdc p, .cdc ul, .cdc li { text-align: left; } .cdc a { word-break: break-word; } .cdc-sans, .cdc-meta, .cdc-stat, .cdc-nav, .cdc-tools, .cdc-time, .cdc-tag, .cdc-board, .cdc-day-sub, .cdc-venue, .cdc-chair, .cdc-also, .cdc-sources, .cdc-program { font-family: 'Lato', 'Helvetica Neue', Helvetica, sans-serif; } .cdc-meta { color: #555; margin: 0 0 1.2em; } .cdc-meta span + span::before { content: \"·\"; margin: 0 0.5em; color: #aaa; } .cdc-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.6rem; margin: 0 0 1.4em; } .cdc-stat { border: 1px solid #e3e3e3; border-radius: 6px; padding: 0.7rem 0.8rem; line-height: 1.25; } .cdc-stat strong { display: block; font-size: 1.7rem; font-weight: 900; color: #003262; } .cdc-stat span { display: block; font-size: 0.8rem; color: #333; } .cdc-stat small { display: block; font-size: 0.75rem; color: #777; } .cdc-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin: 0 0 1.2em; } .cdc-nav a { border: 1px solid #cfd8e3; border-radius: 4px; padding: 0.3rem 0.7rem; text-decoration: none; font-weight: 700; font-size: 0.85rem; } .cdc-nav a small { font-weight: 400; color: #777; margin-left: 0.3em; } .cdc-nav a:hover { background: #f2f6fb; } .cdc-nav-note { font-size: 0.8rem; color: #777; } .cdc-notes { background: #f7f7f7; border-left: 3px solid #FDB515; padding: 0.8rem 1rem; margin: 0 0 1.4em; font-size: 0.85rem; } .cdc-notes p { margin: 0 0 0.5em; } .cdc-notes p:last-child { margin-bottom: 0; } .cdc-tools { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: flex-end; margin: 0 0 0.4em; font-size: 0.85rem; } .cdc-tools label { display: block; font-size: 0.75rem; color: #555; margin-bottom: 0.2em; } .cdc-tools .cdc-field { flex: 1 1 14rem; } .cdc-tools input, .cdc-tools select { width: 100%; font: inherit; padding: 0.35rem 0.5rem; border: 1px solid #ccc; border-radius: 4px; height: auto; margin: 0; } .cdc-tools button { font: inherit; padding: 0.35rem 0.8rem; border: 1px solid #ccc; border-radius: 4px; background: #fff; cursor: pointer; } .cdc-status { font-family: 'Lato', 'Helvetica Neue', Helvetica, sans-serif; font-size: 0.75rem; color: #777; margin: 0 0 1.5em; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5em; } .cdc-empty { padding: 1rem; border: 1px dashed #ccc; border-radius: 6px; text-align: center; } .cdc-day { margin-top: 2.2em; } .cdc-day > h2 { border-bottom: 2px solid #003262; padding-bottom: 0.3rem; margin-bottom: 0.2rem; } .cdc-day-sub { font-size: 0.8rem; color: #666; margin: 0 0 1em; } .cdc-day-sub span + span::before { content: \"·\"; margin: 0 0.5em; color: #aaa; } .cdc-session { display: grid; grid-template-columns: 7.5rem 1fr; gap: 1rem; padding: 1rem 0; border-top: 1px solid #eee; } .cdc-session:first-of-type { border-top: 0; } .cdc-session.cdc-featured { background: #fffbf0; border-left: 3px solid #FDB515; padding-left: 0.8rem; } .cdc-time { font-weight: 700; font-size: 0.9rem; line-height: 1.3; } .cdc-time small { display: block; font-weight: 400; font-size: 0.7rem; color: #777; text-transform: uppercase; letter-spacing: 0.03em; } .cdc-tag { display: inline-block; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; padding: 0.1rem 0.45rem; border-radius: 3px; background: #eef2f7; color: #003262; } .cdc-tag.k-keynote { background: #FDB515; color: #1a1a1a; } .cdc-tag.k-oral { background: #003262; color: #fff; } .cdc-tag.k-spotlight { background: #3b7ea1; color: #fff; } .cdc-tag.k-poster { background: #eef2f7; color: #003262; } .cdc-tag.k-lbr { background: #e7f3ec; color: #145a32; } .cdc-tag.k-workshop { background: #f1ecf7; color: #4a2a75; } .cdc-session h3 { margin: 0.35rem 0 0.15rem; font-size: 1.05rem; } .cdc-venue { font-size: 0.8rem; color: #666; margin: 0 0 0.6em; } .cdc-chair { font-weight: 700; color: #333; } .cdc-paper, .cdc-appearance { margin: 0 0 0.9em; } .cdc-paper h4, .cdc-appearance h4 { font-size: 0.92rem; margin: 0 0 0.2em; line-height: 1.35; font-family: 'Lato', 'Helvetica Neue', Helvetica, sans-serif; font-weight: 700; } .cdc-board { display: inline-block; font-size: 0.72rem; color: #555; border: 1px solid #ddd; border-radius: 3px; padding: 0 0.35rem; margin-bottom: 0.25em; } .cdc-authors { font-size: 0.82rem; margin: 0 0 0.2em; line-height: 1.45; } .cdc-also, .cdc-sources, .cdc-program, .cdc-see { font-size: 0.75rem; color: #666; margin: 0 0 0.15em; } .cdc-see { font-family: 'Lato', 'Helvetica Neue', Helvetica, sans-serif; font-style: italic; } .cdc-talk { font-style: italic; margin: 0 0 0.2em; } .cdc-appearance p { font-size: 0.85rem; margin: 0 0 0.2em; } .cdc-organizers { margin: 0; padding-left: 1.1rem; } .cdc-organizers li { margin-bottom: 0.5em; font-size: 0.88rem; } .cdc-organizers p { margin: 0; font-size: 0.82rem; color: #444; } .cdc-about { margin-top: 2.5em; border-top: 2px solid #003262; padding-top: 0.5em; font-size: 0.85rem; } .cdc-about-links { font-family: 'Lato', 'Helvetica Neue', Helvetica, sans-serif; display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; } @media (max-width: 40em) { .cdc-stats { grid-template-columns: repeat(2, 1fr); } .cdc-session { grid-template-columns: 1fr; gap: 0.3rem; } .cdc-time small { display: inline; margin-left: 0.4em; } .cdc-time { font-size: 1rem; } .cdc-venue, .cdc-also, .cdc-sources, .cdc-program, .cdc-board, .cdc-tag, .cdc-time small, .cdc-day-sub, .cdc-stat small, .cdc-nav-note, .cdc-see { font-size: 0.8rem; } .cdc-authors { font-size: 0.9rem; } } @media print { .cdc-tools, .cdc-status, .cdc-nav, .cdc-empty { display: none !important; } } December 15–18, 2026 Honolulu, Hawaiʻi All times HST · UTC−10 30 Papers With Berkeley-affiliated authors 28 Sessions Including Berkeley chair roles 4 Conference days December 15–18 1 Workshop day December 14 Mon Dec 14 Tue Dec 15 Wed Dec 16 Thu Dec 17 Fri Dec 18 Workshops Dec 14 · Main conference Dec 15–18 All times are local to Honolulu (HST, UTC−10). Session windows appear at left; individual paper times and program identifiers appear above each title. Paper inclusion: At least one author is listed with a Berkeley affiliation in the official program; joint affiliations qualify. Berkeley-affiliated session chairs and workshop organizers listed in that program are also included. The official program is tentative and subject to change. Consult the linked session pages for updates. Session labels follow PaperPlaza, including RI (rapid interactive) sessions. Find a paper or person Session type All sessions Paper sessions Workshops Reset Showing all sessions Program retrieved December 14, 2026 No matching sessions. Try a surname, a shorter paper title, or reset the filters. Monday , December 14 Workshops 1 session 08:30–17:30 HST Workshop · MoAT13 Powering AI: Systems and Control at the Data Center–Grid Interface Sea Pearl 2 Co-Chair: Poolla, Kameshwar Junjie Qin, Kameshwar Poolla Powering AI: Systems and Control at the Data Center–Grid Interface Official workshop listing ↗ Official session details ↗ Tuesday , December 15 Main conference 5 sessions 10:30–11:15 HST RI Session · TuAT4 Robust and Predictive Data Driven Control for Safe Systems South Pacific 2 10:33-10:36, Paper TuAT4.2 An Adaptive-Sampling Control Framework for Constrained Linear Systems with Robust Safety Guarantees Spencer Schutz, Charlott Vallon, Francesco Borrelli Official session details ↗ 10:30–11:15 HST RI Session · TuAT5 Machine Learning for Autonomous Systems Tapa 1 10:54-10:57, Paper TuAT5.9 Active Calibration of Reachable Sets Using Approximate Pick-To-Learn Sampada Deglurkar, Ebonye Smith, Jingqi Li, Claire J. Tomlin Official session details ↗ 13:30–15:15 HST Invited Session · TuBT5 Control Learning for Safety and Resilience Tapa 1 13:30-13:45, Paper TuBT5.1 Learning Control Policies to Provably Satisfy Hard Affine Constraints for Black-Box Hybrid Dynamical Systems (I) Aayushi Shrivastava, Kartik Nagpal, Sairam Jinkala, Jean-Baptiste Bouvier, Negar Mehr 14:30-14:45, Paper TuBT5.5 Smooth and Exact Parameterization of Continuous-Time Signal Temporal Logic Specifications for Trajectory Optimization (I) Samet Uzun, Behcet Acikmese Official session details ↗ 15:45–17:30 HST Regular Session · TuCT1 Estimation II South Pacific 1 16:00-16:15, Paper TuCT1.2 CAR-EnKF: A Covariance-Adaptive and Recalibrated Ensemble Kalman Filter Framework Shida Jiang, Shengyu Tao, Zihe Liu, Scott Moura Official session details ↗ 15:45–17:30 HST Invited Session · TuCT4 Safe Planning and Control with Uncertainty Quantification II South Pacific 2 16:45-17:00, Paper TuCT4.5 From Global to Local: Hierarchical Probabilistic Verification for Reachability Learning Ebonye Smith, Sampada Deglurkar, Jingqi Li, Gechen Qu, Claire J. Tomlin Official session details ↗ Wednesday , December 16 Main conference 9 sessions 10:00–10:30 HST HT Session · WeAHT4 Advances in Robust Model Predictive Control South Pacific 2 Co-Chair: Mesbah, Ali Official session details ↗ 10:30–11:15 HST RI Session · WeAT3 Learning in Game Theory: From Deception to Incentive Design Coral 2 11:00-11:03, Paper WeAT3.11 Level-2 Inverse Games for Inferring Agents' Estimates of Others' Objectives Hamzah Khan, Jingqi Li, David Fridovich-Keil Official session details ↗ 10:30–11:15 HST RI Session · WeAT4 Robust and Stochastic Model Predictive Control South Pacific 2 Co-Chair: Mesbah, Ali 10:39-10:42, Paper WeAT4.4 The Separation Principle and the Dual–Certainty Equivalence Gap in Model Predictive Control Tren M.J.T. Baltussen, Nathan P. Lawrence, Alexander Katriniok, Ali Mesbah, W.P.M.H. (Maurice) Heemels Official session details ↗ 10:30–11:15 HST RI Session · WeAT8 Optimization Dynamics and Algorithms Tapa 2 11:06-11:09, Paper WeAT8.13 Target Mirror Descent: A Unifying Framework for Solving Monotone Variational Inequalities Yu-Wen Chen, Can Kizilkale, Murat Arcak Official session details ↗ 13:30–15:15 HST Invited Session · WeBT3 Data-Driven Verification and Control with Provable Guarantees III Coral 2 14:30-14:45, Paper WeBT3.5 PacSTL: PAC-Bounded Signal Temporal Logic from Data-Driven Reachability Analysis Hanna Krasowski, Elizabeth Dietrich, Emir Cem Gezer, Roger Skjetne, Asgeir Johan Sorensen, Murat Arcak Official session details ↗ 13:30–15:15 HST Regular Session · WeBT11 Computational and Algebraic Methods Iolani Suite 7 14:30-14:45, Paper WeBT11.5 Algebraic Control: Complete Stable Inversion with Necessary and Sufficient Conditions Burak Kurkcu, Masayoshi Tomizuka 15:00-15:15, Paper WeBT11.7 Polynomial Constraints for Robustness Analysis of Nonlinear Systems Neelay Junnarkar, Peter Seiler, Murat Arcak Official session details ↗ 13:30–15:15 HST Regular Session · WeBT16 Game Theory III South Pacific 4 14:00-14:15, Paper WeBT16.3 Attack Detection in Dynamic Games with Quadratic Measurements Muyan Jiang, Anil Aswani Official session details ↗ 15:45–17:30 HST Invited Session · WeCT3 Data-Driven Verification and Control with Provable Guarantees IV Coral 2 15:45-16:00, Paper WeCT3.1 Probably Approximately Correct Guarantees for Data-Driven Reachability Analysis: A Theoretical and Empirical Comparison (I) Elizabeth Dietrich, Hanna Krasowski, Murat Arcak Official session details ↗ 15:45–17:30 HST Regular Session · WeCT10 Energy Systems Nautilus 1 16:45-17:00, Paper WeCT10.5 Strategic Arbitrage in Electricity Markets: A Multi-Agent Policy Optimization Framework Eli Brock, Srikar Babu Gadipudi, Somayeh Sojoudi, Javad Lavaei 17:00-17:15, Paper WeCT10.6 An Electricity Market with Reactive Power Trading: Incorporating Dynamic Operating Envelopes Zeinab Salehi, Elizabeth Ratnam, Yijun Chen, Ian R. Petersen, Guodong Shi, Duncan S. Callaway Official session details ↗ Thursday , December 17 Main conference 7 sessions 10:30–11:15 HST RI Session · ThAT2 Safe Learning-Based Control Coral 1 10:30-10:33, Paper ThAT2.1 Learning Neural Network Controllers with Certified Robust Performance Via Adversarial Training Neelay Junnarkar, Yasin Sonmez, Murat Arcak 11:09-11:12, Paper ThAT2.14 Learning-Enabled Iterative Convex Optimization for Safety-Critical Model Predictive Control Shuo Liu, Zhe Huang, Jun Zeng, Koushil Sreenath, Calin Belta Official session details ↗ 10:30–11:15 HST RI Session · ThAT7 AI/LLM , Learning, and Control South Pacific 3 10:51-10:54, Paper ThAT7.8 How Do Transformers Perform Low-Level Control In-Context? Ebonye Smith, Aidan Andrews, Phoenix Wilson, Alexis Frias, Ayush Pandey, Gireeja Ranade Official session details ↗ 13:30–15:15 HST Invited Session · ThBT8 Game-Theoretic Control of Mobility Systems Tapa 2 14:15-14:30, Paper ThBT8.4 Stable and Resilient Resource Allocation for Decentralized Cyber-Physical Infrastructure Systems with Replicator Dynamics (I) Yifeng Xiao, Jair Certorio, Nuno C. Martins, Yasser Shoukry, Pierluigi Nuzzo Official session details ↗ 13:30–15:15 HST Regular Session · ThBT9 Control of Networks III Sea Pearl 3-4 14:00-14:15, Paper ThBT9.3 Moral Hazard in LTI Dynamics: A Hypothesis Testing Approach Jaewon Jeong, Pan-Yang Su, Shankar Sastry, Anil Aswani Official session details ↗ 15:45–17:30 HST Invited Session · ThCT5 Learning and Control for Intelligent Mobility Tapa 1 15:45-16:00, Paper ThCT5.1 Dynamic Multi-Robot Task Allocation under Uncertainty and Communication Constraints: A Game-Theoretic Approach Maria Mendoza, Pan-Yang Su, Bryce L. Ferguson, Shankar Sastry Official session details ↗ 15:45–17:30 HST Invited Session · ThCT13 Safety-Critical, Optimization and Control Honolulu 1 Co-Chair: Nick Zinat Matin, Hossein Official session details ↗ 15:45–17:30 HST Regular Session · ThCT17 Control Applications Sea Pearl 1 15:45-16:00, Paper ThCT17.1 Transcription-Induced Failure Modes in 6-DOF Rocket Landing Trajectory Optimization Prayag Sharma, Jonathan Yan Ming Goh, Behcet Acikmese, Franck Djeumou Official session details ↗ Friday , December 18 Main conference 6 sessions 10:30–11:15 HST RI Session · FrAT4 Statistical Learning and System Identification South Pacific 2 10:30-10:33, Paper FrAT4.1 Huber-Based Robust System Identification with Near-Optimal Guarantees across Independent and Adversarial Regimes Jihun Kim, Javad Lavaei Official session details ↗ 15:45–17:30 HST Invited Session · FrCT3 Physics-Aware Learning for Modeling and Control II: Control Coral 2 Co-Chair: Mesbah, Ali 16:45-17:00, Paper FrCT3.5 Neural State-Feedback Control for Nonlinear Stochastic Systems with Chance Constraints (I) Georgios Makrygiorgos, Ali Mesbah 17:15-17:30, Paper FrCT3.7 Discussion on Physics-Aware Learning for Modeling and Control II: Control Alexander Rose, Ali Mesbah Official session details ↗ 15:45–17:30 HST Invited Session · FrCT10 Modeling and Control for Scalable Advanced Air Mobility (AAM) Systems Nautilus 1 Co-Chair: Low, Matthew 16:15-16:30, Paper FrCT10.3 Time-To-Reach Separation and Safety Filtering for Safe, Fair, and Efficient Multi-Agent Coordination (I) Matthew Low, Jasmine Jerry Aloor, Victoria Marie Tuck, Pierluigi Nuzzo, Jason J. Choi Official session details ↗ 15:45–17:30 HST Regular Session · FrCT11 Optimal Control II Iolani Suite 7 15:45-16:00, Paper FrCT11.1 Trajectory-Regularized Stochastic Optimal Control Via KL Divergence Mintae Kim, Koushil Sreenath Official session details ↗ 15:45–17:30 HST Invited Session · FrCT16 Dynamics and Learning in Games South Pacific 4 16:00-16:15, Paper FrCT16.2 Near-Potential Policy Optimization for General-Sum Multi-Agent Reinforcement Learning (I) Addison Kalanther, Sanika Bharvirkar, Shankar Sastry, Chinmay Maheshwari Official session details ↗ 15:45–17:30 HST Regular Session · FrCT20 Fault Detection Iolani Suite 3-4 Co-Chair: Arcak, Murat 16:45-17:00, Paper FrCT20.5 Importance Sampling for Statistical Certification of Viable Initial Sets Elizabeth Dietrich, Hanna Krasowski, Vegard Flovik, Murat Arcak Official session details ↗ About this schedule This schedule was compiled from the five daily pages of the official CDC 2026 program. Full author lists are shown on each paper’s first appearance; repeat presentations link back to that list. Inclusion follows the Berkeley affiliations recorded in the program, rather than a separate verification of BAIR membership. Workshop coverage is limited to Berkeley participation listed in the official daily program; additional workshop speakers may appear on individual workshop websites. CDC 2026 ↗ Program at a glance ↗ Back to top ↑ (function () { \"use strict\"; var root = document.querySelector(\".cdc\"); if (!root) return; var tools = root.querySelector(\".cdc-tools\"); var search = document.getElementById(\"cdc-search\"), type = document.getElementById(\"cdc-type\"); var status = document.getElementById(\"cdc-status\"), empty = document.getElementById(\"cdc-empty\"); var sessions = Array.prototype.slice.call(root.querySelectorAll(\".cdc-session\")); tools.hidden = false; function norm(s) { return s.normalize(\"NFKD\").replace(/[̀-ͯ]/g, \"\").toLowerCase(); } function filter() { var tokens = norm(search.value.trim()).split(/\\s+/).filter(Boolean), visible = 0; sessions.forEach(function (s) { var kindOK = !type.value || s.dataset.kind === type.value; var cards = Array.prototype.slice.call(s.querySelectorAll(\".cdc-paper\")); var any = false; if (cards.length) { var body = s.querySelector(\".cdc-body\").cloneNode(true); Array.prototype.forEach.call(body.querySelectorAll(\".cdc-paper\"), function (n) { n.remove(); }); var base = norm(s.querySelector(\".cdc-time\").textContent + \" \" + body.textContent); cards.forEach(function (c) { var hay = base + \" \" + norm(c.textContent); var m = tokens.every(function (t) { return hay.indexOf(t) !== -1; }); c.hidden = !m; any = any || m; }); } else { var hay = norm(s.textContent); any = tokens.every(function (t) { return hay.indexOf(t) !== -1; }); } s.hidden = !(kindOK && any); if (!s.hidden) visible++; }); Array.prototype.forEach.call(root.querySelectorAll(\".cdc-day\"), function (d) { d.hidden = !Array.prototype.some.call(d.querySelectorAll(\".cdc-session\"), function (s) { return !s.hidden; }); }); empty.hidden = visible > 0; status.textContent = (!search.value && !type.value) ? \"Showing all sessions\" : visible + \" matching session\" + (visible === 1 ? \"\" : \"s\"); } function reset() { search.value = \"\"; type.value = \"\"; filter(); } search.addEventListener(\"input\", filter); type.addEventListener(\"change\", filter); document.getElementById(\"cdc-reset\").addEventListener(\"click\", function () { reset(); search.focus(); }); Array.prototype.forEach.call(root.querySelectorAll(\".cdc-nav a, .cdc-see a\"), function (a) { a.addEventListener(\"click\", reset); }); window.addEventListener(\"beforeprint\", reset); })();",
+      "summary_ko": "BAIR Blog가 공개한 소식으로, 학습 방법·이론 분야의 일반 머신러닝 변화에 초점을 둡니다. 학습·평가용 데이터의 구성과 품질, 활용 방법을 핵심적으로 살펴봅니다.",
+      "motivation_ko": "새로운 데이터 분포에서도 성능이 유지되고 학습 결과를 재현할 수 있는 일반화가 핵심 과제입니다.",
+      "contribution_ko": "새 데이터셋 또는 데이터 구성 절차를 제시해 학습과 평가에 사용할 수 있는 재현 가능한 기반을 넓힙니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
+      "url": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
+      "published_at": "2026-12-14T09:00:00+00:00",
+      "date_label": "2026.12.14",
+      "authors": [],
+      "keywords": [
+        "Learning & Theory",
+        "General Machine Learning",
+        "machine learning",
+        "neural network"
+      ],
+      "primary_topic": "Learning & Theory",
+      "secondary_topic": "General Machine Learning",
+      "primary_topic_ko": "학습 방법·이론",
+      "secondary_topic_ko": "일반 머신러닝",
+      "classification_confidence": 0.74,
+      "matched_terms": [
+        "machine learning",
+        "neural network",
+        "optimization"
+      ],
+      "importance_score": 73,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 24시간 내"
+    },
+    {
+      "external_id": "rss:bair-blog:fc644635ec00bf997e13b565",
+      "type": "news",
+      "source": "BAIR Blog",
+      "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+      "summary": "Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons ( Dravid*, Gandelsman* et al., 2023 ): “universal” MLP neurons that recur across different models. We identify these neurons separately within language and vision models, and observe that their population follows a sublinear power law in model size (total number of MLP neurons). This means they grow in absolute count but occupy a shrinking fraction of the total neuron population. We further observe a Neuron Polarization Effect : Rosetta Neurons become more selective with scale, consistent with increasing monosemanticity, separating from a growing non-Rosetta population that remains polysemantic. We develop an analytical model tying these trends to superposition. Each cloud represents the neurons in one model. Blue dots are Rosetta Neurons, each connected to its match in the other model. Hover or click on the blue dots to visualize some of them. 0 Overview In this post, I discuss our NeurIPS 2026 paper, Neuron Populations Exhibit Divergent Selectivity with Scale , sharing the motivation, thought process, and lore behind the work. We study Rosetta Neurons ( Dravid*, Gandelsman* et al., 2023 ): “universal” MLP neurons that exhibit similar activation patterns across independently trained models. We characterize how their number grows with model size, develop a theory explaining these trends, and investigate what they encode, connecting universality and specialization to questions of mono-/polysemanticity and superposition. Along the way, I argue for an approach to understanding deep learning that combines the “Physics of AI” — characterizing statistical regularities and developing predictive theories using mathematical heuristics — with the “Biology of AI” — studying the microscopic components inside of models that implement specific behaviors. Finally, I connect our findings to ongoing discussions of representational alignment (e.g., Platonic Representation Hypothesis; Huh et al., 2024 ) and the renewed interest in interpreting models directly in the neuron basis (e.g., Neural Networks Are Already Clean; Cammarata, 2026 ). 1 Introduction One day in 1958, David Hubel and Torsten Wiesel had spent hours projecting spots of light and dark into a cat’s eye, trying to understand what excites a single neuron in its visual cortex. Nothing seemed to be working. Then, as they slid a piece of glass into the apparatus, the neuron suddenly fired vigorously. It took some time to figure out why the neuron was firing, until they realized that the glass’s edge casts a faint shadow, and the neuron responds when that edge is at a particular angle. An accidental stimulus had just revealed how a neuron can encode a meaningful feature of its input. 1 Neurons are the basic computational units of brains and artificial neural networks, and how they encode the world has long been a central question in both neuroscience and deep learning. 2 Beyond the simple low-level features studied by Hubel and Wiesel, researchers discovered neurons encoding higher-level concepts, such as cats and dogs ( Freedman et al., 2001 ), and particular individuals, such as Jennifer Aniston ( Quiroga et al., 2005 ). 3 Similar findings emerged in artificial neural networks, with units encoding interpretable concepts, such as sentiment in language models ( Radford et al., 2017 ) or object segments in vision models ( Bau et al., 2017 ). This approach resembles a “Biology of AI” associated with mechanistic interpretability: studying the internal components of models, what they respond to, and how they interact to create circuits with interesting behaviors. However, much of this work has focused on particular neurons or circuits, leaving open whether broader statistical regularities govern how neurons encode information as models scale. A complementary approach to understanding artificial neural networks — “Physics of AI” — seeks predictive laws, geometries, and universal structures that reveal common principles of learning and representation across models. A particularly salient example of this approach is the discovery of neural scaling laws, which describe how model performance changes predictably with model size, training data, and compute. These relationships are often well described by power laws ( Hestness et al., 2017 ; Kaplan et al., 2020 ; Hoffmann et al., 2022 ), suggesting a degree of universality in how models improve with scale. This observation has captured the curiosity of many people, and a number of works have sought to explain these laws from various perspectives ( Bordelon et al., 2020 ; Michaud et al., 2023 ; Cagnetta et al., 2026 ; Bahri et al., 2024 ; Liu et al., 2025 ). However, this approach tends to focus on macroscopic, aggregate quantities like loss, which misses out on semantics and how the microscopic components of models behave with scale. The main motivation behind our recent NeurIPS 2026 paper, Neuron Populations Exhibit Divergent Selectivity with Scale , was to bring these two perspectives together 4 : could we find predictable scaling behavior inside the model at the level of individual neurons for both language and vision? Building on our earlier work, Rosetta Neurons: Mining the Common Units in a Model Zoo , we study neurons that exhibit similar activation patterns across independently trained models, characterize how their population and selectivity change with scale, and develop a theory to explain these trends. In this post, I summarize our findings, share the motivation and story behind the work, and offer my perspective on how it connects to ongoing discussions in the field. Roadmap Mining for Rosetta Neurons introduces what Rosetta Neurons are and why we study them. Scaling Laws for Rosetta Neurons shows that Rosetta Neurons grow as a sublinear power law in model size. This means that they grow predictably with model size, but are actually becoming a shrinking fraction of the neuron pool. Why Do Rosetta Neurons Grow Sublinearly? presents our theoretical model, connecting these trends to superposition and polysemanticity. Neuron Polarization and Specialization tests our theory’s prediction that Rosetta Neurons become more selective with scale while the remaining neurons stay polysemantic. It further shows that larger models develop Rosetta Neurons that respond to more specialized text domains. Discussion connects our findings to the broader discourse about whether neural networks are already interpretable in the neuron basis and whether models converge on shared representations. A more formal discussion of related works can be found in the paper. Here, I weave it throughout the post as part of my thought process and the story behind the work. 2 Mining for Rosetta Neurons TL;DR We find Rosetta Neurons by 1) comparing neurons’ activation patterns across models on a shared dataset using Pearson correlation and 2) identifying mutual nearest neighbors under this similarity score. We find Rosetta Neurons separately for language and vision models. In this section, I first motivate studying neurons and then summarize how we find Rosetta Neurons. By “neuron” I mean one coordinate of a multilayer perceptron (MLP) block’s activation vector, right after the nonlinearity and before the output projection. 2.1 Motivation for studying neurons Why does taking a look at individual neurons even make sense in the first place? After all, the interpretability community has largely turned towards Sparse Autoencoders ( Bricken et al., 2023b ; Cunningham et al., 2023 ) to disentangle interpretable features that may be spread across many neurons or packed together in the residual stream. 5 However, MLP neurons are not just arbitrary directions in activation space. Unlike the residual stream, where a rotation can be absorbed into the surrounding weight matrices, MLP layers apply nonlinearities to each coordinate separately. This breaks this rotational symmetry and gives the neuron basis a special computational role, which is called a privileged basis ( Elhage et al., 2021 ). This does not rule out that multiple features can be packed in superposition in a single neuron, but it raises the question: when do features align with individual neurons, and how does this change as models scale? 2.2 How should we discover interesting neurons? If we want to characterize some lawful behavior of neurons, we can’t naively enumerate all potential explanations for every single neuron — neurons may reflect quirks of a particular model, while others may not respond to anything we can easily recognize. A very natural thing to try is the approach of Bau et al. (2017) . In their “Network Dissection” line of work, they compare where individual units activate in an image with labeled segmentation masks corresponding to concepts such as objects, colors, etc. We could try a similar approach for language by labeling particular tokens. This gives a systematic way to identify interpretable units, but limits the search to the concepts covered by those annotations. The real world is heavy-tailed, and we can’t possibly label every single concept. In fact, we may not even know what concepts to look for a priori. Instead we are motivated by a theme that has been quite powerful in the natural sciences: universality . It’s based on the idea that some interesting properties can recur across different systems in the world despite differences in their particular details. Some examples of this include convergent evolution in biology and universality classes in statistical mechanics. Different systems can independently arrive at similar behaviors because they face similar constraints or processes in our world. Universality suggests that this structure reflects something fundamental about the world rather than an idiosyncrasy of one system. So the question we ask is: What neurons recur across independently trained neural networks? The intuition is that if similar neurons emerge across independently trained models, they may reflect stable structure in the data and the learning process, even across different datasets, architectures, or objectives. This motivated our paper Rosetta Neurons: Mining the Common Units in a Model Zoo , which introduced “Rosetta Neurons”: units that respond to the same stimuli across independently trained vision models. We call them “Rosetta” because the Rosetta Stone is an ancient Egyptian artifact that records the same text in three different scripts. In the same spirit, these neurons express similar concepts across different models. Due to this universality prior, they tend to encode interpretable patterns without specifying what those patterns should be in advance (e.g., see Figure 1 ). Next, I will outline how we find these neurons and extend our original notion of Rosetta Neurons to language models. 2.3 Rosetta Neuron matching procedure Measuring similarity. We compare MLP neurons (i.e., post-nonlinearity, single-channel activations) between two models at a time. 6 To begin, we need to make sure the inputs are aligned between two models. In vision models, activations are aligned to a common spatial grid, while in language models they are aligned to a shared sequence of text positions. Our paper gives details on this. Next, we pass the aligned inputs into two models across an entire dataset. For a transformer layer $l$ with input $h_t$ at position $t$, that hidden layer is $m_t^{(l)} = \\phi(W_\\text{in} h_t + b_\\text{in})$, and each neuron is a pair (layer, channel). For gated MLP blocks (e.g., SwiGLU), we collect the activation vector right before the down-projection. The similarity between neuron $u$ in model $A$ and neuron $v$ in model $B$ is the Pearson correlation of their activations over all $N$ aligned positions $t$ of all inputs $x_i$: \\[\\mathrm{sim}(u, v) = \\frac{1}{N} \\sum_{i,t} \\frac{m^u_t(x_i) - \\mu_u}{\\sigma_u} \\cdot \\frac{m^v_t(x_i) - \\mu_v}{\\sigma_v},\\] where $\\mu$ and $\\sigma$ are each neuron’s mean and standard deviation over the same positions. Figure 2 visualizes this procedure. Figure 2. Identifying Rosetta Neurons. We compare MLP neuron activations across independently trained models on the same inputs (either image patches or text tokens) and identify mutual nearest-neighbor neuron pairs under Pearson correlation. Filtering Neuron Correspondences. After exhaustively comparing neuron pairs across two models, we end up with a big matrix of pairwise neuron scores. 7 How can we distill this down to reliable pairwise matches? We could set an arbitrary correlation threshold, but we instead drew inspiration from Dekel et al. (2015) , who match image patches represented as points in a feature space using mutual nearest neighbors. We apply this principle to neurons: two neurons match when each is the other’s most strongly correlated counterpart across models. A pair $(u, v)$ is a Rosetta match only if $v$ is $u$’s most correlated neuron in model $B$ and $u$ is $v$’s most correlated neuron in model $A$. The motivation behind this is that mutual nearest-neighbor 8 matching provides a simple way to retain robust correspondences while filtering asymmetric or noisy nearest-neighbor matches ( Dekel et al., 2015 ). We write the set of matches as $\\mathcal{R}(A, B)$. For the purposes of this post, I will focus on Rosetta Neurons defined by mutual top-$k$ matching with $k = 1$, since it’s natural to think of just 1-1 matches. But we can relax this constraint to larger values for $k$ and still see the same trends. Generalizing beyond two models. To find neurons shared by more than two models, we pick one model $A$ as an “anchor” and match it separately against each other model $B_1, \\dots, B_M$, giving the pairwise sets $\\mathcal{R}(A, B_1), \\dots, \\mathcal{R}(A, B_M)$. A Rosetta Neuron of the whole set is an anchor neuron that has a match in every one of them: \\[\\mathcal{R}(A, B_1, \\dots, B_M) = \\{(u, v_1, \\dots, v_M) : (u, v_j) \\in \\mathcal{R}(A, B_j) \\text{ for all } j\\}.\\] In words, a Rosetta Neuron in this case is a tuple of an anchor neuron $u$ in model $A$ together with its mutual nearest neighbor $v_j$ in each other model $B_j$. 3 Scaling Laws for Rosetta Neurons TL;DR Rosetta Neurons appear to encode interpretable concepts. They grow predictably with model scale, following a sublinear power law: larger models have more Rosetta Neurons, but they make up a shrinking fraction of the neuron population. I start off this section by motivating why I was particularly interested in studying what happens to Rosetta Neurons as models scale. I then give the experimental set-up, visualize what Rosetta Neurons can look like, and what happens to their count as models get bigger. 3.1 Motivation I was excited to understand how Rosetta Neurons scale because they bring together two lines of research that have shaped my thinking: scaling laws and representational alignment. Scaling Laws. Standard scaling laws ( Kaplan et al., 2020 ; Hoffmann et al., 2022 ) describe external quantities such as loss as a function of scale. These are macroscopic, aggregate quantities that average over many inputs and internal computations, which leaves open how the representations inside a model change as it grows. I had been reading up on a lot of theory-of-scaling literature (e.g., Bordelon et al., 2020 ; Cagnetta et al., 2026 ; Bahri et al., 2024 ; Sharma & Kaplan, 2020 ), 9 and given my more mechanistic interpretability background, 10 I thought there must be some rich internal phenomenology going on here. I was particularly inspired by the Quantization Model of Neural Scaling ( Michaud et al., 2023 ), 11 which proposes that smooth scaling law curves can arise from models learning discrete pieces of knowledge and skills, or “quanta.” These quanta are assumed to follow a power-law decay in importance or frequency, and larger models are able to learn increasingly rare quanta. The paper explores interpretable candidates (e.g., predicting newlines as shown in their Fig. 1 ), but as Michaud notes in his later retrospective ( Michaud, 2026 ), we still lack “a satisfying formal definition of the quanta.” When I take a look at Rosetta Neurons (e.g., Figure 1 ), they seem interpretable and very much quanta-like! So it felt natural for me to see what happens to them as models scale. I was also inspired by Superposition Yields Robust Neural Scaling ( Liu et al., 2025 ), which connects scaling laws to the geometry of internal representations using Anthropic’s toy models of superposition ( Elhage et al., 2022 ). This made me think of connecting Rosetta Neuron scaling to superposition and polysemanticity, which we’ll see in a later section. Representational alignment. Our earlier Rosetta Neurons paper ( Dravid*, Gandelsman* et al., 2023 ) found some evidence of convergence at the level of individual units across a range of vision models with different architectures, different tasks (generative and discriminative), and different types of supervision (class-supervised, text-supervised, self-supervised). This work was early neuron-level evidence for what later became a broader claim proposed by the Platonic Representation Hypothesis: independently trained models, even across modalities, converge toward shared representations of the world ( Huh et al., 2024 ). They found that as vision and language models grow, they increasingly agree on which inputs are close together in representation space. I was inspired by their scaling study, and wanted to understand whether models increasingly align in the neuron basis within a modality. I was also encouraged by Universal Neurons in GPT2 Language Models ( Gurnee et al., 2024 ), which explored a similar idea to Rosetta Neurons in language models, identifying interpretable neurons that recur across GPT-2 models trained from different random seeds. Their findings made me curious about how these shared neurons change with scale, even across different model families. 3.2 Experimental setup Model families and data. We matched pairs of models across several base model families: Pythia, GPT-2, OPT and Qwen-2.5 for language; DINOv2, Pixio, OpenCLIP and conditional diffusion transformers for vision. We go up to ~30B parameters for language and ~5B for vision. In the language setting, each pair of models used for matching was evaluated on a shared set of approximately 10 million tokens formed by sampling sequences i.i.d. from The Pile ( Gao et al., 2020 ). For vision models, we follow the procedure from our original paper and match a generative model with a discriminative model. We sample 50,000 class-balanced images from a diffusion model by conditioning on ImageNet-1k labels and then pass these images through the discriminative model. Ablations on these choices are provided in the paper . Forming the scaling curves. We form our scaling curves by taking two model families at approximately matched scale, finding the Rosetta Neurons, and repeating at increasingly larger model sizes from the same two families. This gives a scaling law for the Rosetta Neurons among that pair of models. We can collapse these curves into a single trajectory based on the more general notion of a Rosetta Neuron from Section 2.3 : if two or more curves share a single model family, then we use that family as the anchor and retain only neurons that have a match in every other family. This produces a stricter notion of universality by keeping neurons shared across more than two model families. We hypothesize that the number of Rosetta Neurons follows a power law as a function of model size — as do many things in the world ! So, we model the number of discovered Rosetta Neurons as a power law in model size, $\\lvert\\mathcal{R}\\rvert = c\\,x^{\\alpha}$, where $\\lvert\\mathcal{R}\\rvert$ denotes the number of discovered neuron correspondences. Since the matched models are at approximately the same scale, we use their average total neuron count $x$ to represent the scale of the matched models. Here, the exponent $\\alpha$ is the most interesting quantity, 12 since it tells us how quickly the number of Rosetta Neurons grows with scale. The constant $c$ depends more strongly on the particular model families and experimental setting. 3.3 Visualizing Rosetta Neurons In Figure 3 , we show what Rosetta Neurons can encode. While looking at top-activating examples does not reliably establish whether a neuron encodes a single concept or fully characterize its function, the examples appear semantically coherent. The matched neurons respond to similar patterns across models, which is consistent with the universality idea that they capture shared structure. Qualitatively, the language Rosetta Neurons appear to specialize with scale, which we will measure more objectively in a later section. For example, Rosetta Neurons in 12B-parameter models respond to physics concepts or specialized clinical terms. In vision, they capture patterns I would not have thought to label beforehand, such as bokeh — an aesthetic blur quality of an image. Figure 3. Example Rosetta Neuron Visualizations. For language, we show top-activating contexts from the Pile validation set for each neuron (orange = high). For vision, we show the top activating images with activation map overlays (yellow = high). Tap or hover on an image to see it without the heatmap. Labels are LLM-based annotations. Neuron identities are reported using the format L{layer}/U{unit}. 3.4 Rosetta Neurons follow power-law scaling Across both language and vision model families we study, the number of Rosetta Neurons increases predictably with model size as shown in Figure 4 . The curves are well fit by power laws, with $R^2$ values around 0.99. We found that alternative functional forms (e.g., logarithmic and linear relationships) didn’t fit the trends as well as a power law. Notably, the fitted exponents lie in a consistently sublinear range, between around 0.5–0.7. This means that the number of Rosetta Neurons grows predictably with model size, but slower than the rate at which the models are scaling. The Rosetta Neurons are becoming a shrinking fraction of the total neuron population! Before we interpret these trends, we first need to rule out trivial explanations. Could this scaling law arise just from the growing number of neurons or our matching procedure? 13 Clicking on the Untrained Networks and Shuffled Inputs buttons in Figure 4 shows what happens when we apply the same procedure to 1) untrained models and 2) activations with shuffled positions, breaking the alignment between models while preserving each neuron’s activation distribution. There doesn’t appear to be a scale-dependent shift, which suggests that the Rosetta scaling reflects learned structure shared across models. Figure 4. Rosetta Neuron scaling laws. We plot the number of discovered Rosetta Neurons as a function of model size for various families in both vision and language. Click on the dots to see model names/size. Across all family comparisons, the fitted exponents are sublinear, so the Rosetta Neurons are becoming a smaller fraction of the total neuron count. Null baselines ( click on Untrained Networks and Shuffled Inputs ) don’t show the same regularity. 4 Why Do Rosetta Neurons Grow Sublinearly? TL;DR Our theory explains sublinear Rosetta Neuron growth through a trade-off between dedicating neurons to individual features and packing features into superposition. Monosemantic neurons are more likely to be shared across models, but the polysemantic population grows faster with scale. The theory also predicts a Neuron Polarization Effect: Rosetta Neurons become more selective as models grow, while the remaining neurons remain polysemantic. To understand the Rosetta scaling law, we developed a phenomenological model , or an effective theory that provides a mathematical description of the phenomena without necessarily deriving them from first principles. 14 This section walks through the intuition, with full derivations in the paper . 4.1 Features compete for neurons We adopt the assumption that modern large-scale models are in a superposition regime, where they must pack a lot more features into a small set of coordinates ( Liu et al., 2025 ; Elhage et al., 2022 ). 15 Formally, a network with $N$ neuron coordinates represents $A(N) > N$ latent features with $A(N) = \\Omega(N)$, meaning that the set of active features it’s representing grows at least linearly with model size in order to maintain the superposition regime that has been empirically observed. This setting could arise in several ways, which we don’t attempt to distinguish here. For instance, it could come from effectively infinite data relative to finite model size ( Elhage et al., 2022 ), or from regularization pressures ( Liu et al., 2025 ; Bricken et al., 2023a ). The second main assumption is that feature importance follows a power law. This means that a few features are highly important, followed by a long tail of progressively less important ones as we move down the ranking. Formally, ranking features by importance $r = 1, 2, \\dots$, we take $w_r = C\\, r^{-\\beta}$ with $\\beta > 1$ to ensure finite total importance. This is motivated by prior scaling-law theories that describe learnable structure through ranked skills or spectral modes with power-law decays ( Michaud et al., 2023 ; Bordelon et al., 2020 ; Bahri et al., 2024 ). 16 We keep the notion of feature abstract for the purposes of our analytical model, since finding a good operational definition remains an open problem. 17 You can think of “features” for our purposes as interpretable data patterns (e.g., periods at the ends of sentences would be common, while specialized clinical terms would lie in the tail). 18 Finally, you could think of importance intuitively as measuring a feature’s value for reducing loss, reflecting factors such as frequency, predictiveness, and task relevance. 4.2 A neuron as a Gaussian channel The key step toward the formal allocation problem in the next subsection is to treat a neuron as a Gaussian channel : a noisy readout of a latent feature $r$ in the input. We can think of a neuron’s activation as a signal from the feature $r$ it’s most aligned with, plus interference from other features packed into that neuron. This interference is modeled as noise with variance $1/s_r$. For the feature $r$ that the neuron is trying to read out, we call the ratio of its signal to this interference its isolation score, $s_r \\ge 0$. From the model’s perspective, it wants the activation to tell it as much as possible about feature $r$. A Gaussian channel with signal-to-noise ratio $s_r$ carries $\\tfrac{1}{2}\\log(1 + s_r)$ of information, so reducing the noise variance, i.e., increasing isolation, helps, but with diminishing returns. 19 A neuron that represents feature $r$ with large $s_r$ is isolated, or monosemantic: it represents one feature or concept. Assigning low $s_r$ instead packs features into polysemantic, or mixed, neurons. To give a bit more intuition behind this modeling choice, monosemantic neurons are expected to activate sparsely, only when a specific feature is present ( Olah et al., 2020 ; Elhage et al., 2022 ; Gurnee et al., 2023 ). Consistent with this, neurons that are more likely to be monosemantic have high-kurtosis, high-skew activation distributions, while polysemantic neurons are approximately Gaussian ( Gurnee et al., 2024 ). So, when a feature is heavy-tailed, the sum of many of them looks Gaussian, and the neuron sees its feature plus roughly Gaussian noise. 20 Interact with Figure 5 below to visualize this. Figure 5. From monosemantic to polysemantic. This visualizes the intuition behind modeling a neuron as a Gaussian channel. A neuron’s activation is the sum of the features feeding its incoming weights. Here, each feature is continuous and heavy-tailed, which has been empirically observed. 21 The blue outline is the Medical feature, the one the neuron is most aligned with. The grey bars are the neuron’s total activation from the superposition of all the features packed in: Medical plus every other feature. As more features are packed in, their sum spreads into a Gaussian (dashed) around Medical . The neuron becomes more polysemantic and noisy (its isolation score $s_r$ approaches 0), and its top-activating examples mix unrelated concepts. The Medical signal is still there, but it’s buried in the noise. Both shapes are scaled to the same peak height. Try dragging the slider from 1 to 100 features. 4.3 Optimal allocation explains sublinear growth Based on the feature-superposition setup and the Gaussian-channel modeling choice, 22 this leads to the following allocation problem: \\[\\max_{s \\ge 0} \\; \\sum_{r} w_r \\log(1 + s_r) \\quad \\text{subject to} \\quad \\sum_r s_r \\le \\kappa N.\\] The network has to allocate isolation $s_r$ to features $r$. The network is restricted in its ability to cleanly represent features based on its limited set of neurons. So, the isolation budget scales linearly with the number of neurons $N$. The utility is an importance-weighted information gain, where $w_r = C\\, r^{-\\beta}$, $\\beta > 1$. This captures two effects. First, more important features (larger $w_r$) are more valuable to make clean (larger $s_r$). But at the same time, the logarithm gives diminishing returns: making a noisy feature cleaner and more monosemantically represented is valuable, but further purifying an already-clean feature helps less. This ends up being a form of a well-known information theory problem called water-filling . Given $N$ neurons, the optimal isolation for feature $r$ is: 23 \\[s^*(r; N) = \\left[ \\left( \\frac{r_0(N)}{r} \\right)^{\\beta} - 1 \\right]_+ ,\\] so the most important features receive the most isolation, and every feature past a cutoff $r_0(N)$ receives essentially no isolation: it’s still represented, but in strong superposition, so its readout is extremely noisy. This leads to multiple regimes of features, as shown in Figure 6 : the top-ranked features up to $r_0(N)$ receive some isolation, the features between $r_0(N)$ and $A(N)$ are represented only in strong superposition, and features beyond $A(N)$ are not represented at all. Assuming independently trained models are trying to resolve the same feature importance spectrum, sufficiently isolated features should be reliably detectable across models as Rosetta Neurons. We can think of the matching algorithm as implicitly setting a detectability threshold $\\tau$: features with isolation above this threshold are Rosetta-detectable and likely to match across models. This gives us the Rosetta frontier $r_\\tau(N)$, the last rank whose features clear this threshold. The regimes move at different rates. Since $\\beta > 1$, the Rosetta frontier and the set of features with positive isolation grow as sublinear power laws, while $A(N)$ grows at least linearly by our superposition assumption: \\[r_\\tau(N) = \\Theta\\!\\left(N^{1/\\beta}\\right), \\qquad r_0(N) = \\Theta\\!\\left(N^{1/\\beta}\\right), \\qquad A(N) = \\Omega(N),\\] The number of Rosetta-detectable features, which correspond to matched neurons, therefore grows as \\[R_\\tau(N) = \\Theta\\!\\left(N^{1/\\beta}\\right).\\] This gives us an intuition for the sublinear Rosetta Neuron scaling law we observed in Section 3.4 : well-isolated, monosemantic neurons are the ones shared across models, but the polysemantic population grows faster. Intuitively, polysemantic neurons are unlikely to match because different models can pack features into superposition in different ways, and with so many possible packings, two models rarely land on the same one. Another way to think about it is in terms of the Gaussian-channel model. The interference swamps the signal, and because each model could mix in a different set of features, that interference would be uncorrelated across models. 24 Figure 6. Feature-isolation frontiers. Features are ordered by decreasing importance $w_r \\propto r^{-\\beta}$, $\\beta > 1$. The optimal allocation splits the spectrum into Rosetta-detectable features with $s_r \\ge \\tau$, partially isolated features with $0 < s_r < \\tau$, strongly superposed features with $s_r = 0$, and features beyond the represented set $A(N)$. The frontiers $r_\\tau(N)$ and $r_0(N)$ scale as $\\Theta(N^{1/\\beta})$, yielding the sublinear Rosetta Neuron count $R_\\tau(N) = \\Theta(N^{1/\\beta})$. Hover over or tap a bar to see an example concept/feature. Switch Model Scale to see how the way features are represented changes with scale. Press Replay to replay the animation. 4.4 Prediction: the Neuron Polarization Effect Beyond explaining the sublinear scaling, our analytical model makes a further prediction. As the model size $N$ grows, the average isolation of the Rosetta-detectable features rises as $N^{(\\beta-1)/\\beta}$. But at the same time, because so many features are being packed into non-Rosetta neurons at a faster rate, the isolation available to each non-Rosetta neuron shrinks as $N^{(1-\\beta)/\\beta}$. So, we can interpret this as the Rosetta Neurons becoming increasingly clean and selective with scale, while the unresolved feature tail remains packed in a polysemantic background. We will test this in the next section. 5 Neuron Polarization and Specialization TL;DR Based on proxy measures, Rosetta Neurons become more selective/monosemantic with scale, while the rest of the network is more polysemantic. Rosetta Neurons also shift toward more specialized text domains. This section shows that the predicted Neuron Polarization Effect appears across modalities. I then examine evidence that Rosetta Neurons in language models become more specialized with scale. I focus on a small set of models here, and more extensive results across families are in the paper . 5.1 Rosetta Neurons become more selective with scale The Neuron Polarization Effect predicts that Rosetta Neurons become more isolated, responding more selectively to individual features. At the same time, the remaining neurons form a growing polysemantic pool, with individual neurons responding to mixtures of unrelated features. In Figure 7 , we measure this prediction using different heuristics. The first proxy we use is pre-activation kurtosis , a metric that is common for both modalities. Gurnee et al. (2024) describe high pre-activation kurtosis as a property “we would expect of monosemantic neurons.” We provided an intuition in our motivation for the Gaussian channel in Section 4.2 . Since our world is heavy-tailed and concepts often appear sparsely, a neuron that fires strongly very rarely would suggest it’s selective for a particular feature, as measured by a large excess kurtosis. We also try more modality-specific proxies. For language, we can take a look at vocabulary-space kurtosis : does a neuron align strongly with a small set of particular unembedding directions in vocabulary space? 25 Avrahamy et al. (2026) state that vocabulary-space kurtosis “can serve as a proxy for directions with monosemantic attributes.” For vision, we try VLM-as-a-Judge by showing top-activating images along with activation heatmaps and asking whether they reflect a single coherent visual feature. In Figure 8 , we also show examples of Rosetta Neurons compared to their non-Rosetta counterparts, which tend to appear less interpretable. All the proxies point to the same trend where Rosetta Neurons become more selective with scale, while non-Rosetta neurons remain less selective (and in some cases, become even more polysemantic). While these trends are consistent with increasing monosemanticity for Rosetta Neurons, they don’t directly demonstrate that each one encodes a single feature. In fact, there is no agreed-upon way to operationalize monosemanticity. Bricken et al. (2023b) state that “at present, we do not have any metric we trust more than human judgment of interpretability,” and call measuring how well feature-based interpretations explain model behavior “an important open question.” One promising way to strengthen our evidence would be to simulate neurons’ activations from their explanations and test the effects on model behavior, as Gao (2026) argues. Figure 7. The Neuron Polarization Effect. We measure the selectivity of Rosetta Neurons (blue) and non-Rosetta neurons (red) as models grow using various proxy measures. On average, the Rosetta Neuron population tends to become more selective with scale, while the rest of the neuron population is less selective, or polysemantic. For Pythia, we define Rosetta Neurons using OPT–Pythia matches. For OpenCLIP, we use the Rosetta Neurons from the Diffusion–OpenCLIP matches. Figure 8. Rosetta vs. non-Rosetta neurons. Top-activating examples for a Rosetta Neuron and a non-Rosetta neuron from the same layer. For language, we show top-activating contexts for Pythia-6.9B neurons (orange = high). For vision, we show OpenCLIP ViT-L/14 neurons on their top-activating images with activation map overlays (yellow = high). For vision, tap or hover on an image to see it without the heatmap. 5.2 Specialization: from broad patterns to code and math What types of concepts do Rosetta Neurons encode, and how does that change with scale? Based on our analytical model and Figure 6 , we would expect that with scale, Rosetta Neurons resolve rarer, more specialized patterns. We test this by taking a look at document-type firing. For each Rosetta Neuron, we take its 20 top-activating contexts and label each by the type of Pile document it came from: code, math, formal and scientific writing, general prose, or conversation. Different types of documents show up in the dataset with different frequencies. So, we first measure a category’s share of a neuron’s top contexts. Then, we normalize by the fraction of tokens in the dataset that belong to this category. A value of 1.0 would mean the neuron fires on that category exactly as often as that category shows up in the entire dataset. Figure 9 shows this document-type firing averaged across Rosetta Neurons. With scale, the Rosetta Neurons as a population become increasingly concentrated in specialized text domains. Code and math are increasingly overrepresented among top activations relative to their dataset frequency, while broader categories such as general prose and conversational text decline. We also report the mean and 95% CIs over three random samples of 1,000 non-Rosetta neurons and find that they don’t show this specialization trend. In our paper , we further show that the Rosetta Neurons are important to the internal computation of the model. Ablating them severely degrades language modeling performance relative to ablating random layer-wise matched neurons. We also provide a case study where a single Rosetta Neuron can be used to filter JavaScript code from a multi-language code dataset. 26 Figure 9. Rosetta Neuron document-type firing in Pythia. For each model size, we plot how often top-activating Rosetta Neuron contexts fall into a category, normalized by how often that category occurs in the entire dataset. The dashed line marks the corpus baseline. With scale, Rosetta Neuron firing shifts toward specialized categories such as code and math. Non-Rosetta neurons ( click on Non-Rosetta Neurons ) do not show a similar scale-dependent shift in firing. Hover over or click on a category to see example documents. 6 Discussion TL;DR Our results suggest that neural nets are not already clean, and they won’t get cleaner with scale. Additionally, our scaling laws show that models are not aligning at the neuron level as they grow. Finally, I hope our work inspires future efforts connecting the statistical regularities of the “Physics of AI” with the internal mechanisms and semantics studied by the “Biology of AI.” I end this blog post by connecting our paper to some ongoing discussions in the field. I conclude by making the case for an approach I hope this work encourages. 6.1 Are networks already clean in the neuron basis? There is a long history of studying individual neurons (i.e., post-nonlinearity, single-channel activations) to understand deep networks. This includes (but is not limited to) the early CNN single-channel visualizations of Zeiler and Fergus (2014) , object detectors in CNNs ( Bau et al., 2017 ), sentiment neurons in language models ( Radford et al., 2017 ), and multimodal concept neurons in CLIP ( Goh et al., 2021 ). In modern language models, researchers have studied MLP neurons through the concepts they promote in vocabulary space ( Geva et al., 2022 ), uncovered interpretable neurons using sparse probes ( Gurnee et al., 2023 ), and identified sparse circuits directly in the neuron basis ( Arora et al., 2026 ). However, interpreting neurons has generally fallen out of favor in the interpretability community because neurons have been thought to be polysemantic, mixing too many unrelated features to admit a clear interpretation ( Elhage et al., 2022 ; Bricken et al., 2023b ). Recently, however, neurons have reentered the zeitgeist following the release of the viral blog post Neural Networks Are Already Clean ( Cammarata, 2026 ). It argues that many neurons previously dismissed as polysemantic actually respond to coherent patterns that our previous tools failed to capture. This has prompted follow-up research ( Tigges et al., 2026 ; Shone & Dunlap, 2026 ) and enthusiastic community experiments, such as neuron-steering demonstrations that have been dubbed “ Evil Qwen .” While I’m personally excited to see that people are appreciating neurons again, I think our work provides a somewhat sobering picture. Our results suggest that, as models grow, more of their neurons may be mixing more features together. This aligns with a previous observation from Bills et al. (2023) , who found that larger models tended to have less interpretable neurons in their setup. Tigges et al. (2026) observe that many neurons have only a few semantic modes in their setup, often with one accounting for most of their causal effect. While this is encouraging, it doesn’t mean that we can easily understand all the functionality of each neuron. 6.2 How much do representations converge? Understanding the extent to which representations are shared across systems has been of interest in both deep learning ( Raghu et al., 2017 ; Morcos et al., 2018 ; Kornblith et al., 2019 ; Bansal et al., 2021 ; Lenc & Vedaldi, 2015 ; Li et al., 2015 ) and neuroscience ( Kriegeskorte et al., 2008 ; Haxby et al., 2011 ; Hasson et al., 2004 ; Williams et al., 2021 ; Canatar et al., 2023 ). Recently, this question has gained renewed attention through the Platonic Representation Hypothesis ( Huh et al., 2024 ), which proposes that models converge toward a shared representation of reality with scale, even when trained on different modalities. Recent work has questioned what is actually converging: shared neighborhoods rather than global geometry ( Gröger et al., 2026 ), relational structure rather than metric distances ( You et al., 2026 ), and coarse semantic overlap rather than fine-grained alignment ( Koepke et al., 2026 ). For future work in this area, I think we would benefit from being precise about what we mean by “representational convergence.” For example, Doshi et al. (2026) distinguish similarity , where representations organize inputs into similar neighborhoods, from alignment , where shared information is encoded along the same directions within a common representation space. Both capture meaningful overlap, but at different levels. Two representations can have similar structure without actually using the same coordinate system. Our results suggest that as models scale, they are not aligning at the most native coordinate system: the neuron basis. 6.3 Bridging the “biology” and “physics” of AI One common approach in the “Physics of AI” is to study macroscopic trends that average over many tiny, individual components, which could potentially obscure the different roles they may play. On the other hand, a “Biology of AI” or mechanistic interpretability approach oftentimes focuses on case studies of particular neurons or circuits, their semantics, and how they contribute to model behavior, which may leave broader statistical regularities unexplored. I believe that combining these two approaches can be quite fruitful, which is the approach I tried to take in this work. The paper There Will Be a Scientific Theory of Deep Learning ( Simon et al., 2026 ) says it quite nicely: “…mechanistic interpretability remains largely a qualitative science, more reliant on human-judged empirics than on compact mathematical principles or simple governing laws. This is quite natural: semantically-meaningful functions resist mathematical characterization. On the other hand, a mechanics of learning would be quantitative by definition, but by the same token will be too low-level to answer important questions of semantic meaning on its own. These approaches … can (and should) work together for mutual gain.” An early Anthropic paper, Scaling Laws and Interpretability of Learning from Repeated Data ( Hernandez et al., 2022 ), makes an argument similar in spirit: “The results connecting memorization to the degradation of mechanistic interpretability structures [Olsson et al., 2022] are an example of a ‘bridge’ between microscopic phenomena inside the network and macroscopic trends in the loss. We view such connections as very fruitful tools for research, because they allow us to see the same thing through different lenses: the macroscopic behavior demonstrates the significance of the microscopic mechanisms, and the microscopic mechanisms help explain how and why the macroscopic phenomena occur. Switching back and forth between the two allows for a deeper understanding of both …” In conclusion, I hope this post not only explains our paper, but also offers a sense of my approach, intuitions, and thought process behind the work. If you have any questions, comments, or feedback, please reach out to me at amil_dravid@berkeley.edu . Acknowledgments We thank members of Berkeley AI Research and the Redwood Center for Theoretical Neuroscience for helpful discussions. We are particularly grateful to Mason Kamb, Phillip Isola, David Bau, Yizhou Liu, Sophie Wang, Grace Luo, Stephanie Fu, Himanshu Gaurav Singh, Jasmine Shone, Tamar Rott Shaham, and Tyler Bonnen for their thoughtful feedback. YB, AE, and YG jointly advised this work. YB is a visiting scholar at UC Berkeley and member of the Simons Collaboration on the Physics of Learning & Neural Computation. AD is supported by the US Department of Energy Computational Science Graduate Fellowship. Additional support came from ONR MURI, NSF IIS-2403305, and the Google-BAIR Commons Program. For this blog post, I’d like to thank my co-authors Yasaman Bahri, Alyosha Efros, and Yossi Gandelsman. I’m also thankful to Eric Michaud for feedback and discussions on theoretical models of monosemanticity. Finally, thanks to Surya Ganguli for letting me sit in on his class: APPPHYS 229: Statistical Mechanics of Learning and Computation . Concepts from the course helped shape my thinking about this work and about the “Physics of AI” more broadly. References 67 Dravid*, Gandelsman* et al. (2023). Rosetta Neurons: Mining the Common Units in a Model Zoo . Huh et al. (2024). The Platonic Representation Hypothesis . Freedman et al. (2001). Categorical Representation of Visual Stimuli in the Primate Prefrontal Cortex . Quiroga et al. (2005). Invariant Visual Representation by Single Neurons in the Human Brain . Radford et al. (2017). Learning to Generate Reviews and Discovering Sentiment . Bau et al. (2017). Network Dissection: Quantifying Interpretability of Deep Visual Representations . Hestness et al. (2017). Deep Learning Scaling is Predictable, Empirically . Kaplan et al. (2020). Scaling Laws for Neural Language Models . Hoffmann et al. (2022). Training Compute-Optimal Large Language Models . Bordelon et al. (2020). Spectrum Dependent Learning Curves in Kernel Regression and Wide Neural Networks . Michaud et al. (2023). The Quantization Model of Neural Scaling . Michaud (2026). On Neural Scaling and the Quanta Hypothesis . Cagnetta et al. (2026). Deriving Neural Scaling Laws from the Statistics of Natural Language . Bahri et al. (2024). Explaining Neural Scaling Laws . Liu et al. (2025). Superposition Yields Robust Neural Scaling . Bricken et al. (2023b). Towards Monosemanticity: Decomposing Language Models With Dictionary Learning . Cunningham et al. (2023). Sparse Autoencoders Find Highly Interpretable Features in Language Models . Olshausen & Field (1997). Sparse Coding with an Overcomplete Basis Set: A Strategy Employed by V1? . Elhage et al. (2021). A Mathematical Framework for Transformer Circuits . Sharma & Kaplan (2020). A Neural Scaling Law from the Dimension of the Data Manifold . Dravid et al. (2024). Interpreting the Weight Space of Customized Diffusion Models . Jiang*, Dravid* et al. (2025). Vision Transformers Don’t Need Trained Registers . Liu et al. (2026). What Do Language Models Learn and When? The Implicit Curriculum Hypothesis . Elhage et al. (2022). Toy Models of Superposition . Gurnee et al. (2024). Universal Neurons in GPT2 Language Models . Kriegeskorte et al. (2008). Representational Similarity Analysis – Connecting the Branches of Systems Neuroscience . Dekel et al. (2015). Best-Buddies Similarity for Robust Template Matching . Gao et al. (2020). The Pile: An 800GB Dataset of Diverse Text for Language Modeling . Radovanović et al. (2010). Hubs in Space: Popular Nearest Neighbors in High-Dimensional Data . Bricken et al. (2023a). Emergence of Sparse Representations from Noise . Cammarata (2026). Neural Networks Are Already Clean . Jacot et al. (2018). Neural Tangent Kernel: Convergence and Generalization in Neural Networks . Saxe et al. (2014). Exact Solutions to the Nonlinear Dynamics of Learning in Deep Linear Neural Networks . Saxe et al. (2019). A Mathematical Theory of Semantic Development in Deep Neural Networks . Olah et al. (2020). Zoom In: An Introduction to Circuits . Gurnee et al. (2023). Finding Neurons in a Haystack: Case Studies with Sparse Probing . Field (1987). Relations Between the Statistics of Natural Images and the Response Properties of Cortical Cells . Olshausen & Field (1996). Emergence of Simple-Cell Receptive Field Properties by Learning a Sparse Code for Natural Images . Bell & Sejnowski (1997). The “Independent Components” of Natural Scenes Are Edge Filters . Wainwright & Simoncelli (1999). Scale Mixtures of Gaussians and the Statistics of Natural Images . Prieto et al. (2026). From Data Statistics to Feature Geometry: How Correlations Shape Superposition . Avrahamy et al. (2026). Disentangling MLP Neuron Weights in Vocabulary Space . nostalgebraist (2020). Interpreting GPT: The Logit Lens . Gao (2026). Neural Networks Are Not Already Clean . Zeiler & Fergus (2014). Visualizing and Understanding Convolutional Networks . Goh et al. (2021). Multimodal Neurons in Artificial Neural Networks . Geva et al. (2022). Transformer Feed-Forward Layers Build Predictions by Promoting Concepts in the Vocabulary Space . Arora et al. (2026). Language Model Circuits Are Sparse in the Neuron Basis . Tigges et al. (2026). Neurons as an Interpretable Basis . Shone & Dunlap (2026). Returning to the Neuron Basis for Interpretability, Part 1: Answering Three Objections . Bills et al. (2023). Language Models Can Explain Neurons in Language Models . Raghu et al. (2017). SVCCA: Singular Vector Canonical Correlation Analysis for Deep Learning Dynamics and Interpretability . Morcos et al. (2018). Insights on Representational Similarity in Neural Networks with Canonical Correlation . Kornblith et al. (2019). Similarity of Neural Network Representations Revisited . Bansal et al. (2021). Revisiting Model Stitching to Compare Neural Representations . Lenc & Vedaldi (2015). Understanding Image Representations by Measuring Their Equivariance and Equivalence . Li et al. (2015). Convergent Learning: Do Different Neural Networks Learn the Same Representations? . Haxby et al. (2011). A Common, High-Dimensional Model of the Representational Space in Human Ventral Temporal Cortex . Hasson et al. (2004). Intersubject Synchronization of Cortical Activity During Natural Vision . Williams et al. (2021). Generalized Shape Metrics on Neural Representations . Canatar et al. (2023). A Spectral Theory of Neural Prediction and Alignment . Gröger et al. (2026). Revisiting the Platonic Representation Hypothesis: An Aristotelian View . You et al. (2026). What Converges in the Platonic Representation Hypothesis? Structure over Geometry . Koepke et al. (2026). Back into Plato’s Cave: Examining Cross-modal Representational Convergence at Scale . Doshi et al. (2026). A Theory of Platonic Representations in Language Models . Simon et al. (2026). There Will Be a Scientific Theory of Deep Learning . Hernandez et al. (2022). Scaling Laws and Interpretability of Learning from Repeated Data . Citation This post accompanies the NeurIPS 2026 paper. To cite the work, please use: @inproceedings { dravid2026neuron , title = {Neuron Populations Exhibit Divergent Selectivity with Scale} , author = {Amil Dravid and Yasaman Bahri and Alexei A Efros and Yossi Gandelsman} , booktitle = {The Fortieth Annual Conference on Neural Information Processing Systems} , year = {2026} , url = {https://openreview.net/forum?id=DSJ3gXMTGb} } This discovery earned them the 1981 Nobel Prize in Physiology or Medicine . Watch a video account of this at: youtube.com/watch?v=IOHayh06LJ4 . ↩ In fact, Hubel and Wiesel’s findings inspired one of the earliest neural networks: Fukushima’s Neocognitron (1980). ↩ These findings relate to a longstanding debate in neuroscience regarding localist versus distributed accounts of neural representation. ↩ For more discussion on these analogies to scientific disciplines, check out: physicsoflearning.org transformer-circuits.pub/2025/attribution-graphs/biology.html arxiv.org/pdf/2604.21691 learningmechanics.pub/about ↩ This approach draws on a much older tradition of sparse coding in neuroscience: e.g., Olshausen & Field, 1997 . ↩ This is similar in spirit to representational similarity analysis (RSA) ( Kriegeskorte et al., 2008 ) in neuroscience, which compares systems through their responses to the same stimuli. ↩ We don’t actually need to materialize this big matrix. See Appendix B.5 in our paper or check out the code . ↩ While our Rosetta Neurons work ( Dravid*, Gandelsman* et al., 2023 ) used mutual nearest neighbors to match individual neurons across models, the Platonic Representation Hypothesis ( Huh et al., 2024 ) also measures convergence between models with mutual nearest neighbors, applied to inputs rather than to neurons. ↩ This is more of a “Physics of AI” lineage. ↩ E.g., Dravid*, Gandelsman* et al., 2023 ; Dravid et al., 2024 ; Jiang*, Dravid* et al., 2025 , which are more “Biology of AI.” ↩ Also see the more recent Implicit Curriculum Hypothesis ( Liu et al., 2026 ). ↩ It’s also what most people care about in understanding scaling laws (e.g., see Bahri et al., 2024 ). ↩ High-dimensional spaces can produce some surprising statistical regularities (e.g., the hubness phenomenon; Radovanović et al., 2010 ). ↩ A good example of this is the Quantization Model of Neural Scaling ( Michaud et al., 2023 ). ↩ Although this has recently come into question in Neural Networks Are Already Clean ( Cammarata, 2026 ). ↩ In fact, word frequencies in text corpora follow a similar pattern known as Zipf’s law , where a word’s frequency is approximately inversely proportional to its rank. This gives rise to a few very common words (e.g., “the”) and a long tail of rare ones (e.g., “flibbertigibbet”). ↩ See the discussion of what a feature is in Elhage et al., 2022 . ↩ See discussion in What is a feature . In some theoretical works, analogous notions of “features” include eigenfunctions of the neural tangent kernel ( Jacot et al., 2018 ) or singular modes of the input–output correlation matrix in deep linear networks ( Saxe et al., 2014 ; Saxe et al., 2019 ), although they are not necessarily interpretable. ↩ See the Shannon–Hartley theorem . ↩ This is a heuristic, central-limit argument. ↩ Natural signals have been well described by sparse, heavy-tailed latent sources ( Field, 1987 ; Olshausen & Field, 1996 ; Bell & Sejnowski, 1997 ; Wainwright & Simoncelli, 1999 ). ↩ Physicists would call this kind of modeling choice an ansatz : an educated guess about the form of a description. ↩ To solve this analytically, we treat feature rank as continuous, replacing sums over features with integrals, which is a standard continuum approximation in physics. This turns the allocation problem into a variational problem for the isolation profile $s(r)$. ↩ There could be more complicated ways of packing features based on co-occurrence or other patterns ( Prieto et al., 2026 ). For simplicity, we model the packing as uncorrelated. ↩ This is related to direct-effect, logit-lens-style analysis ( nostalgebraist, 2020 ). ↩ This reminds me of the “sentiment neuron” from Radford et al. (2017) in a modern language model setting. ↩",
+      "summary_ko": "BAIR Blog가 공개한 소식으로, 파운데이션 모델 분야의 언어 모델 변화에 초점을 둡니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다. 실제 환경으로 옮겼을 때 발생하는 성능 저하를 줄이는 것이 핵심 동기입니다.",
+      "contribution_ko": "새 데이터셋 또는 데이터 구성 절차를 제시해 학습과 평가에 사용할 수 있는 재현 가능한 기반을 넓힙니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
+      "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
+      "published_at": "2026-12-14T08:00:00+00:00",
+      "date_label": "2026.12.14",
+      "authors": [],
+      "keywords": [
+        "Foundation Models",
+        "Language Models",
+        "language model",
+        "large language model"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Language Models",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "언어 모델",
+      "classification_confidence": 0.74,
+      "matched_terms": [
+        "language model",
+        "large language model",
+        "llm"
+      ],
+      "importance_score": 92,
+      "importance_label": "핵심",
+      "importance_reason": "급상승 주제 · 24시간 내"
+    },
+    {
+      "external_id": "rss:openai-news:be7dd943d58146611d41c5ec",
+      "type": "news",
+      "source": "OpenAI News",
+      "title": "How teams across MIXI build software with Codex",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "summary_ko": "OpenAI News가 공개한 소식으로, 로보틱스·의사결정 AI 분야의 로보틱스·조작 변화에 초점을 둡니다. 환경을 인식하고 행동을 계획·제어하는 로봇 지능의 성능을 다룹니다.",
+      "motivation_ko": "시뮬레이션과 실제 환경의 차이, 장기 행동 계획의 오차 때문에 로봇 정책을 현실에 안정적으로 적용하기 어렵습니다.",
+      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 핵심 검증 대상은 로보틱스·조작의 성능과 실제 적용 가능성입니다.",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_label": "2026.12.14",
+      "authors": [],
+      "keywords": [
+        "Embodied & Decision AI",
+        "Robotics & Manipulation",
+        "robot"
+      ],
+      "primary_topic": "Embodied & Decision AI",
+      "secondary_topic": "Robotics & Manipulation",
+      "primary_topic_ko": "로보틱스·의사결정 AI",
+      "secondary_topic_ko": "로보틱스·조작",
+      "classification_confidence": 0.58,
+      "matched_terms": [
+        "robot"
+      ],
+      "importance_score": 79,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 24시간 내"
+    },
+    {
+      "external_id": "rss:openai-news:5410625b4f9dcddccce55f13",
+      "type": "news",
+      "source": "OpenAI News",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "summary_ko": "OpenAI News가 공개한 소식으로, 미분류 분야의 분류 검토 필요 변화에 초점을 둡니다. 새로운 방법과 실험 결과, 실제 활용 가능성을 중심으로 핵심 내용을 살펴봅니다.",
+      "motivation_ko": "새 연구 결과나 시스템이 기존 접근법의 어떤 한계를 해결하며 실제 적용에 어떤 변화를 만드는지 확인할 필요가 있습니다.",
+      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 핵심 검증 대상은 제안된 접근법의 성능과 실제 적용 가능성입니다.",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_label": "2026.12.14",
+      "authors": [],
+      "keywords": [
+        "Unclassified",
+        "Needs Review"
+      ],
+      "primary_topic": "Unclassified",
+      "secondary_topic": "Needs Review",
+      "primary_topic_ko": "미분류",
+      "secondary_topic_ko": "분류 검토 필요",
+      "classification_confidence": 0.18,
+      "matched_terms": [],
+      "importance_score": 53,
+      "importance_label": "주목",
+      "importance_reason": "24시간 내 · 주요 연구 채널"
+    },
+    {
+      "external_id": "rss:openai-news:cf43bdf1328935a67eb62f09",
+      "type": "news",
+      "source": "OpenAI News",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "summary_ko": "OpenAI News가 공개한 소식으로, 미분류 분야의 분류 검토 필요 변화에 초점을 둡니다. 에이전트의 계획, 도구 선택과 실행 과정의 정확성·안정성을 살펴봅니다.",
+      "motivation_ko": "새 연구 결과나 시스템이 기존 접근법의 어떤 한계를 해결하며 실제 적용에 어떤 변화를 만드는지 확인할 필요가 있습니다.",
+      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 핵심 검증 대상은 제안된 접근법의 성능과 실제 적용 가능성입니다.",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_label": "2026.12.14",
+      "authors": [],
+      "keywords": [
+        "Unclassified",
+        "Needs Review"
+      ],
+      "primary_topic": "Unclassified",
+      "secondary_topic": "Needs Review",
+      "primary_topic_ko": "미분류",
+      "secondary_topic_ko": "분류 검토 필요",
+      "classification_confidence": 0.18,
+      "matched_terms": [],
+      "importance_score": 53,
+      "importance_label": "주목",
+      "importance_reason": "24시간 내 · 주요 연구 채널"
+    },
+    {
+      "external_id": "rss:bair-blog:eb467ee069141ee316277b8d",
+      "type": "news",
+      "source": "BAIR Blog",
+      "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
+      "summary": "/* Figures of this post. Captions use the blog's caption format. */ .fdfo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 8px 0 0; } .fdfo-pairs { display: grid; gap: 20px; margin: 18px 0 0; } .fdfo-frame { position: relative; } .fdfo-frame img, .fdfo-grid4 img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; margin: 0; } .fdfo-grid4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin: 20px 0 0; } .fdfo-plot { display: block; width: 100%; height: auto; border: 0; aspect-ratio: 100 / 42; touch-action: manipulation; } .fdfo-plot--square { aspect-ratio: 100 / 70; } .fdfo-plot--pipeline { aspect-ratio: 100 / 20; } .fdfo-cfg { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 20px 0 0; } .fdfo-row3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4px; } .fdfo-row3 img { display: block; width: 100%; border-radius: 4px; margin: 0; } .fdfo-videos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 24px 0 0; } .fdfo-videos video { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 10px; background: #000; } .fdfo-label { margin-top: 6px; font-family: var(--bm-caption, serif); font-size: 13px; line-height: 1.35; text-align: center; color: #666; } .fdfo-shot { float: right; width: 46%; margin: 6px 0 16px 24px; } .fdfo-shot img { display: block; width: 100%; border-radius: 10px; margin: 0; } .fdfo-algorithm { border: 2px solid #333; border-radius: 8px; padding: 16px 24px; margin: 24px auto; max-width: 600px; background: rgba(0,0,0,0.02); } .fdfo-algorithm-title { margin: 0 0 12px; font-weight: bold; font-size: 20px; } .fdfo-algorithm ol { margin: 0; padding-left: 20px; line-height: 1.7; } .fdfo-details { border: 1px solid rgba(0,0,0,0.1); border-radius: 8px; padding: 0 16px; margin: 24px 0; background: rgba(0,0,0,0.015); } .fdfo-details summary { padding: 12px 0; cursor: pointer; font-size: 1.5rem; font-weight: 700; } .fdfo-refs { font-size: 0.9em; } @media (max-width: 640px) { .fdfo-plot { aspect-ratio: 100 / 70; } .fdfo-plot--square { aspect-ratio: 100 / 110; } .fdfo-plot--pipeline { aspect-ratio: 100 / 20; } .fdfo-grid4, .fdfo-videos { grid-template-columns: repeat(2, minmax(0, 1fr)); } .fdfo-cfg { grid-template-columns: 1fr; } .fdfo-shot { float: none; width: 100%; margin: 16px 0; } } Epoch 0 Epoch 50 Results from before and after our human preference RL post-training. No CFG is used in either image. We set out to find a simple, grounded RL post-training method for diffusion image generators. We made a few observations about the structure of diffusion flows that lead to Finite Difference Flow Optimization (FDFO), a new online RL algorithm that reduces variance in the model updates by sampling paired trajectories and pulling the flow velocity in the direction of the more favorable image. In our experiments, FDFO converges faster, reaches higher rewards, and produces fewer artifacts than current solutions. Diffusion models fit the distribution of their training data conservatively. This means they assign non-zero likelihood to images that are near the data manifold but not on it, resulting in a distribution that envelops the natural image manifold but produces many low-quality samples [ 1 ] . This sort of smoothing isn’t entirely bad, since it allows the model to generate unseen generalizations of training images, but it also produces the washed-out, artifacted outputs you get from a base model. Left: the true data distribution (a fractal tree). Right: the conservatively fit distribution learned by a diffusion model, which assigns non-zero density to regions near but not on the data manifold. Samples from Stable Diffusion 3.5 Medium without CFG or post-training. This motivates the use of methods to sharpen the distribution. The dominant approach is classifier-free guidance (CFG) [ 2 ] that concentrates mass toward higher-density modes at inference time. This gives you a knob to trade diversity for sample quality. But it’s a crude band-aid: you can adjust its strength but not the style or quality it imparts on the images, typically it results in an over-saturated look. RL-based post-training is an appealing alternative that produces the same useful tradeoff while steering the model toward reward-specified behavior. Why Apply RL to Image Generation? In LLMs, RL post-training is a standard tool today. Pretraining produces a model with broad coverage but a loose, unfocused output distribution. Post-training techniques like RLHF [ 3 ] and RLVR [ 4 ] then tighten that distribution onto useful outputs, which has driven major wins in alignment and reasoning. In image generation, CFG analogously concentrates mass from a pretrained distribution into desirable regions. Because of CFG’s dominance, RL adoption in image generation has been slower than in language models. However, RL has recently been gaining popularity [ 5 , 6 ] since it can be steered with arbitrary rewards from learned models or human preferences. It isn’t obvious how to apply RL to diffusion and flow models. Standard RL machinery was built for domains where model likelihoods are easily accessible, but these are notoriously difficult to estimate in continuous flows. Most existing approaches work around this by forcing the flow into a Markov decision process (MDP) framework with ungrounded proxy likelihoods. A natural question is whether we can ascend the reward gradient, the stated goal of policy gradient methods, in a more flow-native way. Previously, I (David) worked on applying policy gradients to flow matching for continuous control with FPO [ 7 ] , and for this project I joined the NVIDIA Helsinki team, which has recently focused on analyzing and improving the pretraining recipe for diffusion image generators (EDM [ 8 ] , EDM2 [ 9 ] ). FDFO is a simple first step toward an improved recipe for RL post-training of image generators. Setup: Image Generator Post-Training To introduce our method, let’s establish the pieces of our post-training loop. A flow matching [ 10 ] model generates images by starting from random noise and taking a sequence of denoising steps to arrive at a clean image. Suppose we have a reward model, say, a vision-language model (VLM) that we ask Does this image match the caption [CAPTION]? Answer Yes or No. We can then use the likelihood of the ‘Yes’ token as a scalar reward. Our goal is to update the flow model so that it produces images that score higher under this reward (i.e., match the caption). By optimizing this reward, we’re pushing the model’s output distribution to concentrate on images that match the prompt, which is exactly the kind of distribution sharpening we’re hoping to get from post-training. This is natural to formulate as an RL problem. A post-training epoch. Prompt and noise are sampled, the current flow model generates an image, a reward function scores it, and FDFO updates the model. Background: The Denoising MDP Currently, the most popular algorithm for RL post-training image generators is the denoising Markov decision process (MDP). Introduced in DDPO [ 11 ] and adopted by Flow-GRPO [ 12 ] and DanceGRPO [ 13 ] , it casts the multi-step sampling process as an MDP, where each denoising step is a separate action. While sampling images (rollouts), stochastic noise is injected at each step. If the corresponding image scores well, the random perturbations along that trajectory are reinforced. This means pulling the flow toward the perturbations if the image received high reward and away if it received low reward. Illustration of differences between denoising MDPs (DDPO, Flow-GRPO) and our method. Our method provides consistent reward-ascending updates across the sampling chain. See the paper for more details. Standard policy gradient methods like PPO [ 14 ] require likelihoods for each action. In a flow model, the velocity at each step is continuous, and computing its exact likelihood under the flow is infeasibly expensive. The denoising MDP recasts each step’s perturbation as a sample from a Gaussian, which provides a proxy likelihood for PPO. This is simple, but it doesn’t reflect how likelihoods actually evolve under the flow (e.g., how the flow expands and contracts volume locally). Credit assignment is also challenging under this formulation. When a trajectory leads to high reward, each perturbation along it gets reinforced, even though most were irrelevant to increasing reward. Much of the update is noise that pushes the flow in reward-neutral directions. We decided to build an algorithm outside the denoising MDP framework and started by just looking for the most direct way to push a flow model’s outputs toward higher reward. The Direct Approach For now, let’s assume the reward is differentiable (we’ll relax this later). Then, we can backpropagate through the VLM to get a gradient in image space. This represents the direction to shift the output image to produce greater reward. Flow models generate images through multiple denoising steps, each with its own predicted velocity, so we need to translate our image-space gradient into update directions for every velocity prediction along the sampling chain. The obvious way to do this is to backpropagate through the chain itself. It’s worth analyzing what the backpropagation is doing mechanically. Each step’s Jacobian transforms the gradient one step backward through the chain. Composing all of them brings the image-space gradient all the way up to the initial noise. The plot below shows this for a 2D flow, where we can visualize how different gradient directions transform along the chain. We sample an initial noise $x_0$ and transport it to the data distribution (in this case, a fractal distribution) by integrating the flow step-by-step. A reward gradient (computed through a differentiable reward) is defined at the data sample and then carried up the sampling chain by multiplying by each step’s Jacobian. Existing methods [ 15 , 16 , 17 ] have explored and refined variants of this for finetuning flow models, but problems remain. The gradient has to traverse up each denoising step via the chain rule. Each step’s Jacobian stretches, squeezes and rotates the gradient in poorly controlled ways. By the time it reaches early steps, high frequencies are suppressed exponentially and some axes have exploded while others have vanished. Many of these effects cannot be seen in a 2D toy figure but make the optimization extremely difficult on real image generators. Also, this assumes access to a differentiable reward model, which is a subset of the general RL case. In practice, this rules out rewards extracted from the real world, including human feedback. The chain of Jacobians is useful despite its flaws, since it gives us update directions for the velocity at every step, which we can train into the model. We propose a simple approximation that produces these per-step updates while avoiding the gradient problems, based on the following observations about the geometry of the optimization and underlying flow: An update doesn’t have to exactly match the gradient to be useful. More precisely, a valid ascent direction is any direction at an angle of less than 90° from the true gradient, i.e., it lies in the same half-space. These ascent directions will still locally improve the reward, albeit less than the steepest direction. In fact, it’s a standard practice to update along directions that deviate from the true gradient even when it’s available. Adam rescales the gradient per-coordinate, while Muon rebalances its principal components. Both lead to better optimization properties than naive SGD. Flow matching models are tuned to produce flows with minimal curvature, since those require fewer steps at inference time. This straightness property is useful for us. Intuitively, if the flow is straight, then a gradient computed on the final sample will be a valid ascent direction for intermediate steps along the trajectory. Mathematically, this corresponds to the Jacobian of the flow being positive semi-definite: it can stretch and scale, but it doesn’t rotate a gradient more than 90°. Optimal transport flows, the theoretical ideal, have exactly positive semi-definite Jacobians. While learned flows aren’t equivalent to optimal transport, it is still a reasonable approximate mental model. A Simple Alternative This motivates a simple alternative: instead of backpropagating through the sampling chain, just copy the image-space gradient up to all earlier steps. The argument from the previous section suggests this is a valid direction at each step, as long as the flow isn’t too rotational. Here we show the backpropagated gradient next to a simple copy: Perhaps surprisingly, we find this works better than the exact backpropagated gradient. The copied gradient is biased, but it has dramatically better conditioning. It preserves the full frequency spectrum at every step, providing a clean image-aligned training signal, just like in pretraining. Our ablations confirm this. Using the true reward gradient applied uniformly to all steps (light brown in the figure below and row I in paper figure 8) performs comparably to our full method. However, backpropagating that gradient through the sampling trajectory (dark brown, row J figure 8) is significantly worse. Extending to Non-Differentiable Rewards Everything so far still requires a differentiable reward model to compute the image-space gradient. We want to make our method compatible with any scalar reward, including human feedback, external tools and black-box metrics, which is the general RL scenario. So far, we’ve assumed that the reward is differentiable. To handle any scalar reward, we use a simple mechanism: generate a pair of images from the same starting noise but introduce stochasticity during sampling so that they diverge into two similar, counterfactual images. A pair of counterfactual images generated from the same initial noise with slight stochasticity. The two images share overall composition but differ in their details. We can estimate a reward gradient direction by comparing them head-to-head. One image typically yields a higher reward than the other. The difference between the two images, weighted by their reward difference, gives us a direction that points from the worse image toward the better one. This is effectively a finite difference that tells us how reward varies along the direction the two images differ. We use this as our update direction and apply it uniformly across the flow, just as we did with the differentiable reward gradient. The paper analyzes this more rigorously, but the method itself is as simple as that. FDFO Algorithm Sample two images from the same initial noise with slight stochasticity. Evaluate the reward for each image. Multiply the image difference by the reward difference. Update the model's velocity prediction toward this direction at each noise level. Highlighted Results We tested FDFO by post-training Stable Diffusion 3.5 [ 18 ] on three rewards: PickScore [ 19 ] , VLM alignment, and their combination. PickScore is the easiest to optimize and both methods do well. VLM alignment is a noticeably harder reward, however, and FDFO pulls ahead significantly. On VLM alignment and the combined reward, FDFO reaches reward levels that Flow-GRPO [ 12 ] is unable to attain. Reward convergence curves (adapted from Fig. 2 in the paper). FDFO (blue) converges faster and to higher reward than Flow-GRPO (red) across all three reward types. Use the tabs to switch between Combined, PickScore-only, and VLM-only reward. Hover for exact values. The quality of training also differs. Flow-GRPO periodically produces grid-like artifacts during extended training which fade in and out but can be severe. We don’t observe these with our method, even after equally long training. Flow-GRPO also shows consistent style drift across prompts, which we attribute to its noisier updates causing random mutation in reward-irrelevant dimensions. Before post-training, the base model’s output quality without CFG is poor. Enabling CFG dramatically improves alignment and quality, which is why it’s standard practice. After post-training with our method, the model produces high-quality, well-aligned images on its own, without CFG. Re-enabling CFG at that point mainly reduces diversity and introduces the characteristic high-contrast look, with debatable benefit. Interestingly, our method reaches similar reward levels regardless of CFG scale. (a) Original model, no CFG (b) Original model, CFG enabled (c) 80 epochs of post-training, no CFG (d) 80 epochs of post-training, CFG enabled Prompt: \"A cat wearing ski goggles is exploring in the snow.\" (a) Without CFG, the original model has high diversity but poor quality and alignment. (b) Enabling CFG flips those axes. (c) Our RL post-training achieves similar diversity and alignment with more detail. (d) Enabling CFG simplifies images and reduces diversity slightly. Independent metrics support these findings. OneIG-Bench [ 20 ] has its own prompt alignment metric, so it measures the same goal without being directly hackable by the RL. Here, the combined reward significantly outperforms PickScore alone, and FDFO outperforms Flow-GRPO under both. HPSv2 [ 21 ] human preference scores tell a similar story, with the combined reward and FDFO coming out on top. Across all rewards, RL post-training consistently reduces output diversity, just as CFG does. Both are trading diversity for alignment and quality. The difference is that RL gives you full control over this tradeoff through reward design. Grad Student Reward Function Everything so far has used VLM rewards, which tend to prefer a very “AI” look when you ask them to score images quality. We wanted to try something more interesting: human preferences, directly on-policy. Screenshot of the simple interface used to compare each pair of generated images for interactive RL. FDFO is well-suited to this. It doesn’t require differentiable rewards, and humans aren’t differentiable. It’s on-policy and sample-efficient, so you can watch the model respond to your feedback in near real-time. And because the method already compares pairs of images, it maps naturally onto a simple UX: show the rater two images at a time, and let them pick the better one. We built a simple web GUI that generates a batch of image pairs, lets the user select their preferred image from each pair (or indicate no preference), and then trains on the batch for about 30 seconds before serving the next round. Starting from Stable Diffusion 3.5 Medium with a LoRA [ 22 ] adapter and no CFG, we ran 50 epochs of this, which took about four hours for training and labeling on a single node. The images began as expected for a base model without CFG. That is, washed out and with poor structure. Over the epochs, they evolved into sharp, realistic images that adhered to the prompt. I tend to prefer a photorealistic style, and the model learned to match that. The videos below show seed-matched generations across the 50 training epochs. A vase of flowers The little prince and the fox Friendly owl on a pile of books Drawing of a smiling cat Baby bird Dog at an open door Each video fixes the initial sampling noise and shows how the resulting image changes over RL training time. One practical finding from this experiment: updating the model uniformly at all noise levels is important. It allows the RL to correct both low-frequency structure (composition, layout) and high-frequency detail (textures, sharpness) simultaneously. We observed this with VLM rewards too, but it showed up much more prominently with this higher quality reward signal. Here are some enlarged images where you can see details added during post-training: Before After Before After Selected images generated from the same seed for the base model (left) and RL post-trained model (right). What made this work well in practice was the on-policy RL loop: at every step, I was looking at what the current model actually produces and nudging it in the direction I preferred. The model’s outputs improved visibly between rounds, which made the process feel manageable even over hundreds of decisions. This kind of iterative shaping of a model’s output distribution is one of the things RL is uniquely good at. In total, this required labeling just 3,200 pairs of images and imparted a visual style on the model that matched my preferences. It’s exciting to think about how this could be extended to shape a model’s aesthetic at scale, or even personalized to individual users. // Keeps the six videos on the same frame, as on the authors' page. document.addEventListener(\"DOMContentLoaded\", function () { var gallery = document.getElementById(\"fdfo-videos\"); if (!gallery) return; var videos = Array.prototype.slice.call(gallery.querySelectorAll(\"video\")); if (videos.length 0.08) v.currentTime = t; if (lead.paused) v.pause(); else if (v.paused) play(v); }); busy = false; } function loaded() { ready += 1; if (ready === videos.length) videos.forEach(function (v) { v.currentTime = 0; play(v); }); } videos.forEach(function (v) { if (v.readyState >= 2) loaded(); else v.addEventListener(\"loadeddata\", loaded, { once: true }); }); [\"play\", \"pause\", \"seeking\", \"timeupdate\", \"seeked\"].forEach(function (e) { lead.addEventListener(e, sync); }); window.setInterval(sync, 250); }); Takeaways Our main takeaway from this project is that the structure of the generative process matters for how you do RL on it. We found that working with this structure rather than against it led to a simpler algorithm that performs better. A specific instance of this: policy gradient methods rely on the gradient of the log-likelihood, not the likelihood itself. Likelihoods are notoriously hard to estimate in flow models, so we decided not to try. This opened up a more direct path to the reward gradient. We suspect there are more wins like this, where the properties of flows make certain things easier than the imported RL framework assumes. There are still important open questions. Retaining diversity during RL optimization is difficult, and KL regularization isn’t a satisfying solution. Also, aspects of image quality not covered by the reward can quietly degenerate, so making rewards comprehensive enough to avoid early stopping is a challenge in its own right. We see FDFO as a clean starting point for working on these problems. References Tero Karras et al. Guiding a Diffusion Model with a Bad Version of Itself . 2024. Jonathan Ho, Tim Salimans. Classifier-Free Diffusion Guidance . 2022. Long Ouyang et al. Training language models to follow instructions with human feedback . 2022. DeepSeek-AI et al. DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning . 2025. Chenfei Wu et al. Qwen-Image Technical Report . 2025. Z-Image Team et al. Z-Image: An Efficient Image Generation Foundation Model with Single-Stream Diffusion Transformer . 2025. David McAllister et al. Flow Matching Policy Gradients. CoRR, 2025. Tero Karras et al. Elucidating the Design Space of Diffusion-Based Generative Models. Proc. NeurIPS, 2022. Tero Karras et al. Analyzing and Improving the Training Dynamics of Diffusion Models. Proc. CVPR, 2024. Yaron Lipman et al. Flow Matching for Generative Modeling . 2023. Kevin Black et al. Training Diffusion Models with Reinforcement Learning. Proc. ICLR, 2024. Jie Liu et al. Flow-GRPO: Training Flow Matching Models via Online RL. Proc. NeurIPS, 2025. Zeyue Xue et al. DanceGRPO: Unleashing GRPO on Visual Generation. CoRR, 2025. John Schulman et al. Proximal Policy Optimization Algorithms . 2017. Jiazheng Xu et al. ImageReward: Learning and Evaluating Human Preferences for Text-to-Image Generation. Proc. NeurIPS, 2023. Kevin Clark et al. Directly Fine-Tuning Diffusion Models on Differentiable Rewards (DRaFT). Proc. ICLR, 2024. Xiaoshi Wu et al. Deep Reward Supervisions for Tuning Text-to-Image Diffusion Models. Proc. ECCV, 2024. Patrick Esser et al. Scaling rectified flow transformers for high-resolution image synthesis. Proc. ICML, 2024. Yuval Kirstain et al. Pick-a-Pic: An Open Dataset of User Preferences for Text-to-Image Generation. Proc. NeurIPS, 2023. Jingjing Chang et al. OneIG-Bench: Omni-dimensional Nuanced Evaluation for Image Generation. Proc. NeurIPS, 2025. Xiaoshi Wu et al. Human Preference Score v2: A Solid Benchmark for Evaluating Human Preferences of Text-to-Image Synthesis. CoRR, 2023. Edward J. Hu et al. LoRA: Low-Rank Adaptation of Large Language Models . 2021. Citation @article { mcallister2026fdfo , title = {Finite Difference Flow Optimization for RL Post-Training of Text-to-Image Models} , author = {David McAllister and Miika Aittala and Tero Karras and Janne Hellsten and Angjoo Kanazawa and Timo Aila and Samuli Laine} , year = {2026} , eprint = {2603.12893} , archivePrefix = {arXiv} , primaryClass = {cs.CV} , url = {https://arxiv.org/abs/2603.12893} }",
+      "summary_ko": "BAIR Blog가 공개한 소식으로, 비전·생성 미디어 분야의 이미지 생성 변화에 초점을 둡니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "생성 품질뿐 아니라 프롬프트 충실도, 세부 제어와 반복 생성의 일관성을 동시에 확보해야 합니다. 실제 환경으로 옮겼을 때 발생하는 성능 저하를 줄이는 것이 핵심 동기입니다.",
+      "contribution_ko": "새 데이터셋 또는 데이터 구성 절차를 제시해 학습과 평가에 사용할 수 있는 재현 가능한 기반을 넓힙니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
+      "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
+      "published_at": "2026-12-13T09:00:00+00:00",
+      "date_label": "2026.12.13",
+      "authors": [],
+      "keywords": [
+        "Vision & Generative Media",
+        "Image Generation",
+        "image generation",
+        "text-to-image"
+      ],
+      "primary_topic": "Vision & Generative Media",
+      "secondary_topic": "Image Generation",
+      "primary_topic_ko": "비전·생성 미디어",
+      "secondary_topic_ko": "이미지 생성",
+      "classification_confidence": 0.834,
+      "matched_terms": [
+        "image generation",
+        "text-to-image",
+        "diffusion model",
+        "flow matching",
+        "rectified flow"
+      ],
+      "importance_score": 67,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 최신 자료"
+    },
+    {
       "external_id": "rss:neurips-blog:daadfbdafec37c2ec1728c3d",
       "type": "news",
       "source": "NeurIPS Blog",
@@ -1209,9 +1719,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "fairness"
       ],
-      "importance_score": 53,
-      "importance_label": "주목",
-      "importance_reason": "24시간 내"
+      "importance_score": 49,
+      "importance_label": "일반",
+      "importance_reason": "최신 자료"
     },
     {
       "external_id": "rss:nvidia-technical-blog:07358459970328023ba34c73",
@@ -1243,7 +1753,39 @@ window.RESEARCH_DATA = {
         "agentic",
         "ai agent"
       ],
-      "importance_score": 73,
+      "importance_score": 75,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 최신 자료"
+    },
+    {
+      "external_id": "rss:nvidia-technical-blog:b74c4ee2c739bac425e5b6ef",
+      "type": "news",
+      "source": "NVIDIA Technical Blog",
+      "title": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
+      "summary": "Finding a better way to solve a mixed-integer programming (MIP) problem can involve testing different formulations, tuning solver parameters, and developing...",
+      "summary_ko": "NVIDIA Technical Blog가 공개한 소식으로, 파운데이션 모델 분야의 에이전트·도구 사용 변화에 초점을 둡니다. 에이전트의 계획, 도구 선택과 실행 과정의 정확성·안정성을 살펴봅니다.",
+      "motivation_ko": "에이전트가 계획을 세우고 외부 도구를 호출하는 과정에서 선택 오류가 연쇄적으로 커지고 장기 작업의 안정성이 떨어질 수 있습니다.",
+      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 핵심 검증 대상은 에이전트·도구 사용의 성능과 실제 적용 가능성입니다.",
+      "url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/",
+      "published_at": "2026-12-11T21:18:10+00:00",
+      "date_label": "2026.12.11",
+      "authors": [
+        "Simon Jégou"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Agents & Tool Use",
+        "agentic"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Agents & Tool Use",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "에이전트·도구 사용",
+      "classification_confidence": 0.58,
+      "matched_terms": [
+        "agentic"
+      ],
+      "importance_score": 74,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 최신 자료"
     },
@@ -1348,7 +1890,7 @@ window.RESEARCH_DATA = {
         "vision-language",
         "vlm"
       ],
-      "importance_score": 70,
+      "importance_score": 69,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -1386,7 +1928,7 @@ window.RESEARCH_DATA = {
         "robot",
         "manipulation"
       ],
-      "importance_score": 80,
+      "importance_score": 82,
       "importance_label": "핵심",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -1433,7 +1975,7 @@ window.RESEARCH_DATA = {
         "robot",
         "manipulation"
       ],
-      "importance_score": 80,
+      "importance_score": 82,
       "importance_label": "핵심",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -1467,7 +2009,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "multi-agent"
       ],
-      "importance_score": 77,
+      "importance_score": 79,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -1502,9 +2044,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "diffusion model"
       ],
-      "importance_score": 57,
-      "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_score": 69,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
       "external_id": "arxiv:2612.19029",
@@ -1613,8 +2155,8 @@ window.RESEARCH_DATA = {
         "agentic",
         "multi-agent"
       ],
-      "importance_score": 79,
-      "importance_label": "높음",
+      "importance_score": 81,
+      "importance_label": "핵심",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -1869,7 +2411,7 @@ window.RESEARCH_DATA = {
         "machine learning",
         "neural network"
       ],
-      "importance_score": 75,
+      "importance_score": 73,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -1941,7 +2483,7 @@ window.RESEARCH_DATA = {
         "vision-language",
         "vlm"
       ],
-      "importance_score": 70,
+      "importance_score": 69,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -1990,7 +2532,7 @@ window.RESEARCH_DATA = {
         "robot",
         "robotic"
       ],
-      "importance_score": 80,
+      "importance_score": 82,
       "importance_label": "핵심",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -2096,7 +2638,7 @@ window.RESEARCH_DATA = {
         "machine learning",
         "optimization"
       ],
-      "importance_score": 76,
+      "importance_score": 74,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -2274,7 +2816,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "ai agent"
       ],
-      "importance_score": 76,
+      "importance_score": 78,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -2346,7 +2888,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "robot"
       ],
-      "importance_score": 77,
+      "importance_score": 79,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -2513,9 +3055,9 @@ window.RESEARCH_DATA = {
         "image generation",
         "text-to-image"
       ],
-      "importance_score": 59,
-      "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_score": 71,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
       "external_id": "arxiv:2612.18940",
@@ -2582,9 +3124,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "flow matching"
       ],
-      "importance_score": 58,
-      "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_score": 70,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
       "external_id": "arxiv:2612.18928",
@@ -2617,7 +3159,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "agentic"
       ],
-      "importance_score": 77,
+      "importance_score": 79,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -2654,8 +3196,8 @@ window.RESEARCH_DATA = {
         "robot",
         "manipulation"
       ],
-      "importance_score": 79,
-      "importance_label": "높음",
+      "importance_score": 81,
+      "importance_label": "핵심",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -2688,9 +3230,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "image generation"
       ],
-      "importance_score": 57,
-      "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_score": 69,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
       "external_id": "arxiv:2612.18915",
@@ -2859,8 +3401,8 @@ window.RESEARCH_DATA = {
         "robot",
         "robotic"
       ],
-      "importance_score": 79,
-      "importance_label": "높음",
+      "importance_score": 81,
+      "importance_label": "핵심",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -2931,9 +3473,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.CV"
       ],
-      "importance_score": 66,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
+      "importance_score": 55,
+      "importance_label": "주목",
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.18889",
@@ -3178,9 +3720,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "image classification"
       ],
-      "importance_score": 69,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
+      "importance_score": 58,
+      "importance_label": "주목",
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.18873",
@@ -3213,7 +3755,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "optimization"
       ],
-      "importance_score": 74,
+      "importance_score": 72,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -3247,7 +3789,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.LG"
       ],
-      "importance_score": 72,
+      "importance_score": 70,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -3282,7 +3824,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.AI"
       ],
-      "importance_score": 74,
+      "importance_score": 76,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -3466,7 +4008,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "optimization"
       ],
-      "importance_score": 74,
+      "importance_score": 72,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -3607,7 +4149,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "multimodal"
       ],
-      "importance_score": 69,
+      "importance_score": 68,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -3644,7 +4186,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "multimodal"
       ],
-      "importance_score": 69,
+      "importance_score": 68,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -3865,7 +4407,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "deep learning"
       ],
-      "importance_score": 75,
+      "importance_score": 73,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -3967,7 +4509,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.LG"
       ],
-      "importance_score": 72,
+      "importance_score": 70,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -4042,8 +4584,8 @@ window.RESEARCH_DATA = {
         "robot",
         "robotic"
       ],
-      "importance_score": 78,
-      "importance_label": "높음",
+      "importance_score": 80,
+      "importance_label": "핵심",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -4146,7 +4688,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "robot"
       ],
-      "importance_score": 77,
+      "importance_score": 79,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -4283,9 +4825,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "machine learning"
       ],
-      "importance_score": 70,
+      "importance_score": 65,
       "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 최신 자료"
+      "importance_reason": "주제 모멘텀 · 주요 연구 채널"
     },
     {
       "external_id": "rss:hugging-face:5232e4b68b587092bc7d4e96",
@@ -4310,9 +4852,9 @@ window.RESEARCH_DATA = {
       "secondary_topic_ko": "분류 검토 필요",
       "classification_confidence": 0.18,
       "matched_terms": [],
-      "importance_score": 45,
+      "importance_score": 42,
       "importance_label": "일반",
-      "importance_reason": "최신 자료"
+      "importance_reason": "일반 연구 신호"
     },
     {
       "external_id": "rss:openai-news:e81222d1930030d56abfa0c1",
@@ -4337,9 +4879,9 @@ window.RESEARCH_DATA = {
       "secondary_topic_ko": "분류 검토 필요",
       "classification_confidence": 0.18,
       "matched_terms": [],
-      "importance_score": 49,
+      "importance_score": 46,
       "importance_label": "일반",
-      "importance_reason": "최신 자료 · 주요 연구 채널"
+      "importance_reason": "주요 연구 채널"
     },
     {
       "external_id": "rss:hugging-face:3b891474f1ec041d53fe08eb",
@@ -4364,9 +4906,9 @@ window.RESEARCH_DATA = {
       "secondary_topic_ko": "분류 검토 필요",
       "classification_confidence": 0.18,
       "matched_terms": [],
-      "importance_score": 45,
+      "importance_score": 42,
       "importance_label": "일반",
-      "importance_reason": "최신 자료"
+      "importance_reason": "일반 연구 신호"
     },
     {
       "external_id": "rss:nvidia-technical-blog:e60d9e12febedcf975b38c36",
@@ -4398,9 +4940,9 @@ window.RESEARCH_DATA = {
         "agentic",
         "ai agent"
       ],
-      "importance_score": 73,
+      "importance_score": 72,
       "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 최신 자료"
+      "importance_reason": "주제 모멘텀 · 주요 연구 채널"
     },
     {
       "external_id": "rss:nvidia-technical-blog:d2d7dc50f99e96bc3b72bf99",
@@ -4427,9 +4969,9 @@ window.RESEARCH_DATA = {
       "secondary_topic_ko": "분류 검토 필요",
       "classification_confidence": 0.18,
       "matched_terms": [],
-      "importance_score": 49,
+      "importance_score": 46,
       "importance_label": "일반",
-      "importance_reason": "최신 자료 · 주요 연구 채널"
+      "importance_reason": "주요 연구 채널"
     },
     {
       "external_id": "rss:hugging-face:413991a54afca56ae059823d",
@@ -4454,9 +4996,9 @@ window.RESEARCH_DATA = {
       "secondary_topic_ko": "분류 검토 필요",
       "classification_confidence": 0.18,
       "matched_terms": [],
-      "importance_score": 45,
+      "importance_score": 42,
       "importance_label": "일반",
-      "importance_reason": "최신 자료"
+      "importance_reason": "일반 연구 신호"
     },
     {
       "external_id": "arxiv:2612.17347",
@@ -4495,7 +5037,7 @@ window.RESEARCH_DATA = {
         "agentic",
         "tool use"
       ],
-      "importance_score": 78,
+      "importance_score": 77,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -4536,7 +5078,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "language model"
       ],
-      "importance_score": 92,
+      "importance_score": 89,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -4574,9 +5116,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "diffusion model"
       ],
-      "importance_score": 57,
-      "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_score": 66,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
       "external_id": "arxiv:2612.17344",
@@ -4612,9 +5154,9 @@ window.RESEARCH_DATA = {
         "video generation",
         "video diffusion"
       ],
-      "importance_score": 59,
+      "importance_score": 56,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.17342",
@@ -4654,7 +5196,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "agentic"
       ],
-      "importance_score": 77,
+      "importance_score": 76,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -4695,7 +5237,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "reasoning"
       ],
-      "importance_score": 68,
+      "importance_score": 65,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -4739,7 +5281,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "evaluation"
       ],
-      "importance_score": 79,
+      "importance_score": 76,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -4778,7 +5320,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "agentic"
       ],
-      "importance_score": 77,
+      "importance_score": 76,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -4820,7 +5362,7 @@ window.RESEARCH_DATA = {
         "manipulation",
         "grasping"
       ],
-      "importance_score": 79,
+      "importance_score": 78,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -4862,9 +5404,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "gaussian splatting"
       ],
-      "importance_score": 58,
+      "importance_score": 55,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.17333",
@@ -4920,7 +5462,7 @@ window.RESEARCH_DATA = {
         "language model",
         "llm"
       ],
-      "importance_score": 93,
+      "importance_score": 90,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -4956,7 +5498,7 @@ window.RESEARCH_DATA = {
         "robot",
         "manipulation"
       ],
-      "importance_score": 78,
+      "importance_score": 77,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -4993,7 +5535,7 @@ window.RESEARCH_DATA = {
         "language model",
         "large language model"
       ],
-      "importance_score": 92,
+      "importance_score": 89,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -5034,7 +5576,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "agentic"
       ],
-      "importance_score": 76,
+      "importance_score": 75,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -5077,7 +5619,7 @@ window.RESEARCH_DATA = {
         "reasoning",
         "chain-of-thought"
       ],
-      "importance_score": 69,
+      "importance_score": 66,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -5114,7 +5656,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "robot"
       ],
-      "importance_score": 78,
+      "importance_score": 77,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -5149,9 +5691,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "clinical"
       ],
-      "importance_score": 57,
+      "importance_score": 54,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.17319",
@@ -5184,7 +5726,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "reasoning"
       ],
-      "importance_score": 69,
+      "importance_score": 66,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -5218,7 +5760,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "robot"
       ],
-      "importance_score": 77,
+      "importance_score": 76,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -5259,7 +5801,7 @@ window.RESEARCH_DATA = {
         "multimodal",
         "vision-language"
       ],
-      "importance_score": 69,
+      "importance_score": 65,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -5294,8 +5836,8 @@ window.RESEARCH_DATA = {
         "benchmark",
         "evaluation"
       ],
-      "importance_score": 80,
-      "importance_label": "핵심",
+      "importance_score": 77,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -5327,7 +5869,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 79,
+      "importance_score": 76,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -5360,9 +5902,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.CV"
       ],
-      "importance_score": 66,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
+      "importance_score": 52,
+      "importance_label": "주목",
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.17306",
@@ -5394,9 +5936,9 @@ window.RESEARCH_DATA = {
         "alignment",
         "ai safety"
       ],
-      "importance_score": 59,
+      "importance_score": 56,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.17303",
@@ -5428,8 +5970,8 @@ window.RESEARCH_DATA = {
         "benchmark",
         "evaluation"
       ],
-      "importance_score": 80,
-      "importance_label": "핵심",
+      "importance_score": 77,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -5461,9 +6003,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.CV"
       ],
-      "importance_score": 66,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
+      "importance_score": 52,
+      "importance_label": "주목",
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.17287",
@@ -5496,7 +6038,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "agentic"
       ],
-      "importance_score": 77,
+      "importance_score": 76,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -5532,7 +6074,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "reasoning"
       ],
-      "importance_score": 69,
+      "importance_score": 66,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -5568,9 +6110,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "world model"
       ],
-      "importance_score": 58,
+      "importance_score": 55,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.17277",
@@ -5604,7 +6146,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "evaluation"
       ],
-      "importance_score": 79,
+      "importance_score": 76,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -5639,7 +6181,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "robot"
       ],
-      "importance_score": 77,
+      "importance_score": 76,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -5674,7 +6216,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "ai agent"
       ],
-      "importance_score": 76,
+      "importance_score": 75,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -5708,7 +6250,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "inference-time"
       ],
-      "importance_score": 68,
+      "importance_score": 65,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -5740,7 +6282,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.CL"
       ],
-      "importance_score": 89,
+      "importance_score": 86,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -5775,7 +6317,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.LG"
       ],
-      "importance_score": 72,
+      "importance_score": 67,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -5807,7 +6349,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "llm"
       ],
-      "importance_score": 92,
+      "importance_score": 89,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -5839,7 +6381,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.AI"
       ],
-      "importance_score": 74,
+      "importance_score": 73,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -5873,9 +6415,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "flow matching"
       ],
-      "importance_score": 57,
-      "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_score": 66,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
       "external_id": "arxiv:2612.17247",
@@ -5909,7 +6451,7 @@ window.RESEARCH_DATA = {
         "deep learning",
         "neural network"
       ],
-      "importance_score": 76,
+      "importance_score": 71,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -5954,9 +6496,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "visual question"
       ],
-      "importance_score": 57,
+      "importance_score": 54,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.17241",
@@ -5999,7 +6541,7 @@ window.RESEARCH_DATA = {
         "language model",
         "llm"
       ],
-      "importance_score": 93,
+      "importance_score": 90,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -6037,7 +6579,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "agentic"
       ],
-      "importance_score": 76,
+      "importance_score": 75,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -6080,7 +6622,7 @@ window.RESEARCH_DATA = {
         "optimization",
         "generalization"
       ],
-      "importance_score": 75,
+      "importance_score": 70,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -6114,7 +6656,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.AI"
       ],
-      "importance_score": 74,
+      "importance_score": 73,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -6151,7 +6693,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "llm"
       ],
-      "importance_score": 91,
+      "importance_score": 88,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -6188,7 +6730,7 @@ window.RESEARCH_DATA = {
         "language model",
         "llm"
       ],
-      "importance_score": 92,
+      "importance_score": 89,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -6223,7 +6765,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "manipulation"
       ],
-      "importance_score": 77,
+      "importance_score": 76,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -6260,9 +6802,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.CV"
       ],
-      "importance_score": 66,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
+      "importance_score": 52,
+      "importance_label": "주목",
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.17228",
@@ -6297,7 +6839,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "llm"
       ],
-      "importance_score": 92,
+      "importance_score": 89,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -6352,9 +6894,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "diffusion model"
       ],
-      "importance_score": 57,
-      "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_score": 66,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
       "external_id": "arxiv:2612.17223",
@@ -6385,7 +6927,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "robot"
       ],
-      "importance_score": 78,
+      "importance_score": 77,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -6418,9 +6960,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "reinforcement learning"
       ],
-      "importance_score": 58,
+      "importance_score": 55,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.17207",
@@ -6450,9 +6992,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "flow matching"
       ],
-      "importance_score": 58,
-      "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_score": 67,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
       "external_id": "arxiv:2612.17206",
@@ -6490,7 +7032,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "reasoning"
       ],
-      "importance_score": 68,
+      "importance_score": 65,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -6527,9 +7069,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "diffusion model"
       ],
-      "importance_score": 58,
-      "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_score": 67,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
       "external_id": "arxiv:2612.17201",
@@ -6564,7 +7106,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 79,
+      "importance_score": 76,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -6601,7 +7143,7 @@ window.RESEARCH_DATA = {
         "language model",
         "large language model"
       ],
-      "importance_score": 94,
+      "importance_score": 91,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -6635,9 +7177,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "reinforcement learning"
       ],
-      "importance_score": 58,
+      "importance_score": 55,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.17192",
@@ -6672,7 +7214,7 @@ window.RESEARCH_DATA = {
         "machine learning",
         "deep learning"
       ],
-      "importance_score": 76,
+      "importance_score": 71,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -6704,7 +7246,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "language model"
       ],
-      "importance_score": 91,
+      "importance_score": 88,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -6742,7 +7284,7 @@ window.RESEARCH_DATA = {
         "language model",
         "large language model"
       ],
-      "importance_score": 94,
+      "importance_score": 91,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -6777,7 +7319,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.LG"
       ],
-      "importance_score": 72,
+      "importance_score": 67,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -6809,8 +7351,8 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 80,
-      "importance_label": "핵심",
+      "importance_score": 77,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -6847,7 +7389,7 @@ window.RESEARCH_DATA = {
         "language model",
         "large language model"
       ],
-      "importance_score": 92,
+      "importance_score": 89,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -6886,7 +7428,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "llm"
       ],
-      "importance_score": 91,
+      "importance_score": 88,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -6918,9 +7460,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "representation learning"
       ],
-      "importance_score": 57,
+      "importance_score": 54,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.17175",
@@ -6953,7 +7495,7 @@ window.RESEARCH_DATA = {
         "deep learning",
         "neural network"
       ],
-      "importance_score": 76,
+      "importance_score": 71,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -6992,8 +7534,8 @@ window.RESEARCH_DATA = {
         "benchmark",
         "evaluation"
       ],
-      "importance_score": 81,
-      "importance_label": "핵심",
+      "importance_score": 78,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -7043,7 +7585,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "robot"
       ],
-      "importance_score": 78,
+      "importance_score": 77,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -7080,7 +7622,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "llm"
       ],
-      "importance_score": 91,
+      "importance_score": 88,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -7114,7 +7656,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.AI"
       ],
-      "importance_score": 74,
+      "importance_score": 73,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -7155,7 +7697,7 @@ window.RESEARCH_DATA = {
         "robotic",
         "manipulation"
       ],
-      "importance_score": 79,
+      "importance_score": 78,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -7200,8 +7742,8 @@ window.RESEARCH_DATA = {
         "robotic",
         "manipulation"
       ],
-      "importance_score": 80,
-      "importance_label": "핵심",
+      "importance_score": 79,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -7236,9 +7778,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "world model"
       ],
-      "importance_score": 58,
+      "importance_score": 55,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.17160",
@@ -7277,7 +7819,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "neural network"
       ],
-      "importance_score": 74,
+      "importance_score": 69,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -7313,7 +7855,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 79,
+      "importance_score": 76,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -7347,7 +7889,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "generalization"
       ],
-      "importance_score": 74,
+      "importance_score": 69,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -7382,7 +7924,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.AI"
       ],
-      "importance_score": 74,
+      "importance_score": 73,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -7418,7 +7960,7 @@ window.RESEARCH_DATA = {
         "large language model",
         "llm"
       ],
-      "importance_score": 93,
+      "importance_score": 90,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -7452,7 +7994,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "stat.ML"
       ],
-      "importance_score": 72,
+      "importance_score": 67,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -7479,9 +8021,9 @@ window.RESEARCH_DATA = {
       "secondary_topic_ko": "분류 검토 필요",
       "classification_confidence": 0.18,
       "matched_terms": [],
-      "importance_score": 49,
+      "importance_score": 46,
       "importance_label": "일반",
-      "importance_reason": "최신 자료 · 주요 연구 채널"
+      "importance_reason": "주요 연구 채널"
     },
     {
       "external_id": "rss:nvidia-technical-blog:b6e9ba6103e66a678a626ab2",
@@ -7511,9 +8053,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "vlm"
       ],
-      "importance_score": 64,
+      "importance_score": 60,
       "importance_label": "주목",
-      "importance_reason": "주제 모멘텀 · 최신 자료"
+      "importance_reason": "주제 모멘텀 · 주요 연구 채널"
     },
     {
       "external_id": "rss:hugging-face:33270ab39ee3c0db26b89504",
@@ -7538,9 +8080,9 @@ window.RESEARCH_DATA = {
       "secondary_topic_ko": "분류 검토 필요",
       "classification_confidence": 0.18,
       "matched_terms": [],
-      "importance_score": 45,
+      "importance_score": 42,
       "importance_label": "일반",
-      "importance_reason": "최신 자료"
+      "importance_reason": "일반 연구 신호"
     },
     {
       "external_id": "rss:openai-news:41662e5aecd5b067d63cb06e",
@@ -7568,9 +8110,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "accelerator"
       ],
-      "importance_score": 53,
+      "importance_score": 50,
       "importance_label": "주목",
-      "importance_reason": "최신 자료 · 주요 연구 채널"
+      "importance_reason": "주요 연구 채널"
     },
     {
       "external_id": "rss:openai-news:cf030aa2cfc262793e890312",
@@ -7595,9 +8137,9 @@ window.RESEARCH_DATA = {
       "secondary_topic_ko": "분류 검토 필요",
       "classification_confidence": 0.18,
       "matched_terms": [],
-      "importance_score": 49,
+      "importance_score": 46,
       "importance_label": "일반",
-      "importance_reason": "최신 자료 · 주요 연구 채널"
+      "importance_reason": "주요 연구 채널"
     },
     {
       "external_id": "rss:google-deepmind:454c1a6080b4d980ec7bd0ea",
@@ -7625,9 +8167,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "protein"
       ],
-      "importance_score": 53,
+      "importance_score": 50,
       "importance_label": "주목",
-      "importance_reason": "최신 자료 · 주요 연구 채널"
+      "importance_reason": "주요 연구 채널"
     },
     {
       "external_id": "rss:openai-news:262bf506e3e1dae9622e476f",
@@ -7652,9 +8194,9 @@ window.RESEARCH_DATA = {
       "secondary_topic_ko": "분류 검토 필요",
       "classification_confidence": 0.18,
       "matched_terms": [],
-      "importance_score": 49,
+      "importance_score": 46,
       "importance_label": "일반",
-      "importance_reason": "최신 자료 · 주요 연구 채널"
+      "importance_reason": "주요 연구 채널"
     },
     {
       "external_id": "rss:hugging-face:83f53d7fcbd43b0dff8ade29",
@@ -7819,9 +8361,41 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "manipulation"
       ],
-      "importance_score": 67,
+      "importance_score": 69,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀"
+    },
+    {
+      "external_id": "rss:nvidia-technical-blog:2b79bfa624564a023e1c93d8",
+      "type": "news",
+      "source": "NVIDIA Technical Blog",
+      "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+      "summary": "In MLPerf Training v6.1, submissions using NVIDIA TensorRT LLM as the rollout engine achieved the fastest times to train on NVIDIA Vera Rubin at 56, 64, and...",
+      "summary_ko": "NVIDIA Technical Blog가 공개한 소식으로, 파운데이션 모델 분야의 언어 모델 변화에 초점을 둡니다. 새로운 방법과 실험 결과, 실제 활용 가능성을 중심으로 핵심 내용을 살펴봅니다.",
+      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다.",
+      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 핵심 검증 대상은 언어 모델의 성능과 실제 적용 가능성입니다.",
+      "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
+      "published_at": "2026-12-09T19:27:30+00:00",
+      "date_label": "2026.12.09",
+      "authors": [
+        "Zongfei Jing"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Language Models",
+        "llm"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Language Models",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "언어 모델",
+      "classification_confidence": 0.74,
+      "matched_terms": [
+        "llm"
+      ],
+      "importance_score": 85,
+      "importance_label": "핵심",
+      "importance_reason": "급상승 주제 · 주요 연구 채널"
     },
     {
       "external_id": "rss:hugging-face:28093f77227eb7cb76965558",
@@ -7924,9 +8498,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.CV"
       ],
-      "importance_score": 63,
+      "importance_score": 52,
       "importance_label": "주목",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.15489",
@@ -7962,7 +8536,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "ai agent"
       ],
-      "importance_score": 74,
+      "importance_score": 76,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -8035,7 +8609,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "agentic"
       ],
-      "importance_score": 74,
+      "importance_score": 76,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -8190,7 +8764,7 @@ window.RESEARCH_DATA = {
         "robot",
         "manipulation"
       ],
-      "importance_score": 76,
+      "importance_score": 78,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -8280,7 +8854,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "robot"
       ],
-      "importance_score": 75,
+      "importance_score": 77,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -8427,9 +9001,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.CV"
       ],
-      "importance_score": 63,
+      "importance_score": 52,
       "importance_label": "주목",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.15460",
@@ -8463,7 +9037,7 @@ window.RESEARCH_DATA = {
         "deep learning",
         "neural network"
       ],
-      "importance_score": 72,
+      "importance_score": 70,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -8534,7 +9108,7 @@ window.RESEARCH_DATA = {
         "optimization",
         "generalization"
       ],
-      "importance_score": 73,
+      "importance_score": 71,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -8676,9 +9250,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "diffusion model"
       ],
-      "importance_score": 54,
-      "importance_label": "주목",
-      "importance_reason": "신규 논문 · 주요 연구 채널"
+      "importance_score": 66,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
       "external_id": "arxiv:2612.15426",
@@ -8753,9 +9327,9 @@ window.RESEARCH_DATA = {
         "object detection",
         "computer vision"
       ],
-      "importance_score": 67,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
+      "importance_score": 56,
+      "importance_label": "주목",
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.15424",
@@ -8790,7 +9364,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "multimodal"
       ],
-      "importance_score": 66,
+      "importance_score": 65,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -8894,7 +9468,7 @@ window.RESEARCH_DATA = {
         "robot",
         "robotic"
       ],
-      "importance_score": 77,
+      "importance_score": 79,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -8997,7 +9571,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "robot"
       ],
-      "importance_score": 74,
+      "importance_score": 76,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -9071,9 +9645,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.CV"
       ],
-      "importance_score": 63,
+      "importance_score": 52,
       "importance_label": "주목",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.15405",
@@ -9104,7 +9678,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "neural network"
       ],
-      "importance_score": 71,
+      "importance_score": 69,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -9172,7 +9746,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "robot"
       ],
-      "importance_score": 75,
+      "importance_score": 77,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -9404,7 +9978,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "generalization"
       ],
-      "importance_score": 71,
+      "importance_score": 69,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -9482,7 +10056,7 @@ window.RESEARCH_DATA = {
         "vision-language",
         "vlm"
       ],
-      "importance_score": 67,
+      "importance_score": 66,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -9665,9 +10239,9 @@ window.RESEARCH_DATA = {
         "image generation",
         "diffusion model"
       ],
-      "importance_score": 56,
-      "importance_label": "주목",
-      "importance_reason": "신규 논문 · 주요 연구 채널"
+      "importance_score": 68,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
       "external_id": "arxiv:2612.15360",
@@ -9709,8 +10283,8 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "multimodal"
       ],
-      "importance_score": 65,
-      "importance_label": "높음",
+      "importance_score": 64,
+      "importance_label": "주목",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -9743,7 +10317,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.LG"
       ],
-      "importance_score": 69,
+      "importance_score": 67,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -9781,7 +10355,7 @@ window.RESEARCH_DATA = {
         "robot",
         "embodied"
       ],
-      "importance_score": 76,
+      "importance_score": 78,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -9896,7 +10470,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.LG"
       ],
-      "importance_score": 69,
+      "importance_score": 67,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -9976,7 +10550,7 @@ window.RESEARCH_DATA = {
         "vision-language",
         "vlm"
       ],
-      "importance_score": 67,
+      "importance_score": 66,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -10016,7 +10590,7 @@ window.RESEARCH_DATA = {
         "vision-language",
         "vlm"
       ],
-      "importance_score": 67,
+      "importance_score": 66,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -10088,7 +10662,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.LG"
       ],
-      "importance_score": 69,
+      "importance_score": 67,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -10222,7 +10796,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.AI"
       ],
-      "importance_score": 71,
+      "importance_score": 73,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -10437,7 +11011,7 @@ window.RESEARCH_DATA = {
         "agentic",
         "multi-agent"
       ],
-      "importance_score": 75,
+      "importance_score": 77,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -10544,7 +11118,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "robot"
       ],
-      "importance_score": 74,
+      "importance_score": 76,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -10613,9 +11187,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "computer vision"
       ],
-      "importance_score": 65,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
+      "importance_score": 54,
+      "importance_label": "주목",
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.15285",
@@ -10650,7 +11224,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "generalization"
       ],
-      "importance_score": 72,
+      "importance_score": 70,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -10683,7 +11257,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "ai agent"
       ],
-      "importance_score": 74,
+      "importance_score": 76,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -10787,9 +11361,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.CV"
       ],
-      "importance_score": 63,
+      "importance_score": 52,
       "importance_label": "주목",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.15277",
@@ -10832,7 +11406,7 @@ window.RESEARCH_DATA = {
         "robotic",
         "manipulation"
       ],
-      "importance_score": 75,
+      "importance_score": 77,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -10905,7 +11479,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "ai agent"
       ],
-      "importance_score": 69,
+      "importance_score": 71,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 주요 연구 채널"
     },
@@ -11052,7 +11626,7 @@ window.RESEARCH_DATA = {
         "agentic",
         "ai agent"
       ],
-      "importance_score": 70,
+      "importance_score": 72,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 주요 연구 채널"
     },
@@ -11089,7 +11663,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "multi-agent"
       ],
-      "importance_score": 74,
+      "importance_score": 76,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -11216,7 +11790,7 @@ window.RESEARCH_DATA = {
         "vision-language",
         "vlm"
       ],
-      "importance_score": 67,
+      "importance_score": 66,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -11250,7 +11824,7 @@ window.RESEARCH_DATA = {
         "agentic",
         "ai agent"
       ],
-      "importance_score": 70,
+      "importance_score": 72,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 주요 연구 채널"
     },
@@ -11369,678 +11943,6 @@ window.RESEARCH_DATA = {
       "importance_score": 55,
       "importance_label": "주목",
       "importance_reason": "신규 논문 · 주요 연구 채널"
-    },
-    {
-      "external_id": "arxiv:2612.13673",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
-      "summary": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judges can score the behavior, but agreement with human raters, their standard validation, shows that the judge scores as a rater would, not that what it scores corresponds to the actual outcome. We ask what recorded outcomes alone can establish about such a judge, using one simple test: given a theory-grounded rubric, do an LLM judge's reply-level and trajectory-level scores predict the final decision, at each stage of the interaction? In negotiation, under a strong reasoning judge, our rubric's scores cut held-out prediction error by 39.3% in the final quartile of the interaction. A generic natural-language-generation quality rubric, scored by the same judge, cuts it by 4.3%, and adds nothing beyond explicitly stated agreements and refusals, where ours still does. The behaviors our rubric scores predict success early in the interaction and failure late, an effect that whole-conversation scoring averages away. Human raters applying the same rubric agree with a lower-cost judge as closely as they agree with each other, and their scores predict the decisions comparably. With only the rubric swapped, the instrument transfers to persuasion for charitable donation, where the outcome is a human's decision to donate, cutting prediction error by 27.0% in the final quartile while the generic rubric under that same judge does no better than the base rate. The instrument gives developers behavior-level feedback and researchers a measure of how an agent's behavior relates to the decisions people make.",
-      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다.",
-      "contribution_ko": "여러 구성 요소를 연결한 시스템 또는 파이프라인을 구현해 실제 사용과 반복 실험이 가능한 형태로 제시합니다. 특히 새로운 데이터와 환경으로의 일반화 성능을 검증하는 데 초점을 둡니다.",
-      "url": "https://arxiv.org/abs/2612.13673v1",
-      "published_at": "2026-12-08T18:53:15+00:00",
-      "date_label": "2026.12.08",
-      "authors": [
-        "Laurentiu-Georgian Vasilescu",
-        "Ritvik Gupta",
-        "Pavlos Andreadis"
-      ],
-      "keywords": [
-        "Foundation Models",
-        "Language Models",
-        "language model",
-        "large language model"
-      ],
-      "primary_topic": "Foundation Models",
-      "secondary_topic": "Language Models",
-      "primary_topic_ko": "파운데이션 모델",
-      "secondary_topic_ko": "언어 모델",
-      "classification_confidence": 0.74,
-      "matched_terms": [
-        "language model",
-        "large language model",
-        "llm"
-      ],
-      "importance_score": 89,
-      "importance_label": "핵심",
-      "importance_reason": "급상승 주제 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.13667",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
-      "summary": "Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode information that the model does not necessarily output. We test this gap on the Corr2Cause benchmark for two instruction-tuned models, by comparing what linear probes can recover from the hidden states against the models' own answers. From each model's final layer, we extract one hidden state after the premise, the hypothesis, and at the last token of the prompt. A linear probe is trained on 4,000 balanced training examples to predict the label. On the test set, hypothesis-end balanced accuracy is 91.2% for Llama-3.1-8B-Instruct and 88.3% for Qwen2.5-7B-Instruct. Both results exceed the performance of the models' behavioral answers. Llama itself predicts No for every test item (50.0% balanced accuracy), providing a dissociation between the behavior and the representation. This is also seen with Qwen, as its answers are near chance (53%, 95% interval 50.6-55.4%). These findings show that the answer is available to a linear decoder in both models, even when it is not reflected in their answers.",
-      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다.",
-      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 핵심 검증 대상은 언어 모델의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.13667v1",
-      "published_at": "2026-12-08T18:46:57+00:00",
-      "date_label": "2026.12.08",
-      "authors": [
-        "Mina Mikhael"
-      ],
-      "keywords": [
-        "Foundation Models",
-        "Language Models",
-        "language model"
-      ],
-      "primary_topic": "Foundation Models",
-      "secondary_topic": "Language Models",
-      "primary_topic_ko": "파운데이션 모델",
-      "secondary_topic_ko": "언어 모델",
-      "classification_confidence": 0.58,
-      "matched_terms": [
-        "language model"
-      ],
-      "importance_score": 88,
-      "importance_label": "핵심",
-      "importance_reason": "급상승 주제 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.13660",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Why Does Deep Learning Generalize? Coherent Fitting",
-      "summary": "Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting? We find a ratchet mechanism in which Cancellation Tension forces models to progress from simple, shared features to finer ones ahead of memorization--whereas random labels offer no shared features and jump straight to memorization. We call this process coherent fitting. To establish it, we begin with an inherent Kronecker structure that stratifies neural networks into nested stages, along which Cancellation Tension gates effective capacity regardless of width. To connect these stages to mild data assumptions that hold broadly in practice, we introduce two bridges between model and data: the Cross-Hessian and discrete holonomy. Together, they show how SGD pinches Cancellation Tension early in training and cross-entropy loss releases it stage by stage. Remarkably, this resolves the rethinking-generalization puzzle directly in the actual and practical setting of deep learning--without infinite-width limits, continuous-time or SDE approximations, full-batch assumptions, linear or squared-loss surrogates, or synthetic data generators--and the algebraic, variational, and discrete-dynamical core of all main theorems is machine-checked in Lean 4.",
-      "summary_ko": "학습 방법·이론 분야에 속하며 핵심 연구 주제는 일반 머신러닝입니다. 학습·평가용 데이터의 구성과 품질, 활용 방법을 핵심적으로 살펴봅니다.",
-      "motivation_ko": "새로운 데이터 분포에서도 성능이 유지되고 학습 결과를 재현할 수 있는 일반화가 핵심 과제입니다.",
-      "contribution_ko": "이론적 분석과 검증 가능한 조건을 제시해 방법이 작동하는 범위와 한계를 설명합니다. 특히 새로운 데이터와 환경으로의 일반화 성능을 검증하는 데 초점을 둡니다.",
-      "url": "https://arxiv.org/abs/2612.13660v1",
-      "published_at": "2026-12-08T18:41:26+00:00",
-      "date_label": "2026.12.08",
-      "authors": [
-        "Takuo Hamaguchi"
-      ],
-      "keywords": [
-        "Learning & Theory",
-        "General Machine Learning",
-        "deep learning",
-        "neural network"
-      ],
-      "primary_topic": "Learning & Theory",
-      "secondary_topic": "General Machine Learning",
-      "primary_topic_ko": "학습 방법·이론",
-      "secondary_topic_ko": "일반 머신러닝",
-      "classification_confidence": 0.834,
-      "matched_terms": [
-        "deep learning",
-        "neural network",
-        "generalization"
-      ],
-      "importance_score": 73,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.13658",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
-      "summary": "Coordinated communication between cortical regions relies on white matter (WM) structural connectivity, which makes up half of human brain volume and is vital for understanding development, aging, and disease. Advances in diffusion MRI (dMRI) and tractography allow in vivo mapping of major WM tracts across individuals. However, rapid literature growth and a lack of standardized reporting hinder automated information extraction. To address this, we developed a schema-based, LLM-driven WM extraction framework featuring a harmonized tract vocabulary derived from atlases, pipelines (e.g., TractSeg), and biomedical ontologies (Uberon, SNOMED CT). Evaluated on a manually annotated dataset of PubMed articles on dementia, our framework significantly improved tract extraction F1 scores by up to 18% across four of five LLMs (all q < 0.001). This demonstrates that vocabulary-guided LLM extraction can scale WM research synthesis, advancing large-scale meta-analysis.",
-      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 학습·평가용 데이터의 구성과 품질, 활용 방법을 핵심적으로 살펴봅니다.",
-      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다.",
-      "contribution_ko": "새 데이터셋 또는 데이터 구성 절차를 제시해 학습과 평가에 사용할 수 있는 재현 가능한 기반을 넓힙니다. 핵심 검증 대상은 언어 모델의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.13658v1",
-      "published_at": "2026-12-08T18:40:24+00:00",
-      "date_label": "2026.12.08",
-      "authors": [
-        "Stephen Kiilu",
-        "Kimberly L. Ray",
-        "Austin J. Leigh",
-        "Franco Pestilli"
-      ],
-      "keywords": [
-        "Foundation Models",
-        "Language Models",
-        "llm"
-      ],
-      "primary_topic": "Foundation Models",
-      "secondary_topic": "Language Models",
-      "primary_topic_ko": "파운데이션 모델",
-      "secondary_topic_ko": "언어 모델",
-      "classification_confidence": 0.58,
-      "matched_terms": [
-        "llm"
-      ],
-      "importance_score": 88,
-      "importance_label": "핵심",
-      "importance_reason": "급상승 주제 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.13657",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders",
-      "summary": "Collider simulations jointly encode whether an event is signal or background, the physics parameters governing signal events, and the kinematics used to define the signal regions. Standard pipelines with machine learning treat these as separate problems: training a classifier for signal detection, performing simulation-based inference for parameter estimation within a fixed region, and separately optimizing the region itself, despite all three coming from the same simulation and statistics. We introduce a region-aware framework that conditions a shared backbone on the signal region definition, so that signal detection, parameter inference, and region ranking come from a single model. This is amortized over both candidate regions and candidate parameters, so a single trained model serves any in-distribution candidate region without retraining. Its backbone also provides a starting point that can be adapted to a chosen region by fine-tuning with far less data than training from scratch. We test the approach on an idealized Gaussian bump-hunt, and on a more realistic non-resonant mono-jet dark matter search at the Large Hadron Collider. These results thus motivate a unified learning approach with collider simulations as we head towards building a foundation model for collider analysis in the near future.",
-      "summary_ko": "AI 시스템·평가 분야에 속하며 핵심 연구 주제는 평가·벤치마크입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "기존 지표가 실제 사용 능력과 실패 유형을 충분히 반영하지 못해 모델 간 공정한 비교가 어렵습니다.",
-      "contribution_ko": "여러 구성 요소를 연결한 시스템 또는 파이프라인을 구현해 실제 사용과 반복 실험이 가능한 형태로 제시합니다. 핵심 검증 대상은 평가·벤치마크의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.13657v1",
-      "published_at": "2026-12-08T18:38:55+00:00",
-      "date_label": "2026.12.08",
-      "authors": [
-        "Yong Sheng Koay",
-        "Thorsten Glüsenkamp",
-        "Stefano Moretti",
-        "Prashant Singh"
-      ],
-      "keywords": [
-        "AI Systems & Evaluation",
-        "Evaluation & Benchmarks",
-        "evaluation"
-      ],
-      "primary_topic": "AI Systems & Evaluation",
-      "secondary_topic": "Evaluation & Benchmarks",
-      "primary_topic_ko": "AI 시스템·평가",
-      "secondary_topic_ko": "평가·벤치마크",
-      "classification_confidence": 0.74,
-      "matched_terms": [
-        "evaluation"
-      ],
-      "importance_score": 77,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.13650",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "When Early Offline Evaluation Rejects Better Conversion Models",
-      "summary": "Conversion-rate models are often compared offline on recent clicks whose conversions are still arriving. Such comparisons favor the model with lower average logits on the pending conversions. On Criteo data with 30-day labels, a network trained with a delayed-feedback loss had the lower mature log loss in all 8 development and holdout windows, yet a comparison one day after each window rejected it every time. Inverse probability of censoring weighting and label imputation remove most of this bias, but each fails under conditions found in real data, and their residual error matters more as traffic grows. Using only information available at each decision, a rule that declares a winner only when both corrections agree beyond a bias margin chose wrongly in 2.5% of Criteo comparisons with 7-day labels, and only between nearly tied models, against 25.0% for direct comparison. In a 21-week e-commerce replay with 30-day labels, it never chose wrongly and decided 1.4 days sooner on average than an equally safe test on imputed labels after three days. Opposite shifts in conversion rate and delays can still mislead both corrections. Delayed feedback thus changes how such models should be evaluated, not just trained.",
-      "summary_ko": "AI 시스템·평가 분야에 속하며 핵심 연구 주제는 평가·벤치마크입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "기존 지표가 실제 사용 능력과 실패 유형을 충분히 반영하지 못해 모델 간 공정한 비교가 어렵습니다.",
-      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 핵심 검증 대상은 평가·벤치마크의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.13650v1",
-      "published_at": "2026-12-08T18:35:04+00:00",
-      "date_label": "2026.12.08",
-      "authors": [
-        "Zhe Dong"
-      ],
-      "keywords": [
-        "AI Systems & Evaluation",
-        "Evaluation & Benchmarks",
-        "evaluation"
-      ],
-      "primary_topic": "AI Systems & Evaluation",
-      "secondary_topic": "Evaluation & Benchmarks",
-      "primary_topic_ko": "AI 시스템·평가",
-      "secondary_topic_ko": "평가·벤치마크",
-      "classification_confidence": 0.74,
-      "matched_terms": [
-        "evaluation"
-      ],
-      "importance_score": 77,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.13645",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
-      "summary": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability methods. We address both challenges via inference-time steering. We apply a Sparse Autoencoder (SAE) based steering method that operates directly on weight vectors rather than activations, disentangling polysemantic features to precisely amplify target concepts without additional training data. Using OpenVLA-Libero10 on long-horizon tasks, we first benchmark prompt based and prior weight space steering baselines. Our proposed SAE based steering reduces execution time by 0.5-1.42 seconds and improves task success at certain steering strengths on LIBERO-10 for the concept \"fast\". Our work establishes the effectiveness of SAE-based weight-space steering framework for VLA models and surfaces fundamental asymmetries in concept controllability, offering key insights for safe, interpretable robot deployment. Code: https://github.com/sweta-98/RSAI_VLA_interp",
-      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 멀티모달 파운데이션 모델입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "텍스트·이미지·음성 간 표현을 정확히 정렬하고 서로 다른 입력을 근거 있게 결합하는 일이 여전히 어렵습니다. 실제 환경으로 옮겼을 때 발생하는 성능 저하를 줄이는 것이 핵심 동기입니다.",
-      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 핵심 검증 대상은 멀티모달 파운데이션 모델의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.13645v1",
-      "published_at": "2026-12-08T18:28:55+00:00",
-      "date_label": "2026.12.08",
-      "authors": [
-        "Sweta Jena",
-        "Shruthi Muthukumar",
-        "Adithya Casichetty Addepalli",
-        "Likhit Bhogadi",
-        "Ronit Jalihal",
-        "Hemang Jain",
-        "Ponnurangam Kumaraguru"
-      ],
-      "keywords": [
-        "Foundation Models",
-        "Multimodal Foundation Models",
-        "multimodal",
-        "vision language"
-      ],
-      "primary_topic": "Foundation Models",
-      "secondary_topic": "Multimodal Foundation Models",
-      "primary_topic_ko": "파운데이션 모델",
-      "secondary_topic_ko": "멀티모달 파운데이션 모델",
-      "classification_confidence": 0.834,
-      "matched_terms": [
-        "multimodal",
-        "vision language",
-        "vlm"
-      ],
-      "importance_score": 67,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.13644",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "The $G$--Equivariant Gromov--Wasserstein distance",
-      "summary": "For $p\\in[1,\\infty]$, we introduce the $G$--Equivariant Gromov--Wasserstein distance on metric measure spaces with a continuous $G$--action of a fixed topological group $G$ and a $G$--invariant probability measure, by restricting the Gromov--Wasserstein problem to couplings invariant under the diagonal $G$--action. We establish attainment and metricity up to $G$--isomorphism, study its geometric and topological properties and its behavior under changes of the acting group, develop lower bounds sensitive to symmetry, and give finite optimization formulations. Experiments on planar curves with different $C_2$--actions illustrate the lower bounds and finite optimization formulations.",
-      "summary_ko": "학습 방법·이론 분야에 속하며 핵심 연구 주제는 일반 머신러닝입니다. 새로운 방법과 실험 결과, 실제 활용 가능성을 중심으로 핵심 내용을 살펴봅니다.",
-      "motivation_ko": "새로운 데이터 분포에서도 성능이 유지되고 학습 결과를 재현할 수 있는 일반화가 핵심 과제입니다.",
-      "contribution_ko": "이론적 분석과 검증 가능한 조건을 제시해 방법이 작동하는 범위와 한계를 설명합니다. 핵심 검증 대상은 일반 머신러닝의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.13644v1",
-      "published_at": "2026-12-08T18:28:40+00:00",
-      "date_label": "2026.12.08",
-      "authors": [
-        "Facundo Mémoli",
-        "Tom Needham",
-        "Trung Nghia Nguyen"
-      ],
-      "keywords": [
-        "Learning & Theory",
-        "General Machine Learning",
-        "optimization"
-      ],
-      "primary_topic": "Learning & Theory",
-      "secondary_topic": "General Machine Learning",
-      "primary_topic_ko": "학습 방법·이론",
-      "secondary_topic_ko": "일반 머신러닝",
-      "classification_confidence": 0.58,
-      "matched_terms": [
-        "optimization"
-      ],
-      "importance_score": 71,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.13637",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
-      "summary": "Recent advances in text-image-to-video (TI2V) generation have transformed unrealistic outputs into visually convincing videos. Existing benchmarks primarily assess visual quality, temporal consistency, and physical plausibility. However, industrial task fidelity, structural integrity, and operational compliance remain under-evaluated by current benchmarks. To bridge this gap, we introduce FORGE-Bench, a benchmark for evaluating the industrial functional fidelity of video generation models. FORGE-Bench spans five industrial domains and evaluates six complementary dimensions: industrial logic and fact alignment, geometric integrity, physical plausibility, temporal consistency, reference and motion fidelity, and application usefulness. It comprises 500 carefully constructed text-image pairs and evaluates ten video generation models on the same tasks. Our evaluation uses evidence-grounded, axis-specific score caps for detected failures and scales the six-axis mean once by required-event coverage, accounting for missing essential events while preserving diagnostic scores. We further introduce weakness targets to support targeted analysis of model failure modes. Reaggregating complete cached judgments, the best-performing model achieves an event-gated overall score of 34.23 out of 100, averaged across its 500 tasks. Models struggle particularly with industrial logic and physical constraints, with mean event-gated axis scores of only 12.61 and 19.70 for industrial logic and fact alignment and physical plausibility, respectively.",
-      "summary_ko": "비전·생성 미디어 분야에 속하며 핵심 연구 주제는 비디오 생성입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "시간축의 움직임과 객체 일관성을 유지하면서도 고해상도 영상을 효율적으로 생성하기 어렵습니다.",
-      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 특히 안전성·강건성·신뢰성 측면의 실패를 줄이는 데 기여합니다.",
-      "url": "https://arxiv.org/abs/2612.13637v1",
-      "published_at": "2026-12-08T18:24:07+00:00",
-      "date_label": "2026.12.08",
-      "authors": [
-        "Donggang Li",
-        "Yifan Zhou",
-        "Peiyuan Zhang",
-        "Mingxin Liu",
-        "Xuanyi Zhou",
-        "Qibing Ren",
-        "Xue Yang"
-      ],
-      "keywords": [
-        "Vision & Generative Media",
-        "Video Generation",
-        "video generation",
-        "image-to-video"
-      ],
-      "primary_topic": "Vision & Generative Media",
-      "secondary_topic": "Video Generation",
-      "primary_topic_ko": "비전·생성 미디어",
-      "secondary_topic_ko": "비디오 생성",
-      "classification_confidence": 0.792,
-      "matched_terms": [
-        "video generation",
-        "image-to-video"
-      ],
-      "importance_score": 56,
-      "importance_label": "주목",
-      "importance_reason": "신규 논문 · 주요 연구 채널"
-    },
-    {
-      "external_id": "rss:nvidia-technical-blog:443576a3ac5ac732856db45e",
-      "type": "news",
-      "source": "NVIDIA Technical Blog",
-      "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
-      "summary": "Before assigning a workload to a GPU node or returning a repaired node to service, it’s essential to evaluate the node’s health. A single unhealthy node can...",
-      "summary_ko": "NVIDIA Technical Blog가 공개한 소식으로, 미분류 분야의 분류 검토 필요 변화에 초점을 둡니다. 새로운 방법과 실험 결과, 실제 활용 가능성을 중심으로 핵심 내용을 살펴봅니다.",
-      "motivation_ko": "새 연구 결과나 시스템이 기존 접근법의 어떤 한계를 해결하며 실제 적용에 어떤 변화를 만드는지 확인할 필요가 있습니다.",
-      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 핵심 검증 대상은 제안된 접근법의 성능과 실제 적용 가능성입니다.",
-      "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/",
-      "published_at": "2026-12-08T18:23:10+00:00",
-      "date_label": "2026.12.08",
-      "authors": [
-        "Kushal Shankar"
-      ],
-      "keywords": [
-        "Unclassified",
-        "Needs Review"
-      ],
-      "primary_topic": "Unclassified",
-      "secondary_topic": "Needs Review",
-      "primary_topic_ko": "미분류",
-      "secondary_topic_ko": "분류 검토 필요",
-      "classification_confidence": 0.18,
-      "matched_terms": [],
-      "importance_score": 46,
-      "importance_label": "일반",
-      "importance_reason": "주요 연구 채널"
-    },
-    {
-      "external_id": "arxiv:2612.13634",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Noise Schedule Tuning for Flow Matching",
-      "summary": "Flow matching is a major framework for generative modeling in AI, where the goal is to generate new data samples from the same distribution as training data. At a high level, flow matching generates data by transforming a Gaussian distribution into the data distribution through an ordinary differential equation (ODE). A key design choice is the noise schedule, which specifies the path of this transformation, and has a significant effect on performance. While there has been a growing body of work recently on how the noise schedule affects the error incurred by the numerical solver of the ODE, much less is understood about its interaction with training. In this paper, we study an emerging training approach for flow matching that we call train and tune. Under this approach, one first trains a model without committing to a particular noise schedule, and then uses separate tuning data to select a schedule on which the trained model performs well. We propose the first theoretical formulation of this tuning procedure as a statistical learning problem, which allows us to isolate the statistical complexity of noise schedule tuning from other sources of complexity in the flow matching pipeline. We focus on the following fundamental question: how much tuning data is needed to learn a near-optimal noise schedule? Our main result gives an upper bound on this sample complexity, establishing a first statistical foundation for noise schedule tuning. Our analysis brings together tools from reproducing kernel Hilbert space analysis, algebraic geometry, and statistical learning theory.",
-      "summary_ko": "비전·생성 미디어 분야에 속하며 핵심 연구 주제는 이미지 생성입니다. 새로운 방법과 실험 결과, 실제 활용 가능성을 중심으로 핵심 내용을 살펴봅니다.",
-      "motivation_ko": "생성 품질뿐 아니라 프롬프트 충실도, 세부 제어와 반복 생성의 일관성을 동시에 확보해야 합니다.",
-      "contribution_ko": "이론적 분석과 검증 가능한 조건을 제시해 방법이 작동하는 범위와 한계를 설명합니다. 핵심 검증 대상은 이미지 생성의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.13634v1",
-      "published_at": "2026-12-08T18:23:03+00:00",
-      "date_label": "2026.12.08",
-      "authors": [
-        "Maria-Florina Balcan",
-        "Nicholas M. Boffi",
-        "Andreas Kalavas",
-        "Weina Wang"
-      ],
-      "keywords": [
-        "Vision & Generative Media",
-        "Image Generation",
-        "flow matching"
-      ],
-      "primary_topic": "Vision & Generative Media",
-      "secondary_topic": "Image Generation",
-      "primary_topic_ko": "비전·생성 미디어",
-      "secondary_topic_ko": "이미지 생성",
-      "classification_confidence": 0.74,
-      "matched_terms": [
-        "flow matching"
-      ],
-      "importance_score": 55,
-      "importance_label": "주목",
-      "importance_reason": "신규 논문 · 주요 연구 채널"
-    },
-    {
-      "external_id": "arxiv:2612.13633",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Safe Deployment-Time Learning from Untrusted Users",
-      "summary": "An agent learning after deployment must get labels for novel classes from users. A practical pipeline, which we call DTL, checks each label against a vision-language model (VLM) and the agent's classifier, and asks a large language model (LLM) whether a new word is a synonym of a known one. These checks open two attack channels. An adversary who names a new class first and steers the LLM gets it absorbed by an existing one without a wrong label, misnaming up to 89.1% of its test images. One that shows only images the VLM accepts under a wrong name gets almost all false labels learned. We propose SafeDTL, where the agent's visual evidence decides: the learner consents before a label joins a known class, an LLM synonym verdict stays a proposal until images under both names look alike, and repeatedly refuted claims are removed. Given the best of several attacker strings in full, a real LLM (GPT-5.6 Terra) proves as steerable as our worst case, and prompt hardening leaves the channel open. Across four benchmarks, SafeDTL holds the first attack to at most 2.2% and camouflaged false labels to at most 26.2% (DTL: 95.0-100.0%), changing clean accuracy by -1.1 to +2.0 points.",
-      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다. 실제 환경으로 옮겼을 때 발생하는 성능 저하를 줄이는 것이 핵심 동기입니다.",
-      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 핵심 검증 대상은 언어 모델의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.13633v1",
-      "published_at": "2026-12-08T18:23:03+00:00",
-      "date_label": "2026.12.08",
-      "authors": [
-        "Derda Kaymak",
-        "Bing Liu"
-      ],
-      "keywords": [
-        "Foundation Models",
-        "Language Models",
-        "language model",
-        "large language model"
-      ],
-      "primary_topic": "Foundation Models",
-      "secondary_topic": "Language Models",
-      "primary_topic_ko": "파운데이션 모델",
-      "secondary_topic_ko": "언어 모델",
-      "classification_confidence": 0.74,
-      "matched_terms": [
-        "language model",
-        "large language model",
-        "llm"
-      ],
-      "importance_score": 89,
-      "importance_label": "핵심",
-      "importance_reason": "급상승 주제 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.13629",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Engineering Markov Blankets for Clinical Triage: Triadic Active Inference Analysis of Interactive Scheduling Artifacts",
-      "summary": "Interactive decision-support systems in safety-critical domains such as Emergency Department (ED) triage are usually evaluated through aggregate throughput metrics. In this paper, we formulate a general computational interaction model for auditing interactive scheduling artifacts as an asymmetric triadic Active Inference system. We couple a Designer (policy architect), an Artifact (triage scheduling interface), and Users (four parallel clinician archetypes) under the DAU framework across interlocked Markov blankets. Grounded in active inference, our framework formalizes interface calibration as sensory likelihood precision and quantifies mutual predictability via the bidirectional Synchronization Index (SI), Variational Free Energy (VFE), and Expected Free Energy (EFE) decomposed into epistemic and pragmatic components. We instantiate and evaluate the model on an anonymized corpus of $N = 29$ interactive ED scheduling artifacts, contrasting the strongest calibrated implementation against the weakest misaligned implementation. Across 30 stochastic surge seeds (24 patients, 2 treatment rooms), the strongest implementation reduces critical high-priority transfers by nearly 11 times, while sustaining 20-23% higher Synchronization Index across all clinician profiles. On the other hand, the weakest increases equity distress by a factor of three, and doubles cognitive overload. A systematic blanket-noise sweep demonstrates a generalizable, monotonic relationship between interface likelihood noise, synchronization collapse, and operator precision rigidity.",
-      "summary_ko": "과학·산업 응용 분야에 속하며 핵심 연구 주제는 생명과학·헬스케어입니다. 모델의 안전성, 신뢰성 및 예상하지 못한 입력에 대한 대응을 분석합니다.",
-      "motivation_ko": "임상·생물 데이터의 희소성 및 기관 간 차이 때문에 높은 정확도와 안전한 일반화가 요구됩니다.",
-      "contribution_ko": "새 데이터셋 또는 데이터 구성 절차를 제시해 학습과 평가에 사용할 수 있는 재현 가능한 기반을 넓힙니다. 특히 안전성·강건성·신뢰성 측면의 실패를 줄이는 데 기여합니다.",
-      "url": "https://arxiv.org/abs/2612.13629v1",
-      "published_at": "2026-12-08T18:15:34+00:00",
-      "date_label": "2026.12.08",
-      "authors": [
-        "Cumhur Erkut",
-        "Daniel Zielasko"
-      ],
-      "keywords": [
-        "Science & Applications",
-        "Biology & Healthcare",
-        "clinical"
-      ],
-      "primary_topic": "Science & Applications",
-      "secondary_topic": "Biology & Healthcare",
-      "primary_topic_ko": "과학·산업 응용",
-      "secondary_topic_ko": "생명과학·헬스케어",
-      "classification_confidence": 0.74,
-      "matched_terms": [
-        "clinical"
-      ],
-      "importance_score": 55,
-      "importance_label": "주목",
-      "importance_reason": "신규 논문 · 주요 연구 채널"
-    },
-    {
-      "external_id": "arxiv:2612.13627",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Blaze: Portable ML Compilation From Plain Loops for Humans and Agents",
-      "summary": "Machine learning operators are simple mathematical loops, yet fast execution depends on hardware-specific memory hierarchies, matrix instructions, and thread synchronization. Existing kernel languages mix these hardware details directly into operator source code: changing a tile size forces coordinated edits across pointer math, shared-memory swizzles, and barriers, leaving memory safety and backward passes unverified and locked to a single vendor. We present Blaze, a typed loop language (.blz), declarative schedule language (Lum, .lum), and MLIR compiler targeting six native backends: NVIDIA CUDA/PTX, AMD ROCm/HSACO, Apple Metal, Arm SME, x86-64/NEON CPUs, and the Apple Neural Engine (ANE). Blaze lowers plain scalar loops over typed views and a 23-format quantization registry into one hardware-neutral tile program (blaze_tile.program), differentiating loops ahead of fusion (--autodiff) and scheduling execution pipelines (blaze_tile.pipeline) from probed hardware tables. Four verification stages guard compilation and execution (checkpoint header checks via verify-spec, 22 hash-anchored Lean 4 compiler theorems, per-compile Z3 and IR checks via --verify, and dual-emitted float64 shadow runs), producing standalone C-ABI shared libraries with @graph capture and replay. Across NVIDIA Blackwell and Ada GPUs, AMD Instinct MI350X, Apple Silicon, and x86-64 CPUs with zero vendor math libraries linked, Blaze matches or outperforms specialized inference engines, torch.compile (TorchInductor), and on-device training frameworks, while enabling live C++17 online speculative draft training and compact, safe schedule search for coding agents.",
-      "summary_ko": "AI 시스템·평가 분야에 속하며 핵심 연구 주제는 최적화·압축입니다. 에이전트의 계획, 도구 선택과 실행 과정의 정확성·안정성을 살펴봅니다.",
-      "motivation_ko": "모델 크기와 비용을 줄이면 정확도와 강건성이 함께 저하될 수 있는 절충 문제가 있습니다.",
-      "contribution_ko": "이론적 분석과 검증 가능한 조건을 제시해 방법이 작동하는 범위와 한계를 설명합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
-      "url": "https://arxiv.org/abs/2612.13627v1",
-      "published_at": "2026-12-08T18:14:05+00:00",
-      "date_label": "2026.12.08",
-      "authors": [
-        "Manjeet Singh"
-      ],
-      "keywords": [
-        "AI Systems & Evaluation",
-        "Optimization & Compression",
-        "quantization"
-      ],
-      "primary_topic": "AI Systems & Evaluation",
-      "secondary_topic": "Optimization & Compression",
-      "primary_topic_ko": "AI 시스템·평가",
-      "secondary_topic_ko": "최적화·압축",
-      "classification_confidence": 0.58,
-      "matched_terms": [
-        "quantization"
-      ],
-      "importance_score": 54,
-      "importance_label": "주목",
-      "importance_reason": "신규 논문 · 주요 연구 채널"
-    },
-    {
-      "external_id": "arxiv:2612.13625",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensing Reasoning",
-      "summary": "Ultra-high-resolution remote sensing reasoning poses a distinctive challenge for foundation models: critical evidence is often small, sparse, and spatially distributed across a broad visual field. Answering such questions requires not only locating task-relevant regions, but also integrating them according to the intent of the question. Many existing approaches rely on early token pruning or post-hoc test-time refinement, potentially discarding useful evidence before reasoning or introducing additional visual exploration during inference. In this work, we present FOVIS, a new framework that enables native selective computation for ultra-high-resolution remote sensing imagery. Inspired by human foveal vision, FOVIS introduces Foveated Attention, which organizes visual tokens into 2D spatial chunks and focuses computation on a small set of task-relevant ones. At its core, Foveal Routing combines affinity-based scoring for query--chunk relevance estimation with intent-guided scoring to steer attention toward regions emphasized by the question. This gives the model an intrinsic mechanism to couple visual evidence grounding with reasoning. To better evaluate this capability, we introduce R$^3$-VQA, a reasoning-oriented visual question answering benchmark for ultra-high-resolution remote sensing, comprising 2K samples across 5 reasoning types. Built on Qwen3-VL-8B, FOVIS achieves the highest scores on three existing UHR remote sensing benchmarks and R$^3$-VQA, and improves the four-benchmark average by 18.7\\% relative to its base model, while maintaining competitive inference efficiency.",
-      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 추론·인퍼런스입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "여러 단계의 추론에서는 작은 오류가 누적되며, 답이 맞더라도 추론 과정의 검증 가능성이 낮다는 한계가 있습니다.",
-      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 핵심 검증 대상은 추론·인퍼런스의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.13625v1",
-      "published_at": "2026-12-08T18:13:32+00:00",
-      "date_label": "2026.12.08",
-      "authors": [
-        "Yunqi Zhou",
-        "Chengjie Jiang",
-        "Haowen Zheng",
-        "Xitian Wang",
-        "Shouzheng Xu",
-        "Zexing Long",
-        "Letian Shi",
-        "Xiaofeng Fan",
-        "Jiafeng Yan",
-        "Sihang Zhao",
-        "Chun Yuan",
-        "Jing Li"
-      ],
-      "keywords": [
-        "Foundation Models",
-        "Reasoning & Inference",
-        "reasoning"
-      ],
-      "primary_topic": "Foundation Models",
-      "secondary_topic": "Reasoning & Inference",
-      "primary_topic_ko": "파운데이션 모델",
-      "secondary_topic_ko": "추론·인퍼런스",
-      "classification_confidence": 0.74,
-      "matched_terms": [
-        "reasoning"
-      ],
-      "importance_score": 66,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.13623",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated",
-      "summary": "Researchers increasingly use automated toxicity scores from Perspective API, moderation endpoints, guard models, open classifiers, and LLM judges to evaluate language models and measure harmful speech. Each score depends on a tool, its version, and its configuration, yet published studies mostly present scores as a property of the text. As Perspective shuts down at the end of 2026 and researchers move to other instruments, we ask under which conditions published results can still be validated. We argue that a score must be identifiable (named at the version, checkpoint, or query date) and reproducible (obtainable again, or archived with its text) before its validity can be assessed. We test these conditions in three studies. First, a census of 8,215 papers with 21,729 instrument uses shows that only 11.3% of uses are identifiable and 6.8% also report the configuration needed to reproduce them; excluding in-house models, only 24% are identifiable. Second, rescoring 52 datasets with archived scores shows that proprietary instruments drift without having a version (Perspective's German scores fell by 0.32 since 2024) and that instruments hardly separate the constructs they claim to measure. Third, a survey of 177 authors shows that most recorded instrument versions but did not report them, only 37% can still reproduce their own measurements, 53% assume scores from the same instrument are comparable over time, and 23% knew of Perspective's shutdown. These findings inform ToxTrace, a reporting schema that links every score to its instrument, version or query date, configuration, and construct, and converts to existing evaluation metadata formats. We release 386 million scores on 17 million texts from 520 datasets in this schema. We discuss the results in light of AI evaluation validity, claims of measurement universality, and corporate power over evaluation infrastructure.",
-      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다.",
-      "contribution_ko": "기존 연구를 방법·평가 기준·미해결 과제로 체계화해 후속 연구가 비교 가능한 공통 지도를 제공합니다. 핵심 검증 대상은 언어 모델의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.13623v1",
-      "published_at": "2026-12-08T18:12:27+00:00",
-      "date_label": "2026.12.08",
-      "authors": [
-        "David Hartmann",
-        "Anna Ricarda Luther",
-        "LK Seiling",
-        "Dimitri Staufer",
-        "Manuel Tonneau",
-        "Jan Batzner"
-      ],
-      "keywords": [
-        "Foundation Models",
-        "Language Models",
-        "language model",
-        "llm"
-      ],
-      "primary_topic": "Foundation Models",
-      "secondary_topic": "Language Models",
-      "primary_topic_ko": "파운데이션 모델",
-      "secondary_topic_ko": "언어 모델",
-      "classification_confidence": 0.674,
-      "matched_terms": [
-        "language model",
-        "llm"
-      ],
-      "importance_score": 89,
-      "importance_label": "핵심",
-      "importance_reason": "급상승 주제 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.13621",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "SimNet++: From Real Captures to Physically Interactive Worlds",
-      "summary": "Real scenes capture how people use space through small objects, movable parts, and cluttered arrangements shaped by their interactions. Reconstructing these scenes requires recovering the detailed geometry as well as physical structure reflecting these complex arrangements in these real observations. We introduce SimNet++, a dataset reconstructed from all 1006 ScanNet++ scenes as physically interactive twins, with instance, part, articulation, material, and physical property annotations. From a multi-view image capture of a scene, we reconstruct it as an editable, part-based scene program. The scene programs are constructed by multimodal LLM agents orchestrated to create reusable part-based object programs specifying objects, parts, joints, and physical properties. To achieve accurate alignment to the real observations, we introduce a part-aware geometric alignment to fit rigid alignment, joint states, and local nonrigid corrections. To produce physically interactive reconstructions, we use observation-grounded physical refinement, combining visual, geometric, and physical checks to guide reconstruction at both object and scene levels, addressing penetration, instability, and articulation motion.",
-      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 학습·평가용 데이터의 구성과 품질, 활용 방법을 핵심적으로 살펴봅니다.",
-      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다.",
-      "contribution_ko": "새 데이터셋 또는 데이터 구성 절차를 제시해 학습과 평가에 사용할 수 있는 재현 가능한 기반을 넓힙니다. 특히 안전성·강건성·신뢰성 측면의 실패를 줄이는 데 기여합니다.",
-      "url": "https://arxiv.org/abs/2612.13621v1",
-      "published_at": "2026-12-08T18:09:38+00:00",
-      "date_label": "2026.12.08",
-      "authors": [
-        "Quan Meng",
-        "Snehal Jauhri",
-        "Angela Dai"
-      ],
-      "keywords": [
-        "Foundation Models",
-        "Language Models",
-        "llm"
-      ],
-      "primary_topic": "Foundation Models",
-      "secondary_topic": "Language Models",
-      "primary_topic_ko": "파운데이션 모델",
-      "secondary_topic_ko": "언어 모델",
-      "classification_confidence": 0.58,
-      "matched_terms": [
-        "llm"
-      ],
-      "importance_score": 88,
-      "importance_label": "핵심",
-      "importance_reason": "급상승 주제 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.13616",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "A Taxonomy of Remote Support Functions for Passenger Road Vehicle Fleets",
-      "summary": "Remote humans in passenger-vehicle fleets perform safety-relevant functions that standards and regulations name and bound inconsistently. This paper derives a taxonomy of remote support functions by asking three questions of each documented situation in which a remote human is engaged: what the remote agent does, upon whom or what the behaviour acts, and by what means it reaches them. The questions are applied to an inventory of 38 such situations, of which 37 fall within the declared scope (human agents supporting a commercial passenger-fleet operation as it runs, through remote perception). The resulting taxonomy comprises i) five classes of remote support function (monitoring, advisory, coordination, fleet management and remote driving), ii) sub-classes within each class, formed by a stated principle, iii) seven boundary rules that decide which of two neighbouring classes a case belongs to, iv) an eleven-relation interaction layer recording how work passes between classes, and v) for each class, a name for the work and a name for the agent who performs it, assigned under naming rules declared in advance. Explicit distinctness, falsification, and scoping rules make the classification auditable and extensible. Illustrative applications show how qualifications, training, records and empirical reporting could be specified for each function.",
-      "summary_ko": "로보틱스·의사결정 AI 분야에 속하며 핵심 연구 주제는 로보틱스·조작입니다. 에이전트의 계획, 도구 선택과 실행 과정의 정확성·안정성을 살펴봅니다.",
-      "motivation_ko": "시뮬레이션과 실제 환경의 차이, 장기 행동 계획의 오차 때문에 로봇 정책을 현실에 안정적으로 적용하기 어렵습니다.",
-      "contribution_ko": "기존 연구를 방법·평가 기준·미해결 과제로 체계화해 후속 연구가 비교 가능한 공통 지도를 제공합니다. 특히 안전성·강건성·신뢰성 측면의 실패를 줄이는 데 기여합니다.",
-      "url": "https://arxiv.org/abs/2612.13616v1",
-      "published_at": "2026-12-08T18:08:13+00:00",
-      "date_label": "2026.12.08",
-      "authors": [
-        "Trusna Meher",
-        "Soyeon Kim",
-        "Mariat James Elizebeth",
-        "Siddartha Khastgir",
-        "Paul Jennings"
-      ],
-      "keywords": [
-        "Embodied & Decision AI",
-        "Robotics & Manipulation",
-        "cs.RO"
-      ],
-      "primary_topic": "Embodied & Decision AI",
-      "secondary_topic": "Robotics & Manipulation",
-      "primary_topic_ko": "로보틱스·의사결정 AI",
-      "secondary_topic_ko": "로보틱스·조작",
-      "classification_confidence": 0.38,
-      "matched_terms": [
-        "cs.RO"
-      ],
-      "importance_score": 72,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.13614",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2",
-      "summary": "We present Bineric Heimdal, a model that masks personal data (PII) in text before it reaches any LLM, and puts the real values back in the answer, in 25 European languages. On REDACT, a third-party benchmark, in its 13 European languages, Heimdal leaves 7.9% of personal-data characters visible, against 12.9% for GLiNER2 and 16.0% for OpenAI privacy-filter, and it is the lowest of all six models we tested in every one of the 13 languages. On every benchmark we used, it leaks less than GLiNER2 and at most half as much as OpenAI privacy-filter, including on Gretel multilingual and on nor-check, a new Norwegian benchmark. It is not best everywhere: bardsai v3 wins on Gretel English, its own training distribution, and all benchmarks are synthetic. We describe a fair evaluation protocol, report paired confidence intervals, and show where Heimdal still loses.",
-      "summary_ko": "AI 시스템·평가 분야에 속하며 핵심 연구 주제는 평가·벤치마크입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "기존 지표가 실제 사용 능력과 실패 유형을 충분히 반영하지 못해 모델 간 공정한 비교가 어렵습니다.",
-      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 특히 안전성·강건성·신뢰성 측면의 실패를 줄이는 데 기여합니다.",
-      "url": "https://arxiv.org/abs/2612.13614v1",
-      "published_at": "2026-12-08T18:04:59+00:00",
-      "date_label": "2026.12.08",
-      "authors": [
-        "Umair Mehmood Imam"
-      ],
-      "keywords": [
-        "AI Systems & Evaluation",
-        "Evaluation & Benchmarks",
-        "benchmark",
-        "evaluation"
-      ],
-      "primary_topic": "AI Systems & Evaluation",
-      "secondary_topic": "Evaluation & Benchmarks",
-      "primary_topic_ko": "AI 시스템·평가",
-      "secondary_topic_ko": "평가·벤치마크",
-      "classification_confidence": 0.674,
-      "matched_terms": [
-        "benchmark",
-        "evaluation"
-      ],
-      "importance_score": 77,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
     }
   ],
   "conferences": [
@@ -12674,9 +12576,9 @@ window.RESEARCH_DATA = {
     {
       "name": "arXiv",
       "kind": "논문",
-      "status": "정상",
-      "count": 80,
-      "message": ""
+      "status": "오류",
+      "count": 0,
+      "message": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "arXiv History · 2022",
