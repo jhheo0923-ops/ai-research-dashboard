@@ -1,39 +1,39 @@
 window.RESEARCH_DATA = {
-  "generated_at": "2026-12-25T02:43:32+00:00",
+  "generated_at": "2026-12-26T02:31:47+00:00",
   "metrics": {
-    "today": 29,
-    "papers": 4850,
+    "today": 0,
+    "papers": 4930,
     "news": 1007,
     "conferences": 12
   },
   "briefing": [
     {
-      "title": "Language Models, 최근 신호 76건",
-      "summary": "2개 출처에서 관련 흐름이 포착됐습니다. 대표 자료: What Really Changes When a Language Model Unlearns a Skill?",
+      "title": "Language Models, 최근 신호 95건",
+      "summary": "2개 출처에서 관련 흐름이 포착됐습니다. 대표 자료: One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
       "tags": [
         "FOUNDATION MODELS",
         "LANGUAGE MODELS"
       ]
     },
     {
-      "title": "General Machine Learning, 최근 신호 38건",
-      "summary": "2개 출처에서 관련 흐름이 포착됐습니다. 대표 자료: Dual-Interaction Wave Dynamics: Phase-Coherent Interference and Dissipative Integration in Computational Wave Systems",
+      "title": "General Machine Learning, 최근 신호 45건",
+      "summary": "2개 출처에서 관련 흐름이 포착됐습니다. 대표 자료: Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent",
       "tags": [
         "LEARNING & THEORY",
         "GENERAL MACHINE LEARNING"
       ]
     },
     {
-      "title": "Evaluation & Benchmarks, 최근 신호 41건",
-      "summary": "1개 출처에서 관련 흐름이 포착됐습니다. 대표 자료: Should You Train Your Surgical VFM? An Empirical Study of Freezing, Finetuning, and In-Domain Pretraining",
+      "title": "Evaluation & Benchmarks, 최근 신호 51건",
+      "summary": "1개 출처에서 관련 흐름이 포착됐습니다. 대표 자료: Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
       "tags": [
         "AI SYSTEMS & EVALUATION",
         "EVALUATION & BENCHMARKS"
       ]
     },
     {
-      "title": "Robotics & Manipulation, 최근 신호 32건",
-      "summary": "1개 출처에서 관련 흐름이 포착됐습니다. 대표 자료: The cost of repeated robot reconfiguration: an experimental comparison of imitation learning and conventional programming",
+      "title": "Robotics & Manipulation, 최근 신호 41건",
+      "summary": "1개 출처에서 관련 흐름이 포착됐습니다. 대표 자료: Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
       "tags": [
         "EMBODIED & DECISION AI",
         "ROBOTICS & MANIPULATION"
@@ -46,16 +46,16 @@ window.RESEARCH_DATA = {
       "secondary": "Language Models",
       "label": "Language Models",
       "score": 100,
-      "delta": "→ 유지",
-      "count": 76
+      "delta": "↗ 1.2×",
+      "count": 95
     },
     {
       "primary": "Learning & Theory",
       "secondary": "General Machine Learning",
       "label": "General Machine Learning",
-      "score": 63,
-      "delta": "↗ 1.1×",
-      "count": 38
+      "score": 59,
+      "delta": "↗ 1.3×",
+      "count": 45
     },
     {
       "primary": "AI Systems & Evaluation",
@@ -63,23 +63,31 @@ window.RESEARCH_DATA = {
       "label": "Evaluation & Benchmarks",
       "score": 58,
       "delta": "→ 유지",
-      "count": 41
+      "count": 51
     },
     {
       "primary": "Embodied & Decision AI",
       "secondary": "Robotics & Manipulation",
       "label": "Robotics & Manipulation",
-      "score": 47,
+      "score": 49,
       "delta": "→ 유지",
-      "count": 32
+      "count": 41
     },
     {
       "primary": "Foundation Models",
       "secondary": "Agents & Tool Use",
       "label": "Agents & Tool Use",
-      "score": 46,
+      "score": 45,
       "delta": "→ 유지",
-      "count": 29
+      "count": 36
+    },
+    {
+      "primary": "Foundation Models",
+      "secondary": "Reasoning & Inference",
+      "label": "Reasoning & Inference",
+      "score": 34,
+      "delta": "↗ 1.2×",
+      "count": 19
     },
     {
       "primary": "Foundation Models",
@@ -87,39 +95,25 @@ window.RESEARCH_DATA = {
       "label": "Multimodal Foundation Models",
       "score": 34,
       "delta": "→ 유지",
-      "count": 16
-    },
-    {
-      "primary": "Foundation Models",
-      "secondary": "Reasoning & Inference",
-      "label": "Reasoning & Inference",
-      "score": 34,
-      "delta": "→ 유지",
-      "count": 15
+      "count": 20
     },
     {
       "primary": "Embodied & Decision AI",
       "secondary": "Reinforcement Learning",
       "label": "Reinforcement Learning",
-      "score": 31,
-      "delta": "↗ 1.3×",
-      "count": 10
+      "score": 30,
+      "delta": "↗ 1.5×",
+      "count": 12
     }
   ],
   "statistics": {
     "kpis": {
       "archived_items": 5000,
-      "active_sources": 23,
-      "unique_authors": 20555,
+      "active_sources": 20,
+      "unique_authors": 20732,
       "classified_percent": 93
     },
     "daily_volume": [
-      {
-        "day": "2026-11-28",
-        "count": 1,
-        "papers": 0,
-        "news": 1
-      },
       {
         "day": "2026-11-29",
         "count": 0,
@@ -272,12 +266,18 @@ window.RESEARCH_DATA = {
       },
       {
         "day": "2026-12-24",
-        "count": 60,
-        "papers": 60,
+        "count": 140,
+        "papers": 140,
         "news": 0
       },
       {
         "day": "2026-12-25",
+        "count": 0,
+        "papers": 0,
+        "news": 0
+      },
+      {
+        "day": "2026-12-26",
         "count": 0,
         "papers": 0,
         "news": 0
@@ -286,21 +286,21 @@ window.RESEARCH_DATA = {
     "types": [
       {
         "type": "paper",
-        "count": 4420
+        "count": 4425
       },
       {
         "type": "news",
-        "count": 580
+        "count": 575
       }
     ],
     "sources": [
       {
         "source": "arXiv",
-        "count": 4420
+        "count": 4425
       },
       {
         "source": "OpenAI News",
-        "count": 224
+        "count": 221
       },
       {
         "source": "NVIDIA Technical Blog",
@@ -308,11 +308,11 @@ window.RESEARCH_DATA = {
       },
       {
         "source": "Hugging Face",
-        "count": 124
+        "count": 123
       },
       {
         "source": "Google DeepMind",
-        "count": 37
+        "count": 36
       },
       {
         "source": "Microsoft Research",
@@ -334,7 +334,7 @@ window.RESEARCH_DATA = {
     "taxonomy": [
       {
         "primary": "Foundation Models",
-        "count": 1762,
+        "count": 1766,
         "secondaries": [
           {
             "secondary": "Language Models",
@@ -342,15 +342,15 @@ window.RESEARCH_DATA = {
           },
           {
             "secondary": "Agents & Tool Use",
-            "count": 371
+            "count": 375
           },
           {
             "secondary": "Multimodal Foundation Models",
-            "count": 229
+            "count": 228
           },
           {
             "secondary": "Reasoning & Inference",
-            "count": 209
+            "count": 210
           },
           {
             "secondary": "Retrieval & Memory",
@@ -360,15 +360,15 @@ window.RESEARCH_DATA = {
       },
       {
         "primary": "AI Systems & Evaluation",
-        "count": 764,
+        "count": 766,
         "secondaries": [
           {
             "secondary": "Evaluation & Benchmarks",
-            "count": 617
+            "count": 622
           },
           {
             "secondary": "Optimization & Compression",
-            "count": 105
+            "count": 103
           },
           {
             "secondary": "Data & Synthetic Data",
@@ -376,7 +376,7 @@ window.RESEARCH_DATA = {
           },
           {
             "secondary": "Efficient Training & Inference",
-            "count": 14
+            "count": 13
           },
           {
             "secondary": "Infrastructure & Hardware",
@@ -386,15 +386,15 @@ window.RESEARCH_DATA = {
       },
       {
         "primary": "Embodied & Decision AI",
-        "count": 738,
+        "count": 740,
         "secondaries": [
           {
             "secondary": "Robotics & Manipulation",
-            "count": 501
+            "count": 505
           },
           {
             "secondary": "Reinforcement Learning",
-            "count": 127
+            "count": 125
           },
           {
             "secondary": "World Models",
@@ -408,7 +408,7 @@ window.RESEARCH_DATA = {
       },
       {
         "primary": "Learning & Theory",
-        "count": 610,
+        "count": 605,
         "secondaries": [
           {
             "secondary": "General Machine Learning",
@@ -416,15 +416,15 @@ window.RESEARCH_DATA = {
           },
           {
             "secondary": "Representation & Self-Supervision",
-            "count": 42
+            "count": 39
           },
           {
             "secondary": "Graph ML",
-            "count": 36
+            "count": 35
           },
           {
             "secondary": "Continual & Federated",
-            "count": 31
+            "count": 30
           },
           {
             "secondary": "Causal & Probabilistic",
@@ -434,15 +434,15 @@ window.RESEARCH_DATA = {
       },
       {
         "primary": "Vision & Generative Media",
-        "count": 436,
+        "count": 438,
         "secondaries": [
           {
             "secondary": "Perception & Recognition",
-            "count": 148
+            "count": 149
           },
           {
             "secondary": "Image Generation",
-            "count": 140
+            "count": 141
           },
           {
             "secondary": "Video Generation",
@@ -450,27 +450,27 @@ window.RESEARCH_DATA = {
           },
           {
             "secondary": "3D & Spatial",
-            "count": 66
+            "count": 67
           },
           {
             "secondary": "Vision-Language",
-            "count": 9
+            "count": 8
           }
         ]
       },
       {
         "primary": "Unclassified",
-        "count": 341,
+        "count": 336,
         "secondaries": [
           {
             "secondary": "Needs Review",
-            "count": 341
+            "count": 336
           }
         ]
       },
       {
         "primary": "Trustworthy AI",
-        "count": 231,
+        "count": 229,
         "secondaries": [
           {
             "secondary": "Safety & Alignment",
@@ -478,7 +478,7 @@ window.RESEARCH_DATA = {
           },
           {
             "secondary": "Robustness & Security",
-            "count": 88
+            "count": 86
           },
           {
             "secondary": "Interpretability",
@@ -496,15 +496,15 @@ window.RESEARCH_DATA = {
       },
       {
         "primary": "Science & Applications",
-        "count": 118,
+        "count": 120,
         "secondaries": [
           {
             "secondary": "Biology & Healthcare",
-            "count": 63
+            "count": 64
           },
           {
             "secondary": "Climate & Earth",
-            "count": 28
+            "count": 29
           },
           {
             "secondary": "Recommenders & Search",
@@ -534,7 +534,7 @@ window.RESEARCH_DATA = {
         124695,
         164861,
         198004,
-        265943
+        266730
       ],
       "series": [
         {
@@ -546,7 +546,7 @@ window.RESEARCH_DATA = {
             21741,
             33036,
             45098,
-            65143
+            65383
           ],
           "shares": [
             15.0,
@@ -555,7 +555,7 @@ window.RESEARCH_DATA = {
             22.8,
             24.5
           ],
-          "latest_count": 65143,
+          "latest_count": 65383,
           "delta_pp": 36.5,
           "direction": "증가",
           "source_url": "https://arxiv.org/list/cs.AI/2026"
@@ -569,7 +569,7 @@ window.RESEARCH_DATA = {
             32898,
             39819,
             46097,
-            60486
+            60663
           ],
           "shares": [
             29.0,
@@ -578,7 +578,7 @@ window.RESEARCH_DATA = {
             23.3,
             22.7
           ],
-          "latest_count": 60486,
+          "latest_count": 60663,
           "delta_pp": 15.8,
           "direction": "증가",
           "source_url": "https://arxiv.org/list/cs.LG/2026"
@@ -592,16 +592,16 @@ window.RESEARCH_DATA = {
             24403,
             30676,
             35025,
-            43205
+            43358
           ],
           "shares": [
             19.9,
             19.6,
             18.6,
             17.7,
-            16.2
+            16.3
           ],
-          "latest_count": 43205,
+          "latest_count": 43358,
           "delta_pp": 14.2,
           "direction": "증가",
           "source_url": "https://arxiv.org/list/cs.CV/2026"
@@ -615,7 +615,7 @@ window.RESEARCH_DATA = {
             13565,
             20654,
             23696,
-            30020
+            30132
           ],
           "shares": [
             9.1,
@@ -624,7 +624,7 @@ window.RESEARCH_DATA = {
             12.0,
             11.3
           ],
-          "latest_count": 30020,
+          "latest_count": 30132,
           "delta_pp": 14.7,
           "direction": "증가",
           "source_url": "https://arxiv.org/list/cs.CL/2026"
@@ -638,7 +638,7 @@ window.RESEARCH_DATA = {
             6737,
             8663,
             10564,
-            18113
+            18147
           ],
           "shares": [
             5.3,
@@ -647,7 +647,7 @@ window.RESEARCH_DATA = {
             5.3,
             6.8
           ],
-          "latest_count": 18113,
+          "latest_count": 18147,
           "delta_pp": 21.9,
           "direction": "증가",
           "source_url": "https://arxiv.org/list/cs.RO/2026"
@@ -661,7 +661,7 @@ window.RESEARCH_DATA = {
             5178,
             6547,
             7926,
-            11506
+            11524
           ],
           "shares": [
             4.5,
@@ -670,7 +670,7 @@ window.RESEARCH_DATA = {
             4.0,
             4.3
           ],
-          "latest_count": 11506,
+          "latest_count": 11524,
           "delta_pp": 21.1,
           "direction": "증가",
           "source_url": "https://arxiv.org/list/cs.CR/2026"
@@ -684,7 +684,7 @@ window.RESEARCH_DATA = {
             5326,
             5901,
             6406,
-            7892
+            7913
           ],
           "shares": [
             5.0,
@@ -693,7 +693,7 @@ window.RESEARCH_DATA = {
             3.2,
             3.0
           ],
-          "latest_count": 7892,
+          "latest_count": 7913,
           "delta_pp": 8.6,
           "direction": "증가",
           "source_url": "https://arxiv.org/list/stat.ML/2026"
@@ -707,7 +707,7 @@ window.RESEARCH_DATA = {
             3698,
             5405,
             6517,
-            7833
+            7842
           ],
           "shares": [
             2.5,
@@ -716,7 +716,7 @@ window.RESEARCH_DATA = {
             3.3,
             2.9
           ],
-          "latest_count": 7833,
+          "latest_count": 7842,
           "delta_pp": 20.6,
           "direction": "증가",
           "source_url": "https://arxiv.org/list/cs.HC/2026"
@@ -730,7 +730,7 @@ window.RESEARCH_DATA = {
             3045,
             4111,
             5064,
-            5906
+            5914
           ],
           "shares": [
             2.2,
@@ -739,7 +739,7 @@ window.RESEARCH_DATA = {
             2.6,
             2.2
           ],
-          "latest_count": 5906,
+          "latest_count": 5914,
           "delta_pp": 23.2,
           "direction": "증가",
           "source_url": "https://arxiv.org/list/cs.CY/2026"
@@ -753,7 +753,7 @@ window.RESEARCH_DATA = {
             2619,
             3621,
             4067,
-            5633
+            5637
           ],
           "shares": [
             2.2,
@@ -762,7 +762,7 @@ window.RESEARCH_DATA = {
             2.1,
             2.1
           ],
-          "latest_count": 5633,
+          "latest_count": 5637,
           "delta_pp": 12.3,
           "direction": "증가",
           "source_url": "https://arxiv.org/list/cs.IR/2026"
@@ -776,7 +776,7 @@ window.RESEARCH_DATA = {
             1197,
             1398,
             2437,
-            4140
+            4145
           ],
           "shares": [
             1.1,
@@ -785,7 +785,7 @@ window.RESEARCH_DATA = {
             1.2,
             1.6
           ],
-          "latest_count": 4140,
+          "latest_count": 4145,
           "delta_pp": 74.3,
           "direction": "증가",
           "source_url": "https://arxiv.org/list/cs.MA/2026"
@@ -799,7 +799,7 @@ window.RESEARCH_DATA = {
             2745,
             3157,
             3486,
-            4121
+            4124
           ],
           "shares": [
             2.7,
@@ -808,7 +808,7 @@ window.RESEARCH_DATA = {
             1.8,
             1.5
           ],
-          "latest_count": 4121,
+          "latest_count": 4124,
           "delta_pp": 10.4,
           "direction": "증가",
           "source_url": "https://arxiv.org/list/cs.SD/2026"
@@ -822,7 +822,7 @@ window.RESEARCH_DATA = {
             1543,
             1873,
             1621,
-            1945
+            1948
           ],
           "shares": [
             1.5,
@@ -831,7 +831,7 @@ window.RESEARCH_DATA = {
             0.8,
             0.7
           ],
-          "latest_count": 1945,
+          "latest_count": 1948,
           "delta_pp": -13.5,
           "direction": "감소",
           "source_url": "https://arxiv.org/list/cs.NE/2026"
@@ -856,7 +856,7 @@ window.RESEARCH_DATA = {
           "kind": "sparse",
           "label": "현재 논문 수가 적은 분야",
           "topic": "신경·진화 연산",
-          "value": "1,945편",
+          "value": "1,948편",
           "detail": "2026년 누적 · cs.NE"
         }
       ],
@@ -865,7 +865,7 @@ window.RESEARCH_DATA = {
       "note": "arXiv 공식 연도별 카테고리 등록 수입니다. 현재 연도는 연중 누적이며 교차 등록 논문은 카테고리 간 중복될 수 있습니다."
     },
     "detailed_topics": {
-      "total_papers": 4420,
+      "total_papers": 4425,
       "rows": [
         {
           "primary": "Foundation Models",
@@ -888,7 +888,7 @@ window.RESEARCH_DATA = {
           "primary_label_ko": "AI 시스템·평가",
           "secondary": "Evaluation & Benchmarks",
           "secondary_label_ko": "평가·벤치마크",
-          "count": 599,
+          "count": 604,
           "share": 13.6,
           "confidence": 66,
           "status": "핵심축",
@@ -904,8 +904,8 @@ window.RESEARCH_DATA = {
           "primary_label_ko": "로보틱스·의사결정 AI",
           "secondary": "Robotics & Manipulation",
           "secondary_label_ko": "로보틱스·조작",
-          "count": 483,
-          "share": 10.9,
+          "count": 487,
+          "share": 11.0,
           "confidence": 73,
           "status": "핵심축",
           "keywords": [
@@ -921,7 +921,7 @@ window.RESEARCH_DATA = {
           "secondary": "General Machine Learning",
           "secondary_label_ko": "일반 머신러닝",
           "count": 462,
-          "share": 10.5,
+          "share": 10.4,
           "confidence": 55,
           "status": "핵심축",
           "keywords": [
@@ -936,14 +936,14 @@ window.RESEARCH_DATA = {
           "primary_label_ko": "파운데이션 모델",
           "secondary": "Agents & Tool Use",
           "secondary_label_ko": "에이전트·도구 사용",
-          "count": 279,
-          "share": 6.3,
+          "count": 283,
+          "share": 6.4,
           "confidence": 63,
           "status": "활성",
           "keywords": [
             "agentic",
-            "multi-agent",
-            "ai agent"
+            "ai agent",
+            "multi-agent"
           ],
           "interpretation": "에이전트가 계획을 세우고 외부 도구를 호출하는 과정에서 선택 오류가 연쇄적으로 커지고 장기 작업의 안정성이 떨어질 수 있습니다."
         },
@@ -952,7 +952,7 @@ window.RESEARCH_DATA = {
           "primary_label_ko": "파운데이션 모델",
           "secondary": "Multimodal Foundation Models",
           "secondary_label_ko": "멀티모달 파운데이션 모델",
-          "count": 223,
+          "count": 222,
           "share": 5.0,
           "confidence": 72,
           "status": "활성",
@@ -968,7 +968,7 @@ window.RESEARCH_DATA = {
           "primary_label_ko": "파운데이션 모델",
           "secondary": "Reasoning & Inference",
           "secondary_label_ko": "추론·인퍼런스",
-          "count": 200,
+          "count": 201,
           "share": 4.5,
           "confidence": 68,
           "status": "활성",
@@ -984,8 +984,8 @@ window.RESEARCH_DATA = {
           "primary_label_ko": "비전·생성 미디어",
           "secondary": "Perception & Recognition",
           "secondary_label_ko": "인지·인식",
-          "count": 148,
-          "share": 3.3,
+          "count": 149,
+          "share": 3.4,
           "confidence": 46,
           "status": "핵심축",
           "keywords": [
@@ -1000,14 +1000,14 @@ window.RESEARCH_DATA = {
           "primary_label_ko": "비전·생성 미디어",
           "secondary": "Image Generation",
           "secondary_label_ko": "이미지 생성",
-          "count": 136,
+          "count": 137,
           "share": 3.1,
           "confidence": 67,
           "status": "활성",
           "keywords": [
             "diffusion model",
-            "image generation",
-            "text-to-image"
+            "flow matching",
+            "image generation"
           ],
           "interpretation": "생성 품질뿐 아니라 프롬프트 충실도, 세부 제어와 반복 생성의 일관성을 동시에 확보해야 합니다."
         },
@@ -1016,7 +1016,7 @@ window.RESEARCH_DATA = {
           "primary_label_ko": "로보틱스·의사결정 AI",
           "secondary": "Reinforcement Learning",
           "secondary_label_ko": "강화학습",
-          "count": 124,
+          "count": 122,
           "share": 2.8,
           "confidence": 70,
           "status": "니치",
@@ -1032,8 +1032,8 @@ window.RESEARCH_DATA = {
           "primary_label_ko": "AI 시스템·평가",
           "secondary": "Optimization & Compression",
           "secondary_label_ko": "최적화·압축",
-          "count": 104,
-          "share": 2.4,
+          "count": 102,
+          "share": 2.3,
           "confidence": 68,
           "status": "니치",
           "keywords": [
@@ -1064,8 +1064,8 @@ window.RESEARCH_DATA = {
           "primary_label_ko": "신뢰할 수 있는 AI",
           "secondary": "Robustness & Security",
           "secondary_label_ko": "강건성·보안",
-          "count": 87,
-          "share": 2.0,
+          "count": 85,
+          "share": 1.9,
           "confidence": 65,
           "status": "핵심축",
           "keywords": [
@@ -1097,7 +1097,7 @@ window.RESEARCH_DATA = {
           "secondary": "Video Generation",
           "secondary_label_ko": "비디오 생성",
           "count": 73,
-          "share": 1.7,
+          "share": 1.6,
           "confidence": 72,
           "status": "니치",
           "keywords": [
@@ -1112,7 +1112,7 @@ window.RESEARCH_DATA = {
           "primary_label_ko": "비전·생성 미디어",
           "secondary": "3D & Spatial",
           "secondary_label_ko": "3D·공간 지능",
-          "count": 65,
+          "count": 66,
           "share": 1.5,
           "confidence": 69,
           "status": "니치",
@@ -1128,14 +1128,14 @@ window.RESEARCH_DATA = {
           "primary_label_ko": "과학·산업 응용",
           "secondary": "Biology & Healthcare",
           "secondary_label_ko": "생명과학·헬스케어",
-          "count": 54,
+          "count": 55,
           "share": 1.2,
           "confidence": 66,
           "status": "핵심축",
           "keywords": [
             "clinical",
             "protein",
-            "healthcare"
+            "medical imaging"
           ],
           "interpretation": "임상·생물 데이터의 희소성 및 기관 간 차이 때문에 높은 정확도와 안전한 일반화가 요구됩니다."
         },
@@ -1144,9 +1144,9 @@ window.RESEARCH_DATA = {
           "primary_label_ko": "학습 방법·이론",
           "secondary": "Representation & Self-Supervision",
           "secondary_label_ko": "표현학습·자기지도학습",
-          "count": 42,
-          "share": 1.0,
-          "confidence": 72,
+          "count": 39,
+          "share": 0.9,
+          "confidence": 71,
           "status": "니치",
           "keywords": [
             "representation learning",
@@ -1158,13 +1158,13 @@ window.RESEARCH_DATA = {
       "summaries": [
         {
           "label": "상위 주제 집중도",
-          "value": "44.9%",
+          "value": "45.0%",
           "detail": "언어 모델 · 평가·벤치마크 · 로보틱스·조작"
         },
         {
           "label": "활성 세부 주제",
           "value": "34/34",
-          "detail": "현재 논문 표본 4,420편에서 감지"
+          "detail": "현재 논문 표본 4,425편에서 감지"
         },
         {
           "label": "탐색 여지가 큰 주제",
@@ -1176,6 +1176,3189 @@ window.RESEARCH_DATA = {
     }
   },
   "items": [
+    {
+      "external_id": "arxiv:2612.41457",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+      "summary": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models are trained to answer questions about objects, their attributes, and their relations without explicit scene graphs, so it is not evident when an explicit scene graph is worth building. This survey examines that question for scene graphs extracted at test time to reason or act, and for those used in training. We study scene graphs of images, text, videos, 3D scenes, and 4D sequences, how they represent space and time, and how they support downstream tasks. For each task, we ask whether a scene graph keeps all the information that the task needs, which we call state sufficiency, and how far published experiments show it. For construction, foundation models supply the vocabulary and the commonsense knowledge, whereas associating entities across observations and updating their states remain open. For use, controlled comparisons show that scene graphs contribute to retrieval, question answering, generation, and simulated navigation, and in the few studies that test it, a model that reads the scene graph alone scores lower than one that reads the raw input. The object states that manipulation needs come mostly from annotation or simulators, and no system yet learns to predict how a scene graph that it estimates itself changes under its own actions. For evaluation, existing metrics measure agreement with sparse annotation, and no standard protocol tests consistency across views or the correctness of updates. We conclude that explicit scene graphs remain worth maintaining for content that has to be checked independently of a foundation model, queried over time, edited, or reused across tasks.",
+      "summary_ko": "로보틱스·의사결정 AI 분야에 속하며 핵심 연구 주제는 로보틱스·조작입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "시뮬레이션과 실제 환경의 차이, 장기 행동 계획의 오차 때문에 로봇 정책을 현실에 안정적으로 적용하기 어렵습니다.",
+      "contribution_ko": "기존 연구를 방법·평가 기준·미해결 과제로 체계화해 후속 연구가 비교 가능한 공통 지도를 제공합니다. 핵심 검증 대상은 로보틱스·조작의 성능과 실제 적용 가능성입니다.",
+      "url": "https://arxiv.org/abs/2612.41457v1",
+      "published_at": "2026-12-24T18:59:57+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Shengqiong Wu",
+        "Michael Ying Yang",
+        "Long Chen",
+        "Angela Dai",
+        "Ranjay Krishna",
+        "Hao Fei"
+      ],
+      "keywords": [
+        "Embodied & Decision AI",
+        "Robotics & Manipulation",
+        "embodied",
+        "manipulation"
+      ],
+      "primary_topic": "Embodied & Decision AI",
+      "secondary_topic": "Robotics & Manipulation",
+      "primary_topic_ko": "로보틱스·의사결정 AI",
+      "secondary_topic_ko": "로보틱스·조작",
+      "classification_confidence": 0.674,
+      "matched_terms": [
+        "embodied",
+        "manipulation"
+      ],
+      "importance_score": 79,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41456",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, prediction heads decode per-frame dense depth and camera pose directly from the MLLM's hidden states, while the model draws on the same states to answer questions and decide when to respond as frames arrive. Uspace thus requires no external geometry module, as the MLLM itself serves as the online 3D reconstructor. Since online geometry relies on correspondence across frames while standard ViTs process frames independently, we introduce StreamLink, which adds early temporal modeling to the vision encoder and links each frame to past frames before its tokens enter the LLM. We train Uspace on a mixture of geometric and spatial instruction data, and find that geometric supervision in turn improves spatial reasoning. Uspace-4B matches the streaming reconstruction model CUT3R in Co3Dv2 pose and surpasses it in KITTI video depth, while the same weights reach 74.2 on VSI-Bench, the best among the compared spatial MLLMs. It further attains an answer-timing accuracy of 96.1% on Stream3D-Bench and processes each streamed frame in about 33 ms on a single GPU. These results suggest that 3D reconstruction and spatial reasoning, long handled by separate models, can be served by one simple MLLM.",
+      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다.",
+      "contribution_ko": "새 모델·학습법 또는 프레임워크를 제안하고 기존 접근법과의 실험 비교를 통해 효과를 검증합니다. 핵심 검증 대상은 언어 모델의 성능과 실제 적용 가능성입니다.",
+      "url": "https://arxiv.org/abs/2612.41456v1",
+      "published_at": "2026-12-24T18:59:56+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Yiran Guan",
+        "Cheng Wang",
+        "Yuhan Liu",
+        "Pei Fu",
+        "Zhenbo Luo",
+        "Jian Luan",
+        "Dingkang Liang",
+        "Xiang Bai"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Language Models",
+        "language model",
+        "large language model"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Language Models",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "언어 모델",
+      "classification_confidence": 0.74,
+      "matched_terms": [
+        "language model",
+        "large language model",
+        "llm"
+      ],
+      "importance_score": 96,
+      "importance_label": "핵심",
+      "importance_reason": "급상승 주제 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41455",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches either require specialized training or rely on offline editing pipelines that disrupt interactive generation. We introduce WorldShop, a training-free framework for in-rollout world editing, enabling persistent modifications to previously generated content during ongoing exploration. Our key insight is to treat the model's context memory as the editing interface. WorldShop projects overlapping memory observations into a unified panorama, applies the requested edit, and synchronizes the changes across the stored latent history. The updated memory then guides subsequent generations through the model's existing autoregressive retrieval mechanism, allowing edits to persist across camera motion and revisits. Without requiring additional training or architectural modifications, WorldShop supports object replacement, insertion, removal, and restyling guided by text or reference images. Experiments demonstrate substantial improvements over existing baselines, achieving 97.0% local and 99.0% global edit success, compared with 80.0% and 38.0% for the strongest baseline, respectively.",
+      "summary_ko": "로보틱스·의사결정 AI 분야에 속하며 핵심 연구 주제는 월드 모델입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "환경의 동역학을 압축해 예측하면서도 장기 롤아웃에서 누적 오차를 억제해야 합니다.",
+      "contribution_ko": "여러 구성 요소를 연결한 시스템 또는 파이프라인을 구현해 실제 사용과 반복 실험이 가능한 형태로 제시합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
+      "url": "https://arxiv.org/abs/2612.41455v1",
+      "published_at": "2026-12-24T18:59:54+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Kiymet Akdemir",
+        "Yusuf Dalva",
+        "Pinar Yanardag"
+      ],
+      "keywords": [
+        "Embodied & Decision AI",
+        "World Models",
+        "world model"
+      ],
+      "primary_topic": "Embodied & Decision AI",
+      "secondary_topic": "World Models",
+      "primary_topic_ko": "로보틱스·의사결정 AI",
+      "secondary_topic_ko": "월드 모델",
+      "classification_confidence": 0.74,
+      "matched_terms": [
+        "world model"
+      ],
+      "importance_score": 62,
+      "importance_label": "주목",
+      "importance_reason": "신규 논문 · 24시간 내"
+    },
+    {
+      "external_id": "arxiv:2612.41454",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-matching action expert of identical design, and train the resulting policies, Q-VLA and W-WAM, on the same robot demonstrations and training schedules. Following Fast-WAM, W-WAM predicts future frames only during training, so both policies generate actions directly from the current observation at inference. W-WAM beats Q-VLA on most tasks: it wins 62 of 114 tasks across LIBERO, RoboTwin, and RoboCasa, with 20 ties, and achieves higher overall success on all three benchmarks. Under perturbations, it wins 29 of 40 tasks on LIBERO-Plus and 32 of 40 on LIBERO-Pro, and its lead in overall success grows from 1.05 percentage points on LIBERO to 6.43 and 9.08, respectively. Across four real-world tasks, W-WAM completes 78% of standard trials versus 72% for Q-VLA, and 40% versus 26.67% with distractors. The gap also widens with more data: on RoboCasa, doubling the demonstrations while halving the epochs raises W-WAM success from 60.25% to 64.92%, while Q-VLA declines from 57.25% to 51.50%. The advantage comes from video supervision: it raises success by 10.65-16.00 points across six benchmark and data-scale settings, and without it W-WAM trails Q-VLA in all six. Letting W-WAM's action expert also attend to future video tokens during both training and inference adds a further 0.50-4.67 points over standard W-WAM. Code repository: https://github.com/iPPLab/WAM-vs-VLA",
+      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 멀티모달 파운데이션 모델입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "텍스트·이미지·음성 간 표현을 정확히 정렬하고 서로 다른 입력을 근거 있게 결합하는 일이 여전히 어렵습니다. 실제 환경으로 옮겼을 때 발생하는 성능 저하를 줄이는 것이 핵심 동기입니다.",
+      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 핵심 검증 대상은 멀티모달 파운데이션 모델의 성능과 실제 적용 가능성입니다.",
+      "url": "https://arxiv.org/abs/2612.41454v1",
+      "published_at": "2026-12-24T18:59:52+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Ying Wu",
+        "Boxuan Dong",
+        "Heshuai Li",
+        "Xuanchen Liu",
+        "Yuanhao Guo",
+        "Junyi Hu",
+        "Weijia Wu",
+        "Zhenxiong Tan",
+        "Weihao Yu"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Multimodal Foundation Models",
+        "vision-language"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Multimodal Foundation Models",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "멀티모달 파운데이션 모델",
+      "classification_confidence": 0.58,
+      "matched_terms": [
+        "vision-language"
+      ],
+      "importance_score": 73,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41453",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "StreamFork: Ultra-Fast Parallel Streaming Video Reasoning",
+      "summary": "Streaming video assistants decide at every update whether to stay silent, record or reply, but replies are rare, so their cost is dominated by waiting. Common proactive designs call the answer generator for each waiting decision, and separate monitors for concurrent requests re-encode the same frames. We present StreamFork, a dual-system framework for parallel streaming video reasoning. A lightweight monitor scores each decision without decoding and calls a frozen responder only when needed. Each update is encoded once into a bounded cache shared by all requests, and AV-Fork Attention gives each request a private branch that matches a separate pass in exact arithmetic. A cumulative-sum rule and episode tuning time the first alert. With a visual 4B monitor, StreamFork improved all four proactive benchmarks with 41.4% to 99.4% fewer calls to OneStreamer-4B and raised OmniMMI-PA first-alert accuracy from 50.5% to 64.0%. It cut service time per update by 3.53$\\times$ on ProactiveVideoQA, and shared encoding made monitoring 8.36$\\times$ faster with 16 concurrent requests.",
+      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 추론·인퍼런스입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "여러 단계의 추론에서는 작은 오류가 누적되며, 답이 맞더라도 추론 과정의 검증 가능성이 낮다는 한계가 있습니다.",
+      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 핵심 검증 대상은 추론·인퍼런스의 성능과 실제 적용 가능성입니다.",
+      "url": "https://arxiv.org/abs/2612.41453v1",
+      "published_at": "2026-12-24T18:59:52+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "You Qin",
+        "Bobo Li",
+        "Roger Zimmermann",
+        "Hao Fei"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Reasoning & Inference",
+        "reasoning"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Reasoning & Inference",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "추론·인퍼런스",
+      "classification_confidence": 0.74,
+      "matched_terms": [
+        "reasoning"
+      ],
+      "importance_score": 74,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41450",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness's held-out score minus the initial harness's held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks, and cross-domain transfer varies across source-target pairs, underscoring the importance of evaluating RSI on held-out tasks. Overall, RSIBench provides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks. Code and data are available on the project page: https://rsigym.org/",
+      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 에이전트·도구 사용입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "에이전트가 계획을 세우고 외부 도구를 호출하는 과정에서 선택 오류가 연쇄적으로 커지고 장기 작업의 안정성이 떨어질 수 있습니다.",
+      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 특히 새로운 데이터와 환경으로의 일반화 성능을 검증하는 데 초점을 둡니다.",
+      "url": "https://arxiv.org/abs/2612.41450v1",
+      "published_at": "2026-12-24T18:59:37+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Yuxuan Zhang",
+        "Haoxiang Cao",
+        "Weicheng Gu",
+        "Weichu Xie",
+        "Hao Zhang",
+        "Yiwen Xie",
+        "Zhishang Xiang",
+        "Junwen Miao",
+        "Dingjie Song",
+        "Zining Huang",
+        "Liya Zhu",
+        "Jiarong Liang",
+        "Cong Wei",
+        "Rui-Jie Zhu",
+        "Ruoxi Ning",
+        "Haohang Huang",
+        "Xuan Lu",
+        "Wenlong Deng",
+        "Jingzhe Ding",
+        "Yifu Luo",
+        "Zehao Jin",
+        "Zelin Zhao",
+        "Hao Yu",
+        "Shukai Liu",
+        "Siwei Wu",
+        "Zhiheng Lyu",
+        "Jiajun Shi",
+        "Yu Wang",
+        "Yueyang Wang",
+        "Yuxuan Wu",
+        "Jingyuan Zhang",
+        "Han Zhou",
+        "Penghui Du",
+        "Xingwei Qu",
+        "Haodong Duan",
+        "Ziyang Wu",
+        "Cheng Luo",
+        "Jun Feng",
+        "Yuyu Zhang",
+        "Mohan Zhang",
+        "Xiaoyu Shen",
+        "Yaxin Du",
+        "Chengyi Yang",
+        "Zhiling Yan",
+        "Yuwen Li",
+        "Haotian Luo",
+        "Xian Wu",
+        "Jiajun Wu",
+        "Shaoyong Li",
+        "Yipeng Zhu",
+        "Zhengkang Guo",
+        "Tuney Zheng",
+        "Jian Yang",
+        "Yuhao Wu",
+        "Chenghua Lin",
+        "Ge Zhang",
+        "Dongfu Jiang",
+        "Ping Nie",
+        "Rui Meng",
+        "Wenhu Chen",
+        "Shen Yan",
+        "Kelsey R. Allen"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Agents & Tool Use",
+        "ai agent"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Agents & Tool Use",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "에이전트·도구 사용",
+      "classification_confidence": 0.74,
+      "matched_terms": [
+        "ai agent"
+      ],
+      "importance_score": 77,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41449",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "RGBX-SR: RGB-Guided Intrinsic Super-Resolution",
+      "summary": "Intrinsic properties such as depth, surface normals, albedo, and irradiance support a range of vision and graphics tasks, yet existing prediction models often produce low-resolution outputs. We address the problem of upsampling and restoring low-resolution intrinsic maps using high-resolution RGB images as guidance. A key challenge is that boundaries in RGB images do not necessarily correspond to those in intrinsic maps, as different intrinsic properties exhibit distinct geometric, material, and illumination discontinuities. This makes it difficult to selectively transfer high-frequency details from RGB images. To address this challenge, we propose RGBX-SR, a unified intrinsic super-resolution framework trained across multiple modalities to leverage shared scene information while accounting for their distinct relationships with RGB guidance. We further introduce multi-task boundary supervision to distinguish intrinsic-specific discontinuities and support structural reconstruction. Building on a pretrained flow-based image prior, we adopt two-stage training to first adapt the model to intrinsic reconstruction through conditional flow matching, then specialize it for deterministic, single-step refinement from low-resolution predictions, eliminating iterative sampling at inference. Experiments on high-resolution benchmarks demonstrate the effectiveness of our approach in recovering fine structures and refining intrinsic predictions. The project page is available at https://gzhihongwei.github.io/rgbx-sr/.",
+      "summary_ko": "비전·생성 미디어 분야에 속하며 핵심 연구 주제는 이미지 생성입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "생성 품질뿐 아니라 프롬프트 충실도, 세부 제어와 반복 생성의 일관성을 동시에 확보해야 합니다.",
+      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 특히 새로운 데이터와 환경으로의 일반화 성능을 검증하는 데 초점을 둡니다.",
+      "url": "https://arxiv.org/abs/2612.41449v1",
+      "published_at": "2026-12-24T18:59:34+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "George Z. Wei",
+        "Michael Fischer",
+        "Krishna Kumar Singh",
+        "Jae Shin Yoon"
+      ],
+      "keywords": [
+        "Vision & Generative Media",
+        "Image Generation",
+        "flow matching"
+      ],
+      "primary_topic": "Vision & Generative Media",
+      "secondary_topic": "Image Generation",
+      "primary_topic_ko": "비전·생성 미디어",
+      "secondary_topic_ko": "이미지 생성",
+      "classification_confidence": 0.58,
+      "matched_terms": [
+        "flow matching"
+      ],
+      "importance_score": 61,
+      "importance_label": "주목",
+      "importance_reason": "신규 논문 · 24시간 내"
+    },
+    {
+      "external_id": "arxiv:2612.41448",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Motion World Models for Robot Control",
+      "summary": "We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a pretrained image-text-to-video diffusion model into a Motion Dreamer. Given the current RGB observation and a language instruction, the Motion Dreamer predicts a video using view tiling to combine camera views and all three modalities in each frame. The predicted motion and geometry make future scene changes explicit, providing richer cues for robot control than RGB alone. Then a transformer Action Expert maps the Motion Dreamer's internal features to robot action chunks in one forward pass. Our joint training design makes effective use of the pretrained diffusion model, enabling adaptation with limited data and modest fine-tuning. Joint motion and depth prediction also improves the quality of predicted RGB frames. Across multiple robot learning benchmarks, MWMs achieve higher task success rates than strong baselines, including RGB-only world models. We release the code and models at https://lostxine.github.io/MWMs/.",
+      "summary_ko": "로보틱스·의사결정 AI 분야에 속하며 핵심 연구 주제는 로보틱스·조작입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "시뮬레이션과 실제 환경의 차이, 장기 행동 계획의 오차 때문에 로봇 정책을 현실에 안정적으로 적용하기 어렵습니다. 특히 제한된 데이터에서도 성능을 유지하는 것이 중요한 동기입니다.",
+      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 핵심 검증 대상은 로보틱스·조작의 성능과 실제 적용 가능성입니다.",
+      "url": "https://arxiv.org/abs/2612.41448v1",
+      "published_at": "2026-12-24T18:59:23+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Xiang Li",
+        "Yichi Zhang",
+        "Kanchana Ranasinghe",
+        "Ryan Burgert",
+        "Michael S. Ryoo"
+      ],
+      "keywords": [
+        "Embodied & Decision AI",
+        "Robotics & Manipulation",
+        "robot"
+      ],
+      "primary_topic": "Embodied & Decision AI",
+      "secondary_topic": "Robotics & Manipulation",
+      "primary_topic_ko": "로보틱스·의사결정 AI",
+      "secondary_topic_ko": "로보틱스·조작",
+      "classification_confidence": 0.74,
+      "matched_terms": [
+        "robot"
+      ],
+      "importance_score": 79,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41447",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Strongly Language-Centric Causal World Models",
+      "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: language granularity, measured by text tokens per frame and text update frequency, and language integration, how closely the language model and video generator work together. Arguing that language is a more effective way than pixels for a world model to handle cause and effect, we push language centricity along both dimensions: every few frames, a language model generates the next dense state, a fine-grained description that tries to capture as much as possible, and a flow-matching video generator acts only as a renderer for whatever the text leaves out. The two share attention over the interleaved history and are trained jointly, narrowing the information gap between text and video. We evaluate on the two central challenges of world models, rollout stability (drifting) and memory, and find that this strongly language-centric design greatly improves both.",
+      "summary_ko": "로보틱스·의사결정 AI 분야에 속하며 핵심 연구 주제는 월드 모델입니다. 새로운 방법과 실험 결과, 실제 활용 가능성을 중심으로 핵심 내용을 살펴봅니다.",
+      "motivation_ko": "환경의 동역학을 압축해 예측하면서도 장기 롤아웃에서 누적 오차를 억제해야 합니다.",
+      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
+      "url": "https://arxiv.org/abs/2612.41447v1",
+      "published_at": "2026-12-24T18:59:21+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Shengqu Cai",
+        "Jiuhai Chen",
+        "Zhiyang Xu",
+        "Hansheng Chen",
+        "Boyang Deng",
+        "Ceyuan Yang",
+        "Zhengzhong Liu",
+        "Lvmin Zhang",
+        "Maneesh Agrawala",
+        "Leonidas Guibas",
+        "Gordon Wetzstein"
+      ],
+      "keywords": [
+        "Embodied & Decision AI",
+        "World Models",
+        "world model"
+      ],
+      "primary_topic": "Embodied & Decision AI",
+      "secondary_topic": "World Models",
+      "primary_topic_ko": "로보틱스·의사결정 AI",
+      "secondary_topic_ko": "월드 모델",
+      "classification_confidence": 0.74,
+      "matched_terms": [
+        "world model"
+      ],
+      "importance_score": 62,
+      "importance_label": "주목",
+      "importance_reason": "신규 논문 · 24시간 내"
+    },
+    {
+      "external_id": "arxiv:2612.41443",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+      "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with the colours of the reference, and takes longer to decode a chunk than few-step denoising takes to generate it. We present PixRenderer, a 5B VAE-free streaming generative renderer that runs entirely without one at inference. For the input, VAE-Free In-Context Structure Conditioning learns geometry from references with randomly changed colours and reuses the encoded structure across denoising steps, while a user-set adherence strength decides how closely each reference is followed, even after distillation to four steps. For the output, a Feature-Coupled Streaming Decoder maps the internal features of the frozen backbone straight to pixels with 2D convolutions and fuses them over time to keep motion smooth. At the same overall quality as an otherwise identical model with the 3D VAE, PixRenderer runs twice as fast on a single GPU, needs nearly half the peak memory, and responds 2.3x sooner. On two workstation GPUs, it reaches real time at 25.65 FPS. It also outperforms streaming renderers of similar size in general rendering, long-horizon rollouts, and geometry-conflict control, showing that speed need not come at the expense of quality or control.",
+      "summary_ko": "AI 시스템·평가 분야에 속하며 핵심 연구 주제는 최적화·압축입니다. 환경을 인식하고 행동을 계획·제어하는 로봇 지능의 성능을 다룹니다.",
+      "motivation_ko": "모델 크기와 비용을 줄이면 정확도와 강건성이 함께 저하될 수 있는 절충 문제가 있습니다.",
+      "contribution_ko": "새 모델·학습법 또는 프레임워크를 제안하고 기존 접근법과의 실험 비교를 통해 효과를 검증합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
+      "url": "https://arxiv.org/abs/2612.41443v1",
+      "published_at": "2026-12-24T18:59:08+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Guian Fang",
+        "Dongyue Lu",
+        "Shengju Qian",
+        "Hanlin Chen",
+        "Dixuan Lin",
+        "Junchao Huang",
+        "Lutao Jiang",
+        "Yuchao Gu",
+        "Xin Wang",
+        "Mike Zheng Shou"
+      ],
+      "keywords": [
+        "AI Systems & Evaluation",
+        "Optimization & Compression",
+        "distillation"
+      ],
+      "primary_topic": "AI Systems & Evaluation",
+      "secondary_topic": "Optimization & Compression",
+      "primary_topic_ko": "AI 시스템·평가",
+      "secondary_topic_ko": "최적화·압축",
+      "classification_confidence": 0.58,
+      "matched_terms": [
+        "distillation"
+      ],
+      "importance_score": 61,
+      "importance_label": "주목",
+      "importance_reason": "신규 논문 · 24시간 내"
+    },
+    {
+      "external_id": "arxiv:2612.41441",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
+      "summary": "Camera redirection aims to replay a monocular source video along a target trajectory. Recent video models generate plausible redirected videos, but evaluations miss clear failures. A generated video may ignore the trajectory, distort the moving subject, or misplace it in the target view. Reliable evaluation needs references along the trajectory, yet existing sources are limited. Synthetic data has a domain gap, multi-camera capture covers only recorded views, and most internet videos come from a single camera. As a result, evaluations on real videos rely on realism or semantic metrics, which do not measure camera following or subject preservation. To tackle this, we introduce RetakeBench, an object-centric benchmark for evaluating camera redirection of real dynamic videos under extreme viewpoint changes. Its training-free pipeline builds pseudo-4D ground truth by reconstructing each source video as a 4D scene and completing the moving subject, so the same dynamics can be retaken along multiple trajectories. Based on this ground truth, we measure camera accuracy and propose object fidelity. On 83 cases and seven models, CLIP, FID/FVD, and VBench often reward videos that miss the trajectory or break the subject, whereas our metrics agree with human judgment.",
+      "summary_ko": "AI 시스템·평가 분야에 속하며 핵심 연구 주제는 평가·벤치마크입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "기존 지표가 실제 사용 능력과 실패 유형을 충분히 반영하지 못해 모델 간 공정한 비교가 어렵습니다.",
+      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 핵심 검증 대상은 평가·벤치마크의 성능과 실제 적용 가능성입니다.",
+      "url": "https://arxiv.org/abs/2612.41441v1",
+      "published_at": "2026-12-24T18:58:34+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Wei Cao",
+        "Hao Zhang",
+        "Jiapeng Tang",
+        "Yuxuan Xue",
+        "Yulun Wu",
+        "Yingying Li",
+        "Ning Yu",
+        "Yaoyao Liu"
+      ],
+      "keywords": [
+        "AI Systems & Evaluation",
+        "Evaluation & Benchmarks",
+        "benchmark",
+        "evaluation"
+      ],
+      "primary_topic": "AI Systems & Evaluation",
+      "secondary_topic": "Evaluation & Benchmarks",
+      "primary_topic_ko": "AI 시스템·평가",
+      "secondary_topic_ko": "평가·벤치마크",
+      "classification_confidence": 0.674,
+      "matched_terms": [
+        "benchmark",
+        "evaluation"
+      ],
+      "importance_score": 82,
+      "importance_label": "핵심",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41439",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots",
+      "summary": "Robots that repeatedly operate in one place should become seasoned, learning how users' activities change object arrangements. Studying this ability requires long histories linking object states to the activities behind their changes. We introduce Seasoned Place, a real-world benchmark spanning two rooms, 180 chronologically ordered sessions, and 362 object instances. It provides RGB-D, LiDAR, and IMU observations, persistent instance identities, per-session 6DoF poses and complete meshes, and event annotations explaining object changes. Five tasks evaluate both the construction of place histories and their use for mapping, prediction, and event inference. Experiments show that time supports prediction within familiar routines, while events become important when timestamp-event correspondence is disrupted. Under this condition, adding events to an LLM baseline using history and time raises receptacle accuracy on changed objects from 39.5% to 79.9%. These findings establish the importance of evaluating temporal regularities and activity context separately when developing seasoned robots.",
+      "summary_ko": "로보틱스·의사결정 AI 분야에 속하며 핵심 연구 주제는 로보틱스·조작입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "시뮬레이션과 실제 환경의 차이, 장기 행동 계획의 오차 때문에 로봇 정책을 현실에 안정적으로 적용하기 어렵습니다. 실제 환경으로 옮겼을 때 발생하는 성능 저하를 줄이는 것이 핵심 동기입니다.",
+      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 핵심 검증 대상은 로보틱스·조작의 성능과 실제 적용 가능성입니다.",
+      "url": "https://arxiv.org/abs/2612.41439v1",
+      "published_at": "2026-12-24T18:58:21+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Jonguk Cheon",
+        "Jeonghwa Heo",
+        "Seokjin Park",
+        "Yeonsoo Park",
+        "Gyeongrak Choe",
+        "H. Jin Kim",
+        "Youngseok Jang"
+      ],
+      "keywords": [
+        "Embodied & Decision AI",
+        "Robotics & Manipulation",
+        "robot"
+      ],
+      "primary_topic": "Embodied & Decision AI",
+      "secondary_topic": "Robotics & Manipulation",
+      "primary_topic_ko": "로보틱스·의사결정 AI",
+      "secondary_topic_ko": "로보틱스·조작",
+      "classification_confidence": 0.74,
+      "matched_terms": [
+        "robot"
+      ],
+      "importance_score": 79,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41437",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can improve generalization. We introduce RUA-R1, a generalist RUA trained from Qwen3.8-27B via online RL alone across 13,890 scenarios spanning seven simulators, five physics engines, and ten robot embodiments. To support learning at this scale, RUA-Harness enables cross-embodiment exploration through 3D geometric perception, action chunking, and a shared coordinate frame; RUA-Infra balances asynchronous rollouts despite a 20x episode-duration skew; and DAGPO (Decoupled Asynchronous Group Policy Optimization) pairs asynchronous optimization with a progressive frontier curriculum. Our central finding is that simulator diversity changes how physical generalization scales with experience. At a fixed update budget, training on more simulators improves sample efficiency and transfer. As interaction scales, uniform training in fixed domains plateaus, whereas pairing broader simulator and task coverage with frontier sampling sustains gains across unseen perturbations, simulators, and embodiments. Across LIBERO, LIBERO-PRO, RoboLab-120, and RoboTwin 2.0, RUA-R1 reaches 80.0% average success (+60.1 percentage points over Qwen3.8-27B), achieving 89.0% on LIBERO and 88.3% on zero-shot LIBERO-PRO while preserving general multimodal, math, and coding capabilities. RUA-R1 transfers zero-shot to four single- and dual-arm physical robot platforms, matching GPT-6 Astra in paired trials with up to a 3.1x end-to-end speedup.",
+      "summary_ko": "로보틱스·의사결정 AI 분야에 속하며 핵심 연구 주제는 로보틱스·조작입니다. 에이전트의 계획, 도구 선택과 실행 과정의 정확성·안정성을 살펴봅니다.",
+      "motivation_ko": "시뮬레이션과 실제 환경의 차이, 장기 행동 계획의 오차 때문에 로봇 정책을 현실에 안정적으로 적용하기 어렵습니다.",
+      "contribution_ko": "여러 구성 요소를 연결한 시스템 또는 파이프라인을 구현해 실제 사용과 반복 실험이 가능한 형태로 제시합니다. 특히 새로운 데이터와 환경으로의 일반화 성능을 검증하는 데 초점을 둡니다.",
+      "url": "https://arxiv.org/abs/2612.41437v1",
+      "published_at": "2026-12-24T18:58:11+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Zhexuan Xu",
+        "Yuchen Yan",
+        "Zuojun Li",
+        "Ke Cheng",
+        "Changwei Peng",
+        "Hao Lin",
+        "Chunyang Zhu",
+        "Zhen Guo",
+        "Zhanpeng Huang",
+        "Ranwen Jia",
+        "Caizimu Shen",
+        "Jialin Zhang",
+        "Xu Fu",
+        "Lei Ke",
+        "Zhijun Chen",
+        "Yanghao Li",
+        "Wenhao Tang",
+        "Wenbo Li",
+        "Yinuo Chen",
+        "Qi Yao",
+        "Ke Yang",
+        "Weiyang Wang",
+        "Shengbang Liu",
+        "Yufan Chen",
+        "Haoyang Yu",
+        "Tianlin Li",
+        "Quanlu Zhang",
+        "Boxun Li",
+        "Feng Gao",
+        "Chao Yu",
+        "Yu Wang"
+      ],
+      "keywords": [
+        "Embodied & Decision AI",
+        "Robotics & Manipulation",
+        "robot",
+        "manipulation"
+      ],
+      "primary_topic": "Embodied & Decision AI",
+      "secondary_topic": "Robotics & Manipulation",
+      "primary_topic_ko": "로보틱스·의사결정 AI",
+      "secondary_topic_ko": "로보틱스·조작",
+      "classification_confidence": 0.792,
+      "matched_terms": [
+        "robot",
+        "manipulation"
+      ],
+      "importance_score": 80,
+      "importance_label": "핵심",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41435",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "summary": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers only a short part of such a line: its judgment degrades over a long session, and its work ends with the session. Here we present Ramulus, a multi-agent system for sustained research. Ramulus keeps each line of research in a tree of claims that an ordinary program maintains, so the research continues from one agent to the next and from one campaign to the next. Ramulus determined the worst-case stretch factor of planar Delaunay triangulations, a problem that had been open for nearly four decades. The best known bounds were 1.5932 from below and 1.5949 from above. Ramulus proved in two different ways that the value is exactly 1.5934986... The first proof took two campaigns: one found a candidate for the exact value, together with constructions that approach it from below, and the next started from its claims and proved the value. The second proof works directly on the triangulations, without the chains of disks through which the best bounds had been proved since 2011. We have checked both proofs, and their numerical steps are verified with interval arithmetic. Ramulus also starts lines of research. From one paragraph that describes a topic, it poses research questions and assesses the impact, novelty and feasibility of each question after a first attempt to answer it. A campaign on one of these questions produced a complete study that certifies, query by query, what a dense retrieval index cannot retrieve. Together, these results span every stage of a line of research, from the first idea to closure.",
+      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 에이전트·도구 사용입니다. 에이전트의 계획, 도구 선택과 실행 과정의 정확성·안정성을 살펴봅니다.",
+      "motivation_ko": "에이전트가 계획을 세우고 외부 도구를 호출하는 과정에서 선택 오류가 연쇄적으로 커지고 장기 작업의 안정성이 떨어질 수 있습니다.",
+      "contribution_ko": "이론적 분석과 검증 가능한 조건을 제시해 방법이 작동하는 범위와 한계를 설명합니다. 핵심 검증 대상은 에이전트·도구 사용의 성능과 실제 적용 가능성입니다.",
+      "url": "https://arxiv.org/abs/2612.41435v1",
+      "published_at": "2026-12-24T18:57:07+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Guanlin Mo",
+        "Kangke Cheng",
+        "Hu Ding"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Agents & Tool Use",
+        "multi-agent"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Agents & Tool Use",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "에이전트·도구 사용",
+      "classification_confidence": 0.74,
+      "matched_terms": [
+        "multi-agent"
+      ],
+      "importance_score": 77,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41434",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies",
+      "summary": "Recent work shows that agents based on large language models can act as robot policies that plan movements and adapt them through visual feedback. These results use robots with parallel grippers, and it remains unclear whether the approach extends to dexterous manipulation, where an agent must coordinate multiple joints across the arms, hands and torso. We present ProDigi, an agentic policy for bimanual dexterous manipulation. In a one-time preparation phase, before it sees any task, ProDigi uses a robot model, camera calibration and basic motion-checking tools to write and test its own code for perception, motion planning and grasping. During a task, it plans each second of motion for all 57 joints of the Proception 1 robot from camera images and joint measurements, and then observes the result. To study such agents under controlled conditions, we introduce RoboLab-Dex, which places a simulated Proception 1 in the 120 tasks of the RoboLab-120 benchmark. ProDigi solves 110 of these tasks (91.7%), and 113 (94.2%) with scoring corrections, compared with 89.2% for the best published result on RoboLab-120, which uses the original single-arm robot with a parallel-jaw gripper. Ablation studies show that preparation and a movable waist contribute most to this result, and that a newer model helps more than additional reasoning. On the physical robot, ProDigi succeeds zero-shot in 12 of 15 trials across five tasks, including sorting waste and stacking bowls.",
+      "summary_ko": "로보틱스·의사결정 AI 분야에 속하며 핵심 연구 주제는 로보틱스·조작입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "시뮬레이션과 실제 환경의 차이, 장기 행동 계획의 오차 때문에 로봇 정책을 현실에 안정적으로 적용하기 어렵습니다.",
+      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 핵심 검증 대상은 로보틱스·조작의 성능과 실제 적용 가능성입니다.",
+      "url": "https://arxiv.org/abs/2612.41434v1",
+      "published_at": "2026-12-24T18:57:01+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Sooyoung Kim",
+        "Nicolas Dickenmann",
+        "Sai Haneesh Allu",
+        "Daniel Wu",
+        "Jack Xu",
+        "Ankit Goyal"
+      ],
+      "keywords": [
+        "Embodied & Decision AI",
+        "Robotics & Manipulation",
+        "robot",
+        "manipulation"
+      ],
+      "primary_topic": "Embodied & Decision AI",
+      "secondary_topic": "Robotics & Manipulation",
+      "primary_topic_ko": "로보틱스·의사결정 AI",
+      "secondary_topic_ko": "로보틱스·조작",
+      "classification_confidence": 0.834,
+      "matched_terms": [
+        "robot",
+        "manipulation",
+        "grasping"
+      ],
+      "importance_score": 80,
+      "importance_label": "핵심",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41432",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the loop repeats a single deterministic step, the written weights generalize far beyond the sizes they were checked on, up to a 100,000 x 100,000 maze. The same recipe carries to eight more benchmarks, where the written transformers reach 100% for only 1 to 37 US dollars in tokens each. We hope this work will encourage the use of written transformers as known solutions for testing optimization and interpretability methods. Code and weights are available at https://github.com/mbzuai-oryx/LoopedWSP.",
+      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다.",
+      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 핵심 검증 대상은 언어 모델의 성능과 실제 적용 가능성입니다.",
+      "url": "https://arxiv.org/abs/2612.41432v1",
+      "published_at": "2026-12-24T18:56:31+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Abdelrahman Elsayed",
+        "Ahmed Heakl",
+        "Abdelrahman Shaker",
+        "Fahad Khan",
+        "Salman Khan"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Language Models",
+        "language model",
+        "large language model"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Language Models",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "언어 모델",
+      "classification_confidence": 0.834,
+      "matched_terms": [
+        "language model",
+        "large language model",
+        "llm"
+      ],
+      "importance_score": 97,
+      "importance_label": "핵심",
+      "importance_reason": "급상승 주제 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41429",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
+      "summary": "Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it changes the outcome. Generative LLM judges favor an answer for its position, a majority, an authority, or self-authorship; decision models are trained from such LLMs, their backbones. Do they carry these biases, and how does training change them? We audit 20 decision models for seven biases, comparing 19 open-weight models with their backbones. For six, we read an option's probability before and after one detail changes; for backbone preference, models judge blind pairs from their backbone and an unrelated model. Tests, requests, and judgments are available as DECIBEL. Overall, decision models favor the first open-ended answer, follow authority statements, and prefer their backbone's answers; on financial questions, an authority backing the wrong option lowers accuracy from 79% to 53%. Training shrinks every cue's effect, with open-ended answer order and authority keeping the largest share; the more a backbone prefers its own answers, the more its models do. Models from one backbone vary widely, so each needs its own audit, especially for answer order and authority, before its probabilities drive decisions.",
+      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 새로운 방법과 실험 결과, 실제 활용 가능성을 중심으로 핵심 내용을 살펴봅니다.",
+      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다.",
+      "contribution_ko": "여러 구성 요소를 연결한 시스템 또는 파이프라인을 구현해 실제 사용과 반복 실험이 가능한 형태로 제시합니다. 핵심 검증 대상은 언어 모델의 성능과 실제 적용 가능성입니다.",
+      "url": "https://arxiv.org/abs/2612.41429v1",
+      "published_at": "2026-12-24T18:55:20+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Wanqiong Deng",
+        "Zixiang Xu",
+        "Yue Zhao"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Language Models",
+        "llm"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Language Models",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "언어 모델",
+      "classification_confidence": 0.74,
+      "matched_terms": [
+        "llm"
+      ],
+      "importance_score": 96,
+      "importance_label": "핵심",
+      "importance_reason": "급상승 주제 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41428",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+      "summary": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, such as maximizing task accuracy while minimizing inference cost. We propose Multi-Objective GEPA (MO-GEPA), which extends GEPA's Pareto-based optimization with Pareto-aware candidate selection and a diversity-aware archive to discover and retain distinct accuracy--cost trade-offs. Unlike cost-aware methods such as MO-CAPO, which rely on template-based crossover and rephrasing, MO-GEPA generates mutations through reflection on execution feedback. Evaluations across three tasks and two open-weight models show that all three MO-GEPA variants achieve better noisy R2 (nR2) and optimistic and pessimistic hypervolume than MO-CAPO and NSGA-II-PO in five of six model--dataset settings. The diversity-aware archive retains 36% fewer prompts than the full candidate-pool front while preserving 99.2% of its training-set hypervolume on average. Its selected prompts also remain non-dominated on test data in 12 of 18 runs, compared with 7 for the Pareto-based variant. Furthermore, selecting the highest-accuracy prompt from each front achieves accuracy within 0.03 of single-objective GEPA at 2.3-9.2x lower inference cost. These results highlight the potential of reflective prompt evolution for multi-objective optimization and demonstrate the value of diversity preservation in producing compact, practical accuracy--cost trade-offs.",
+      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다.",
+      "contribution_ko": "새 데이터셋 또는 데이터 구성 절차를 제시해 학습과 평가에 사용할 수 있는 재현 가능한 기반을 넓힙니다. 핵심 검증 대상은 언어 모델의 성능과 실제 적용 가능성입니다.",
+      "url": "https://arxiv.org/abs/2612.41428v1",
+      "published_at": "2026-12-24T18:55:17+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Shabnam Hassani",
+        "Amin Nikanjam",
+        "Soroosh Shahtalebi"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Language Models",
+        "language model",
+        "large language model"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Language Models",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "언어 모델",
+      "classification_confidence": 0.674,
+      "matched_terms": [
+        "language model",
+        "large language model"
+      ],
+      "importance_score": 96,
+      "importance_label": "핵심",
+      "importance_reason": "급상승 주제 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41423",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+      "summary": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual cases, anticipate severe outcomes, and generate insights. We build EdgeCase-EHR, a knowledge base of case reports reformulated into realistic single-hospitalization electronic health record notes linked to outcomes and authors' insights. Because retrospective reports mix visits and hindsight, we develop Case2EHR, a pipeline with verified corrections to limit temporal leakage and misattribution. We introduce insight generation, a single-case discovery task testing whether LLMs, given only one hospital record and no cues, identify what is unusual and state implications, hypotheses, and research questions. We evaluate 15 LLMs on admission-time outcome prediction and insight generation using post-cutoff reports. GPT-6.3 Astra reaches only 16.7-20.4% precision on sepsis and acute organ failure, and models miss most authors' insights, especially on mechanisms and research questions. Fine-tuning open LLMs improves prediction and beats zero-shot prompting on acute organ failure. We hope our work will help turn reported anomalies into a continually updated library for training and evaluating AI at the edge of medical understanding.",
+      "summary_ko": "AI 시스템·평가 분야에 속하며 핵심 연구 주제는 평가·벤치마크입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "기존 지표가 실제 사용 능력과 실패 유형을 충분히 반영하지 못해 모델 간 공정한 비교가 어렵습니다.",
+      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 핵심 검증 대상은 평가·벤치마크의 성능과 실제 적용 가능성입니다.",
+      "url": "https://arxiv.org/abs/2612.41423v1",
+      "published_at": "2026-12-24T18:54:27+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Mika Littor",
+        "Aakanksha Naik",
+        "Eric Horvitz",
+        "Tom Hope"
+      ],
+      "keywords": [
+        "AI Systems & Evaluation",
+        "Evaluation & Benchmarks",
+        "benchmark"
+      ],
+      "primary_topic": "AI Systems & Evaluation",
+      "secondary_topic": "Evaluation & Benchmarks",
+      "primary_topic_ko": "AI 시스템·평가",
+      "secondary_topic_ko": "평가·벤치마크",
+      "classification_confidence": 0.74,
+      "matched_terms": [
+        "benchmark"
+      ],
+      "importance_score": 82,
+      "importance_label": "핵심",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41421",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Learning to Trade Efficiently with Financial World Models",
+      "summary": "Given a fixed compute budget, can learning to predict the world outperform directly learning to act in it? We investigate this question in financial markets, where decision-making decomposes into predicting market outcomes and optimizing a portfolio given that knowledge. Despite known downstream objectives and readily available supervision, the signal-to-noise ratio is exceptionally low. We derive an optimal compute allocation between task-agnostic predictive learning and task-specific policy learning under a local gradient-estimation criterion, showing that the separation can be computationally advantageous even without improving the signal-to-noise ratio of the task-specific objective. We introduce LeJEPA-WM, a financial world model that autoregressively predicts pretrained, frozen market representations, and subsequently train a lightweight policy head to maximize portfolio Sharpe ratio net of transaction costs. Across ten years of backtesting with a robust transaction cost model, our approach achieves higher out-of-sample Sharpe ratios than both direct supervision and a return-prediction baseline at a fraction of their training compute at their largest evaluated compute budgets.",
+      "summary_ko": "로보틱스·의사결정 AI 분야에 속하며 핵심 연구 주제는 월드 모델입니다. 모델의 안전성, 신뢰성 및 예상하지 못한 입력에 대한 대응을 분석합니다.",
+      "motivation_ko": "환경의 동역학을 압축해 예측하면서도 장기 롤아웃에서 누적 오차를 억제해야 합니다.",
+      "contribution_ko": "새 모델·학습법 또는 프레임워크를 제안하고 기존 접근법과의 실험 비교를 통해 효과를 검증합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
+      "url": "https://arxiv.org/abs/2612.41421v1",
+      "published_at": "2026-12-24T18:52:48+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Humzah Merchant",
+        "Bradford Levy",
+        "Randall Balestriero"
+      ],
+      "keywords": [
+        "Embodied & Decision AI",
+        "World Models",
+        "world model"
+      ],
+      "primary_topic": "Embodied & Decision AI",
+      "secondary_topic": "World Models",
+      "primary_topic_ko": "로보틱스·의사결정 AI",
+      "secondary_topic_ko": "월드 모델",
+      "classification_confidence": 0.74,
+      "matched_terms": [
+        "world model"
+      ],
+      "importance_score": 62,
+      "importance_label": "주목",
+      "importance_reason": "신규 논문 · 24시간 내"
+    },
+    {
+      "external_id": "arxiv:2612.41420",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent",
+      "summary": "We study the optimal anytime convergence rate of the last iterate of stochastic gradient descent for nonsmooth strongly convex functions with predetermined step sizes. We prove that the optimal dimension-free anytime rate is $(\\log t)/t$ for both deterministic and stochastic subgradients.",
+      "summary_ko": "학습 방법·이론 분야에 속하며 핵심 연구 주제는 일반 머신러닝입니다. 새로운 방법과 실험 결과, 실제 활용 가능성을 중심으로 핵심 내용을 살펴봅니다.",
+      "motivation_ko": "새로운 데이터 분포에서도 성능이 유지되고 학습 결과를 재현할 수 있는 일반화가 핵심 과제입니다.",
+      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 핵심 검증 대상은 일반 머신러닝의 성능과 실제 적용 가능성입니다.",
+      "url": "https://arxiv.org/abs/2612.41420v1",
+      "published_at": "2026-12-24T18:52:35+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Filippo de Feo"
+      ],
+      "keywords": [
+        "Learning & Theory",
+        "General Machine Learning",
+        "cs.LG"
+      ],
+      "primary_topic": "Learning & Theory",
+      "secondary_topic": "General Machine Learning",
+      "primary_topic_ko": "학습 방법·이론",
+      "secondary_topic_ko": "일반 머신러닝",
+      "classification_confidence": 0.38,
+      "matched_terms": [
+        "cs.LG"
+      ],
+      "importance_score": 79,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41416",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "VideoGEAR: Do Video Generation and Editing Models Obey the Algebra of Their Instructions?",
+      "summary": "Video generation and editing models now take text, reference images, and source videos as input, yet benchmarks still judge each output in isolation. Many instructions instead define a relation: a no-op should change nothing, a repeated edit should add nothing, an undo should restore the start, and edits to different objects should commute. We introduce VideoGEAR, which tests six algebraic laws (Identity, Idempotence, Inverse, Commutativity, Non-commutativity, and Last-write-wins) across six task families, from text-to-video generation to temporal action editing. Its 1,080 human-curated items fill every task-law cell equally, and 360 pair two calls that differ only in operation order. A two-stage judge answers neutral per-video questions, and code applies the law; we validate it on controls with known verdicts and against blinded human ratings, where it outperforms a direct-question baseline (Cohen's $κ=0.65$ vs. 0.29). Across 10 open models and 27 model-task pairs, no model follows these instructions reliably: human raters pass 10.8% of a weighted sample, and no law beyond Identity exceeds 6.4%. Visual quality is high (0.713) while operation accuracy is low (0.252), and about 94% of rated two-step paths fail first at the start or first step, before the law is tested. Editors often show the target state from the first frame without making the change. By the judge, the closed Gemini Omni 1.2 Flash does better but still fails most items, passing 44% of a 72-item subset (95% CI: 33-56%). Code and data are released at https://gaash-lab.github.io/VideoGEAR",
+      "summary_ko": "비전·생성 미디어 분야에 속하며 핵심 연구 주제는 비디오 생성입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "시간축의 움직임과 객체 일관성을 유지하면서도 고해상도 영상을 효율적으로 생성하기 어렵습니다.",
+      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 핵심 검증 대상은 비디오 생성의 성능과 실제 적용 가능성입니다.",
+      "url": "https://arxiv.org/abs/2612.41416v1",
+      "published_at": "2026-12-24T18:50:09+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Tafheem Ul Islam Malik",
+        "Iram Naseer",
+        "Tajamul Ashraf",
+        "Janibul Bashir"
+      ],
+      "keywords": [
+        "Vision & Generative Media",
+        "Video Generation",
+        "video generation",
+        "text-to-video"
+      ],
+      "primary_topic": "Vision & Generative Media",
+      "secondary_topic": "Video Generation",
+      "primary_topic_ko": "비전·생성 미디어",
+      "secondary_topic_ko": "비디오 생성",
+      "classification_confidence": 0.792,
+      "matched_terms": [
+        "video generation",
+        "text-to-video"
+      ],
+      "importance_score": 63,
+      "importance_label": "주목",
+      "importance_reason": "신규 논문 · 24시간 내"
+    },
+    {
+      "external_id": "arxiv:2612.41410",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "GeoPlan: Geometric Foundation Model as a Planner",
+      "summary": "We propose GeoPlan, a simple approach that directly adapts the geometric foundation model (GFM) VGGT-$Ω$ into an effective end-to-end planner. By reusing the GFM's cross-frame processing and camera-pose prediction capabilities, GeoPlan generates future trajectories without an additional planning head. Specifically, we introduce learnable prompts as placeholders for future image frames, enabling the GFM to predict the corresponding camera poses, which form a planned trajectory after scale recovery and coordinate transformation. Architectural compatibility with the original GFM further enables privileged self-distillation from its reconstructions of future frames, improving planning and enabling pre-training on unposed in-the-wild driving videos. Experiments on both open-loop and closed-loop benchmarks demonstrate competitive planning performance, strong label efficiency, and favorable scaling with video pre-training data across trajectory-label budgets.",
+      "summary_ko": "AI 시스템·평가 분야에 속하며 핵심 연구 주제는 평가·벤치마크입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "기존 지표가 실제 사용 능력과 실패 유형을 충분히 반영하지 못해 모델 간 공정한 비교가 어렵습니다.",
+      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 핵심 검증 대상은 평가·벤치마크의 성능과 실제 적용 가능성입니다.",
+      "url": "https://arxiv.org/abs/2612.41410v1",
+      "published_at": "2026-12-24T18:44:36+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Zanming Huang",
+        "Zixun Huang",
+        "Cho-Ying Wu",
+        "Jinsu Yoo",
+        "Hengyuan Zhang",
+        "Zheda Mai",
+        "Xinyu Huang",
+        "Wei-Lun Chao",
+        "Liu Ren"
+      ],
+      "keywords": [
+        "AI Systems & Evaluation",
+        "Evaluation & Benchmarks",
+        "benchmark"
+      ],
+      "primary_topic": "AI Systems & Evaluation",
+      "secondary_topic": "Evaluation & Benchmarks",
+      "primary_topic_ko": "AI 시스템·평가",
+      "secondary_topic_ko": "평가·벤치마크",
+      "classification_confidence": 0.58,
+      "matched_terms": [
+        "benchmark"
+      ],
+      "importance_score": 81,
+      "importance_label": "핵심",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41409",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
+      "summary": "Video character replacement swaps people in a source video for reference identities while preserving motion, lighting, bystanders, and lip sync. Existing methods typically operate on short clips of 5-10 s and struggle to scale due to costly bidirectional attention, scarce paired long-video training data, and exposure bias in autoregressive generation. To address these challenges, we present DaCapo, an end-to-end, mask-free, and pose-free framework built around sparse anchoring and streaming synthesis, achieving minute-scale replacement from short-clip training. Within a single DiT adapted by one unified IC-LoRA, reference-guided anchoring establishes target identity anchors on keyframes, while source-guided temporal synthesis propagates the edit across successive video chunks conditioned on the anchor, the unmasked source stream, and its own history. Task-specific 3D RoPE layouts support this decoupled design, allowing target identity editing and background preservation to be coordinated without masks or pose skeletons. To bridge short-clip training and long-horizon inference, we combine reverse-paired real supervision, history corruption, and periodic anchor refresh to improve supervision quality and alleviate exposure bias. Finally, we pair four-step DMD with stage-aligned history conditioning and wavefront scheduling to emit one chunk per concurrent forward round after pipeline fill, reaching real-time 768p generation.",
+      "summary_ko": "비전·생성 미디어 분야에 속하며 핵심 연구 주제는 인지·인식입니다. 학습·추론 비용을 낮추면서 성능을 유지하거나 높이는 방법을 제안합니다.",
+      "motivation_ko": "실제 환경의 가림·노이즈·분포 변화에서도 객체와 장면을 안정적으로 인식해야 합니다.",
+      "contribution_ko": "여러 구성 요소를 연결한 시스템 또는 파이프라인을 구현해 실제 사용과 반복 실험이 가능한 형태로 제시합니다. 핵심 검증 대상은 인지·인식의 성능과 실제 적용 가능성입니다.",
+      "url": "https://arxiv.org/abs/2612.41409v1",
+      "published_at": "2026-12-24T18:44:24+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Shengrong Gu",
+        "Peiyan Guan",
+        "Yequan Bie",
+        "Duo Li",
+        "Quande Liu",
+        "Xi Chen",
+        "Zili Yi"
+      ],
+      "keywords": [
+        "Vision & Generative Media",
+        "Perception & Recognition",
+        "cs.CV"
+      ],
+      "primary_topic": "Vision & Generative Media",
+      "secondary_topic": "Perception & Recognition",
+      "primary_topic_ko": "비전·생성 미디어",
+      "secondary_topic_ko": "인지·인식",
+      "classification_confidence": 0.38,
+      "matched_terms": [
+        "cs.CV"
+      ],
+      "importance_score": 59,
+      "importance_label": "주목",
+      "importance_reason": "신규 논문 · 24시간 내"
+    },
+    {
+      "external_id": "arxiv:2612.41408",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
+      "summary": "We show that, up to isomorphism, the automorphism tower $\\mathrm{Aut}^n(G)$ of a finite group $G$ cannot be periodic unless it is constant. This answers a question of Simon Thomas in the negative. In other words, if the $n$-fold iterated automorphism group $\\mathrm{Aut}^n(G)$ is isomorphic to $G$ for some $n\\ge 1$, then already $\\mathrm{Aut}(G)\\cong G$. The core of the proof is a pair of inequalities for finite $p$-groups that may be of separate interest. First, the elementary abelian rank never drops: $a(P)\\le a(\\mathrm{Aut}\\,P)$ for every finite nonabelian $p$-group $P$. Second, when $\\mathrm{Aut}\\,P$ is a $p$-group and the rank does not grow, a natural measure of how far $P$ is from having a normal elementary abelian subgroup of largest order strictly decreases, unless it is already zero. In a periodic tower both quantities are constant, and what remains is a short analysis of $p$-groups with a normal elementary abelian subgroup of largest order. The argument was found by a system of AI agents, which also produced a complete formal proof of the theorem in Lean; an appendix describes how.",
+      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 에이전트·도구 사용입니다. 에이전트의 계획, 도구 선택과 실행 과정의 정확성·안정성을 살펴봅니다.",
+      "motivation_ko": "에이전트가 계획을 세우고 외부 도구를 호출하는 과정에서 선택 오류가 연쇄적으로 커지고 장기 작업의 안정성이 떨어질 수 있습니다.",
+      "contribution_ko": "이론적 분석과 검증 가능한 조건을 제시해 방법이 작동하는 범위와 한계를 설명합니다. 핵심 검증 대상은 에이전트·도구 사용의 성능과 실제 적용 가능성입니다.",
+      "url": "https://arxiv.org/abs/2612.41408v1",
+      "published_at": "2026-12-24T18:43:56+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Hazel Mak"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Agents & Tool Use",
+        "ai agent"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Agents & Tool Use",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "에이전트·도구 사용",
+      "classification_confidence": 0.58,
+      "matched_terms": [
+        "ai agent"
+      ],
+      "importance_score": 76,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41406",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+      "summary": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation or with high probability, not in every run. In this study, a last-place memory rule with a prepaid loss account is developed. The LLM first works without memory. Only when all its attempts fail the tests is one record placed in a clean context for a last attempt, kept only if it passes. Last attempts share an account, whose budget covers the cost and worst-case harm of each until a person or hidden tests assess it. The rule was evaluated offline on outputs of Qwen3.5-4B and Qwen2.5-1.5B for 274 faulty MBPP+ and 108 HumanEvalFix functions. To test the gain on MBPP+, the larger LLM was given constructed records with the repair. Over another retry, the last attempt gained a net 0.461 solved functions per failed one (95% CI 0.346 to 0.576). Records only describing the fault gave the smaller LLM no such significant gain. To test the harm, it was given incorrect patches that tests mostly rejected. Any loss against stopping was below 0.05, but against another retry it was 0.082. In 400 streams replayed from 16 HumanEvalFix functions with incorrect patches that pass tests, a budget of 5 held the maximum net loss of the larger LLM to 4.0 functions, against 30.8 without one. Three properties are proved for any record, if assessments are correct, cost and harm are bounded, and no issue affects another. A solution that passed the tests is never replaced. While the budget lasts, even an oracle selector of the same retry or last attempt gains at most the cost of one per failed issue over making both, apart from test errors. In every run, the net loss of last attempts stays within the budget. Memory can add solutions within a preset loss limit, without learning which records to trust.",
+      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 에이전트의 계획, 도구 선택과 실행 과정의 정확성·안정성을 살펴봅니다.",
+      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다.",
+      "contribution_ko": "이론적 분석과 검증 가능한 조건을 제시해 방법이 작동하는 범위와 한계를 설명합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
+      "url": "https://arxiv.org/abs/2612.41406v1",
+      "published_at": "2026-12-24T18:43:14+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Mehmet Iscan"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Language Models",
+        "language model",
+        "large language model"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Language Models",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "언어 모델",
+      "classification_confidence": 0.74,
+      "matched_terms": [
+        "language model",
+        "large language model",
+        "llm"
+      ],
+      "importance_score": 96,
+      "importance_label": "핵심",
+      "importance_reason": "급상승 주제 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41405",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Discriminative Flow Matching: A Teacher-Guided Feature Regularize",
+      "summary": "We investigate whether a teacher-guided latent vector field can serve as a feature-space regularizer for discriminative visual representation learning. We introduce Discriminative Flow Matching (DFM), pairing a strongly augmented student representation with a weakly augmented exponential-moving-average (EMA) teacher representation. A conditional vector field is trained along linear interpolations between the two representations, while a sample-dependent scalar gate scales the predicted residual and an endpoint constraint couples the refined representation to the teacher target. The EMA teacher is used only during training, and on standard CIFAR-100 classification the auxiliary modules can be discarded at inference with minimal accuracy change (our compression, retrieval, and CIFAR-100 pruning evaluations retain the one-step refined feature). Across evaluations on CIFAR-100, CUB-200, FGVC-Aircraft, and Stanford Cars and in ViT-Base scaling, DFM improves over the baseline on most benchmarks, lowers expected calibration error (ECE) on pretrained fine-grained benchmarks, and degrades more gently than Mixup-CutMix, label smoothing, and the baseline under zero-shot structured MLP-channel pruning on CUB-200, FGVC-Aircraft, and CIFAR-100. Furthermore, after recovery fine-tuning under quantization and structured pruning without re-indexing existing database embeddings, DFM achieves $55.67\\pm0.70\\%$ mean un-reindexed top-1 retrieval accuracy ($67.00\\pm0.79\\%$ with 4-bit weights and 8-bit activations) across a 50/50 mixed database, preserving higher mean-centered cosine alignment (0.82) and lower cross-model bias ($34.54\\pm0.80\\%$) than standard regularizers. Finally, training DFM and Mixup-CutMix separately and averaging their predicted probabilities avoids the interference seen under joint training, outperforming both standalone models and joint training on all three tested benchmarks.",
+      "summary_ko": "비전·생성 미디어 분야에 속하며 핵심 연구 주제는 이미지 생성입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "생성 품질뿐 아니라 프롬프트 충실도, 세부 제어와 반복 생성의 일관성을 동시에 확보해야 합니다.",
+      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
+      "url": "https://arxiv.org/abs/2612.41405v1",
+      "published_at": "2026-12-24T18:42:00+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Om Govind Jha",
+        "Manoj Bamniya",
+        "Ayon Borthakur"
+      ],
+      "keywords": [
+        "Vision & Generative Media",
+        "Image Generation",
+        "flow matching"
+      ],
+      "primary_topic": "Vision & Generative Media",
+      "secondary_topic": "Image Generation",
+      "primary_topic_ko": "비전·생성 미디어",
+      "secondary_topic_ko": "이미지 생성",
+      "classification_confidence": 0.74,
+      "matched_terms": [
+        "flow matching"
+      ],
+      "importance_score": 62,
+      "importance_label": "주목",
+      "importance_reason": "신규 논문 · 24시간 내"
+    },
+    {
+      "external_id": "arxiv:2612.41404",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Distance based feature selection for microRNA-cancer classification",
+      "summary": "MicroRNA (miRNA) expression profiles are of interest as potential cancer biomarkers, but the large number of measured miRNAs and the need to consider combinations of features make informative panel selection challenging. We develop a geometry-driven feature selection framework that can be used to find subsets of miRNAs with significant distributional differences between groups in case/control studies. The method maximizes separation in the original feature space by comparing within-class and between-class interpoint distance distributions. We score candidate miRNA subsets using either probability-based comparisons of interpoint distances or the overlap of their distance distributions, combined with greedy bottom-up and top-down searches. We benchmark the approach on 11 independent tissue-derived GEO tumor-control studies spanning multiple tissues and tumor types. Across datasets, the stabilized bottom-up procedure typically returns small panels (often 4-20 miRNAs) while achieving mean AUC comparable to differential expression and standard selectors (ReliefF, mRMR, LASSO, ElasticNet). The comparison of search strategies showed that the top-down variant tends to retain larger panels, while the stabilized bottom-up procedure more consistently preserves competitive classification performance with substantially fewer selected miRNAs. A literature-based inspection of panels from colorectal and lung cancer datasets identifies selected miRNAs previously investigated in cancer-related studies. The study demonstrates that distance-distribution objectives can yield concise, interpretable miRNA signatures with competitive predictive performance across diverse cancer/control datasets.",
+      "summary_ko": "AI 시스템·평가 분야에 속하며 핵심 연구 주제는 평가·벤치마크입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "기존 지표가 실제 사용 능력과 실패 유형을 충분히 반영하지 못해 모델 간 공정한 비교가 어렵습니다.",
+      "contribution_ko": "새 데이터셋 또는 데이터 구성 절차를 제시해 학습과 평가에 사용할 수 있는 재현 가능한 기반을 넓힙니다. 핵심 검증 대상은 평가·벤치마크의 성능과 실제 적용 가능성입니다.",
+      "url": "https://arxiv.org/abs/2612.41404v1",
+      "published_at": "2026-12-24T18:41:13+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Aljosa Marjanovic",
+        "Annika Betken",
+        "Catharina Gerarda Maria Groothuis-Oudshoorn",
+        "Johan de Rooij",
+        "Katharina Proksch"
+      ],
+      "keywords": [
+        "AI Systems & Evaluation",
+        "Evaluation & Benchmarks",
+        "benchmark"
+      ],
+      "primary_topic": "AI Systems & Evaluation",
+      "secondary_topic": "Evaluation & Benchmarks",
+      "primary_topic_ko": "AI 시스템·평가",
+      "secondary_topic_ko": "평가·벤치마크",
+      "classification_confidence": 0.58,
+      "matched_terms": [
+        "benchmark"
+      ],
+      "importance_score": 81,
+      "importance_label": "핵심",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41400",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Improved Analysis of Stein Variational Gradient Descent",
+      "summary": "Stein Variational Gradient Descent (SVGD) is a particle-based variational inference method that transports a collection of particles toward a target distribution through deterministic interacting updates. Existing convergence analyses of SVGD can broadly be divided into two regimes: Mean-Field SVGD, which studies the population (infinite-particle) limit of the algorithm, and Finite-Particle SVGD, which directly analyzes the practical algorithm with finitely many interacting particles. Despite substantial recent progress, existing theories in both regimes typically rely on restrictive assumptions that significantly limit their applicability. For instance, available convergence guarantees for Mean-Field SVGD may fail to cover even commonly used target distributions such as Gaussian mixtures, while existing finite-particle analyses can impose conditions that exclude even Gaussian target distributions. In this work, we develop an improved convergence analysis of SVGD that addresses these limitations in both the mean-field and finite-particle settings. Our results establish convergence under weaker assumptions than those required in prior work, thereby covering a broader class of practically relevant target distributions. Moreover, our analysis yields improved convergence guarantees over existing results. Together, these results provide a more general and sharper theoretical understanding of SVGD and help narrow the gap between its theoretical guarantees and its practical applicability.",
+      "summary_ko": "학습 방법·이론 분야에 속하며 핵심 연구 주제는 일반 머신러닝입니다. 학습·추론 비용을 낮추면서 성능을 유지하거나 높이는 방법을 제안합니다.",
+      "motivation_ko": "새로운 데이터 분포에서도 성능이 유지되고 학습 결과를 재현할 수 있는 일반화가 핵심 과제입니다.",
+      "contribution_ko": "이론적 분석과 검증 가능한 조건을 제시해 방법이 작동하는 범위와 한계를 설명합니다. 핵심 검증 대상은 일반 머신러닝의 성능과 실제 적용 가능성입니다.",
+      "url": "https://arxiv.org/abs/2612.41400v1",
+      "published_at": "2026-12-24T18:38:45+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Zijian Liu",
+        "Soumyadip Ghosh",
+        "Yingdong Lu",
+        "Tomasz Nowicki"
+      ],
+      "keywords": [
+        "Learning & Theory",
+        "General Machine Learning",
+        "cs.LG"
+      ],
+      "primary_topic": "Learning & Theory",
+      "secondary_topic": "General Machine Learning",
+      "primary_topic_ko": "학습 방법·이론",
+      "secondary_topic_ko": "일반 머신러닝",
+      "classification_confidence": 0.38,
+      "matched_terms": [
+        "cs.LG"
+      ],
+      "importance_score": 79,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41397",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+      "summary": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal cross-carrier composition attacks, a new class of threats in which two modified components from different carriers each pass their own security review and cause no violation individually, yet violate a security boundary when used together in a single task. To study this attack surface systematically, we specify the threat model and build CrossCraft, an automated red-teaming framework. CrossCraft decomposes a target violation into complementary parts and embeds them in existing components from two different carriers. It further maintains a generation memory that accumulates validation feedback to guide later attempts. Across all three carrier pairings, the attacks constructed by CrossCraft succeed in 50.8% of the runs on a held-out model, both components of every pair evade the state-of-the-art detectors for their carriers, and the completion rate of the modified components on their original tasks drops by only 2.8% in absolute terms. We therefore call on the community to recognize this emerging attack surface and develop defenses against harmful interactions across carriers.",
+      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 에이전트의 계획, 도구 선택과 실행 과정의 정확성·안정성을 살펴봅니다.",
+      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다.",
+      "contribution_ko": "이론적 분석과 검증 가능한 조건을 제시해 방법이 작동하는 범위와 한계를 설명합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
+      "url": "https://arxiv.org/abs/2612.41397v1",
+      "published_at": "2026-12-24T18:37:23+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Muchan Deng",
+        "Xiaoyu Zhang",
+        "Shuai Wang",
+        "Chao Shen"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Language Models",
+        "llm"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Language Models",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "언어 모델",
+      "classification_confidence": 0.74,
+      "matched_terms": [
+        "llm"
+      ],
+      "importance_score": 96,
+      "importance_label": "핵심",
+      "importance_reason": "급상승 주제 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41394",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Every Sign Counts: Human-in-the-Loop Mining for Sign Spotting in News Videos",
+      "summary": "Progress in sign language translation has been driven by large corpora of subtitled continuous signing, most prominently for British Sign Language (BSL), where sign-spotting has further turned subtitles into sign-level annotations. Such co-articulated annotations, needed to train large-vocabulary sign recognition and shown to improve translation, do not exist for Indian Sign Language (ISL). We build the first, mining a subtitled news channel over several rounds. In each round, a backbone, initially pretrained on BSL, proposes candidate exemplars of every sign in a sign bank from subtitle cues, by similarity to its dictionary clip. An annotator verifies them, accepted ones join the sign's reference set, and the backbone is finetuned on them for the next round. This works as (i) the BSL backbone bootstraps the loop without any ISL training, and (ii) in-domain exemplars improve proposals. We collect ISL-5K, 33.5K verified exemplars over 5.5K signs, and release two benchmarks. ISL-Spot provides the first dense sign-level annotations of ISL, for sign-spotting, isolated recognition of co-articulated signs, continuous recognition, and gloss-to-English translation. ISL-Live is a set of isolated signs recorded in the wild. On ISL-Spot, adding the collected exemplars as references improves sign-spotting by +9.4 pp. We provide baselines and release data to stimulate future research. Project page: https://vrroom.github.io/everysigncounts/",
+      "summary_ko": "AI 시스템·평가 분야에 속하며 핵심 연구 주제는 평가·벤치마크입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "기존 지표가 실제 사용 능력과 실패 유형을 충분히 반영하지 못해 모델 간 공정한 비교가 어렵습니다. 실제 환경으로 옮겼을 때 발생하는 성능 저하를 줄이는 것이 핵심 동기입니다.",
+      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 핵심 검증 대상은 평가·벤치마크의 성능과 실제 적용 가능성입니다.",
+      "url": "https://arxiv.org/abs/2612.41394v1",
+      "published_at": "2026-12-24T18:34:59+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Sumit Chaturvedi",
+        "Suvrat Chaturvedi",
+        "Julie Dorsey"
+      ],
+      "keywords": [
+        "AI Systems & Evaluation",
+        "Evaluation & Benchmarks",
+        "benchmark"
+      ],
+      "primary_topic": "AI Systems & Evaluation",
+      "secondary_topic": "Evaluation & Benchmarks",
+      "primary_topic_ko": "AI 시스템·평가",
+      "secondary_topic_ko": "평가·벤치마크",
+      "classification_confidence": 0.58,
+      "matched_terms": [
+        "benchmark"
+      ],
+      "importance_score": 81,
+      "importance_label": "핵심",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41392",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Waterproof River: An AI Tutor for Waterproof",
+      "summary": "We introduce Waterproof River: An LLM-based tutor that augments the educational software Waterproof. In Waterproof, students can write proofs in controlled natural language. Waterproof River gives additional support with writing proofs in this form. We give an overview of its features, such as helping with syntax, asking for a hint, translating a free-form natural language proof to Waterproof syntax, and asking questions on the lecture notes. We present its implementation and discuss how such a tool could evolve based on in-class experience.",
+      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 환경을 인식하고 행동을 계획·제어하는 로봇 지능의 성능을 다룹니다.",
+      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다.",
+      "contribution_ko": "이론적 분석과 검증 가능한 조건을 제시해 방법이 작동하는 범위와 한계를 설명합니다. 핵심 검증 대상은 언어 모델의 성능과 실제 적용 가능성입니다.",
+      "url": "https://arxiv.org/abs/2612.41392v1",
+      "published_at": "2026-12-24T18:33:29+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Dick Arends",
+        "Pim Otte",
+        "Mikołaj Pujanek",
+        "Jim Portegies"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Language Models",
+        "llm"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Language Models",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "언어 모델",
+      "classification_confidence": 0.58,
+      "matched_terms": [
+        "llm"
+      ],
+      "importance_score": 95,
+      "importance_label": "핵심",
+      "importance_reason": "급상승 주제 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41391",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "CoreCalc: A Core Sequent Calculus Tool",
+      "summary": "We present a tool for teaching classical propositional logic using the sequent calculus. The tool is a concise formalization in the Isabelle proof assistant. The formalization shows that the proof system is sound and complete. The tool has been used for several years as a gentle introduction to propositional logic and automated reasoning in courses for computer science students.",
+      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 추론·인퍼런스입니다. 새로운 방법과 실험 결과, 실제 활용 가능성을 중심으로 핵심 내용을 살펴봅니다.",
+      "motivation_ko": "여러 단계의 추론에서는 작은 오류가 누적되며, 답이 맞더라도 추론 과정의 검증 가능성이 낮다는 한계가 있습니다.",
+      "contribution_ko": "이론적 분석과 검증 가능한 조건을 제시해 방법이 작동하는 범위와 한계를 설명합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
+      "url": "https://arxiv.org/abs/2612.41391v1",
+      "published_at": "2026-12-24T18:33:08+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Jørgen Villadsen"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Reasoning & Inference",
+        "reasoning"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Reasoning & Inference",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "추론·인퍼런스",
+      "classification_confidence": 0.58,
+      "matched_terms": [
+        "reasoning"
+      ],
+      "importance_score": 73,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41372",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Disease Foundation",
+      "summary": "Vision-language models (VLMs) for medical imaging are predominantly trained to match images with radiology reports using contrastive learning. However, this objective encourages coarse image-text alignment, while diseases may occupy only a few voxels in a 3D CT scan and a few words in a report. As a result, VLMs often miss diseases. We argue that medical foundation models should instead learn fine-grained disease detection and localization, two core tasks of clinical imaging. We introduce Disease Foundation, a foundation model trained with a new pretraining method that learns disease detection and segmentation directly from radiology reports, without requiring scarce disease segmentation masks. Our new loss functions turn disease descriptions in reports into constraints on disease presence, location, and extent, providing scalable supervision for learning voxel-level alignment between 3D image features and disease language embeddings. Trained on up to 186k 3D CT scans and reports, Disease Foundation surpassed alternative foundation models in disease detection (direct inference) and downstream disease segmentation, classification, and report generation. Disease Foundation surpassed the best alternative foundation model, RADAR (trained on a dataset an order of magnitude bigger than ours), by +6% average AUC in detecting 113 diseases. These results establish Disease Foundation as a state-of-the-art foundation model for abdominal CT and support report-supervised disease segmentation as an effective alternative to standard contrastive pretraining. Open code and model weights: https://github.com/MrGiovanni/DiseaseFoundation",
+      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 멀티모달 파운데이션 모델입니다. 학습·평가용 데이터의 구성과 품질, 활용 방법을 핵심적으로 살펴봅니다.",
+      "motivation_ko": "텍스트·이미지·음성 간 표현을 정확히 정렬하고 서로 다른 입력을 근거 있게 결합하는 일이 여전히 어렵습니다.",
+      "contribution_ko": "새 데이터셋 또는 데이터 구성 절차를 제시해 학습과 평가에 사용할 수 있는 재현 가능한 기반을 넓힙니다. 특히 안전성·강건성·신뢰성 측면의 실패를 줄이는 데 기여합니다.",
+      "url": "https://arxiv.org/abs/2612.41372v1",
+      "published_at": "2026-12-24T18:23:35+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Pedro R. A. S. Bassi",
+        "Szymon Płotka",
+        "Wenxuan Li",
+        "Fabian Ozga",
+        "Ignacy Kolton",
+        "Timing Yang",
+        "Feng Wang",
+        "Arkadiusz Sitek",
+        "Ulas Bagci",
+        "Jiancheng Yang",
+        "Kang Wang",
+        "Yang Yang",
+        "Alan L. Yuille",
+        "Zongwei Zhou"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Multimodal Foundation Models",
+        "vision-language",
+        "vlm"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Multimodal Foundation Models",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "멀티모달 파운데이션 모델",
+      "classification_confidence": 0.674,
+      "matched_terms": [
+        "vision-language",
+        "vlm"
+      ],
+      "importance_score": 74,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41368",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Tool, Memory, and Compact - per task via a bounded Generate $\\to$ Analyze $\\to$ Evolve loop. Second, Scale aggregates 1,000+ open-source Model Context Protocol (MCP) services into the verifiable RSI-Task Galaxy (10,000+ tasks) and grows a combinatorially diverse RSI-Harness Galaxy. Third, Internalize performs train-time harness distillation, converting diverse, high-efficiency passing traces - including hard cases unreachable by static retries - into one general agent via supervised fine-tuning. At test time on DeepSeek-V4.1-Flash-1017, plug-and-play evolution atop ReAct lifts AutomationBench (+6.33 pp), MCPMark Verified (+5.51 pp), and SkillsBench (+4.79 pp), and reproduces gains on Codex (avg. +4.48 pp), concentrated on non-Easy tasks. At collection scale, bounded evolution lifts training-pool coverage from 52.4% at $h_0$ to 79.5% (+27.1 pp across $h_1$--$h_5$, vs. 47.8% for static harness pass@4; 65.4% on 0/4 hard cases), cutting median turns 1.67$\\times$ (40 $\\to$ 24) and SFT length (155.9k $\\to$ 126.6k). Internalized into Qwen3.6-27B, task-by-harness scaling beats Static Pass@4 across all three benchmarks - MCPMark 79.53 (vs. 73.23), AutomationBench 52.33 (vs. 47.17), and SkillsBench 62.92 (vs. 49.26; avg. 64.93 vs. 56.55) - under native harnesses.",
+      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다.",
+      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
+      "url": "https://arxiv.org/abs/2612.41368v1",
+      "published_at": "2026-12-24T18:21:59+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Yingxin Li",
+        "Mingqiao Liu",
+        "Kaiyu Jiang",
+        "Yiyang Fan",
+        "Muxi Diao",
+        "Lele Yang",
+        "Chunyang Li",
+        "Xikai Liu",
+        "Xiaohui Chen",
+        "Bin Wen",
+        "Tingting Gao"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Language Models",
+        "llm"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Language Models",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "언어 모델",
+      "classification_confidence": 0.58,
+      "matched_terms": [
+        "llm"
+      ],
+      "importance_score": 95,
+      "importance_label": "핵심",
+      "importance_reason": "급상승 주제 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41358",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Group-Splat: Ray-Consistently Quantized Gaussian Features for 3D Scene Segmentation",
+      "summary": "3D scene segmentation aims to assign consistent instance labels to each element of a 3D representation, enabling applications like scene editing. Recent approaches built on 3D Gaussian Splatting (3DGS) achieve this by augmenting each Gaussian with a learnable feature vector. Since obtaining consistent instance annotations across multiple views is costly, these approaches commonly rely on 2D pseudo-labels from zero-shot tracking models to supervise Gaussian features and lift 2D instance identities into 3D representations. However, these pseudo-labels are not guaranteed to be consistent across views: the same object can be assigned different instance IDs, particularly at occlusions and viewpoint transitions. Under conflicting supervision, Gaussian features struggle to converge to a single instance representation. Moreover, $α$-blending poses a challenge at the pixel level: when different Gaussian features are blended along a ray, the weighted aggregation produces less discriminative pixel representations. To address these issues, we propose Group-Splat, which quantizes each Gaussian feature vector to its nearest prototype in a learnable codebook, with an orthogonality constraint to preserve discriminative power, forcing every Gaussian to commit to a single group rather than converging to intermediate representations. Moreover, beyond the Gaussian level, we also address pixel feature degradation by encouraging Gaussians along a ray to share the same group, reducing feature mixing during rendering. Finally, a noise-robust objective stabilizes training against imperfect pseudo-labels. Our experiments demonstrate that Group-Splat achieves state-of-the-art performance through its robustness to noisy pseudo-label supervision.",
+      "summary_ko": "비전·생성 미디어 분야에 속하며 핵심 연구 주제는 3D·공간 지능입니다. 모델의 안전성, 신뢰성 및 예상하지 못한 입력에 대한 대응을 분석합니다.",
+      "motivation_ko": "제한된 관측만으로 3차원 구조와 공간 관계를 복원할 때 기하학적 오류와 일반화 문제가 발생합니다.",
+      "contribution_ko": "새 모델·학습법 또는 프레임워크를 제안하고 기존 접근법과의 실험 비교를 통해 효과를 검증합니다. 특히 안전성·강건성·신뢰성 측면의 실패를 줄이는 데 기여합니다.",
+      "url": "https://arxiv.org/abs/2612.41358v1",
+      "published_at": "2026-12-24T18:11:28+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Gilhan Park",
+        "Tae-Young Kim",
+        "SuBeen Lee",
+        "Sanghoon Han",
+        "Jae-Pil Heo"
+      ],
+      "keywords": [
+        "Vision & Generative Media",
+        "3D & Spatial",
+        "gaussian splatting"
+      ],
+      "primary_topic": "Vision & Generative Media",
+      "secondary_topic": "3D & Spatial",
+      "primary_topic_ko": "비전·생성 미디어",
+      "secondary_topic_ko": "3D·공간 지능",
+      "classification_confidence": 0.58,
+      "matched_terms": [
+        "gaussian splatting"
+      ],
+      "importance_score": 61,
+      "importance_label": "주목",
+      "importance_reason": "신규 논문 · 24시간 내"
+    },
+    {
+      "external_id": "arxiv:2612.41351",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Allo3DLM: Video-Free Motion Captioning in the Context of Environment",
+      "summary": "Understanding user motion in its environmental context is essential for wearable assistants that guide users through tasks or detect mistakes. Recognizing what a user is doing requires understanding their motion in relation to the environment to distinguish, for example, raising an arm from opening a cabinet. We introduce the task of environment-aware motion captioning using motion data situated in a pre-scanned, static 3D environment, without egocentric video at inference time. Our method Allo3DLM takes motion and a static environmental point cloud as input and answers questions about the user's movements and interactions. A motion-environment encoder models the spatial and semantic coupling between user motion and the surrounding environment. Our claim-accounted pair selection in judge-based direct preference optimization improves caption correctness and reduces hallucinations. It prefers sampled captions that contain claims that are supported by other sampled captions. Despite operating without egocentric video, Allo3DLM performs comparably or better, outperforming video-based baselines on language metrics by up to 5.9% on BERT-F1, 5.3% on CIDEr, and achieving the highest LLM judge scores. A human evaluation further demonstrates a 4.8% improvement in human annotator ratings over competing baselines.",
+      "summary_ko": "AI 시스템·평가 분야에 속하며 핵심 연구 주제는 평가·벤치마크입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "기존 지표가 실제 사용 능력과 실패 유형을 충분히 반영하지 못해 모델 간 공정한 비교가 어렵습니다.",
+      "contribution_ko": "새 모델·학습법 또는 프레임워크를 제안하고 기존 접근법과의 실험 비교를 통해 효과를 검증합니다. 핵심 검증 대상은 평가·벤치마크의 성능과 실제 적용 가능성입니다.",
+      "url": "https://arxiv.org/abs/2612.41351v1",
+      "published_at": "2026-12-24T18:05:32+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Dominik Hollidt",
+        "Christian Holz"
+      ],
+      "keywords": [
+        "AI Systems & Evaluation",
+        "Evaluation & Benchmarks",
+        "evaluation",
+        "human evaluation"
+      ],
+      "primary_topic": "AI Systems & Evaluation",
+      "secondary_topic": "Evaluation & Benchmarks",
+      "primary_topic_ko": "AI 시스템·평가",
+      "secondary_topic_ko": "평가·벤치마크",
+      "classification_confidence": 0.674,
+      "matched_terms": [
+        "evaluation",
+        "human evaluation"
+      ],
+      "importance_score": 82,
+      "importance_label": "핵심",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41344",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
+      "summary": "Informal caregivers of persons with Alzheimer's disease and related dementias often need timely, practical, and emotionally supportive guidance, yet existing large language model (LLM) evaluations for healthcare primarily emphasize clinical correctness, retrieval faithfulness, or general text quality. These criteria are necessary but insufficient for dementia caregiver support, where a response may be factually accurate while still being too abstract, emotionally insensitive, difficult to understand, or unrealistic for home-based care. We introduce DemenCare, a caregiver-centric evaluation framework with pilot human evaluation for assessing LLM-generated educational support for informal dementia caregivers. DemenCare defines ten metrics across five categories: safety, actionability, empathy, clarity, and grounding. We conduct two human rating studies comparing peer-written and LLM-generated answers to informal caregiver questions. The results show that AI-generated responses generally receive higher ratings than sampled peer-written responses on most dimensions. Additionally, we find that grounding alone does not guarantee stronger empathy, redirection, or crisis-sensitive support. In particular, retrieval-augmented generation (RAG) answers score higher than baseline LLM answers on reading level and are otherwise rated similarly, with no gain in empathy or redirection. DemenCare provides a literature-informed candidate metric set, an operational scoring rubric, and pilot evidence about its use for developing and auditing AI systems for informal dementia caregiver support, without implying readiness for autonomous clinical deployment. The present evaluation covers 45 answers spanning 25 unique caregiver questions and should be read as hypothesis-generating rather than as a comprehensive benchmark.",
+      "summary_ko": "AI 시스템·평가 분야에 속하며 핵심 연구 주제는 평가·벤치마크입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "기존 지표가 실제 사용 능력과 실패 유형을 충분히 반영하지 못해 모델 간 공정한 비교가 어렵습니다. 실제 환경으로 옮겼을 때 발생하는 성능 저하를 줄이는 것이 핵심 동기입니다.",
+      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 특히 안전성·강건성·신뢰성 측면의 실패를 줄이는 데 기여합니다.",
+      "url": "https://arxiv.org/abs/2612.41344v1",
+      "published_at": "2026-12-24T18:00:43+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Tyler Morris",
+        "Carter Whitworth",
+        "Jennifer Martindale-Adams",
+        "Linda O. Nichols",
+        "Sharon Bowland",
+        "Yunhe Feng",
+        "Xiaopeng Zhao",
+        "Wenjun Zhou"
+      ],
+      "keywords": [
+        "AI Systems & Evaluation",
+        "Evaluation & Benchmarks",
+        "benchmark",
+        "evaluation"
+      ],
+      "primary_topic": "AI Systems & Evaluation",
+      "secondary_topic": "Evaluation & Benchmarks",
+      "primary_topic_ko": "AI 시스템·평가",
+      "secondary_topic_ko": "평가·벤치마크",
+      "classification_confidence": 0.834,
+      "matched_terms": [
+        "benchmark",
+        "evaluation",
+        "human evaluation"
+      ],
+      "importance_score": 83,
+      "importance_label": "핵심",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41338",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps",
+      "summary": "Continuous diffusion language models (CDLMs) offer a promising approach to parallel text generation through iterative denoising. At inference time, a sampler turns the model's predictions into text, typically by simulating a probability-flow ODE. However, even accurate integration can produce incompatible combinations of individually plausible tokens when the model underestimates their dependence. We introduce CDLM-Solver, a training-free sampler that produces significantly better text from the same pretrained models with far fewer function evaluations (NFEs). By extrapolating changes in the model's predictions, CDLM-Solver strengthens feedback between positions. In a simple two-token model, we show how this feedback exploits learned dependencies. When the model is still undecided, feedback can strengthen a preference for a compatible pair while weakening one for a mismatched pair. By measuring how strongly positions influence one another, we identify a narrow range of noise levels in which to concentrate network evaluations for few-step generation. On LangFlow-OpenWebText, CDLM-Solver generates 1024-token passages in just 16 NFEs, running 45 times faster than 1024-step native sampling while more than halving generative perplexity at higher within-sample entropy. Blind LLM evaluations also favor CDLM-Solver over native sampling on both OpenWebText and LM1B. CDLM-Solver further transfers to FLM and two additional in-house CDLMs.",
+      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다.",
+      "contribution_ko": "새 모델·학습법 또는 프레임워크를 제안하고 기존 접근법과의 실험 비교를 통해 효과를 검증합니다. 특히 새로운 데이터와 환경으로의 일반화 성능을 검증하는 데 초점을 둡니다.",
+      "url": "https://arxiv.org/abs/2612.41338v1",
+      "published_at": "2026-12-24T17:59:09+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Mingzhi Zhang",
+        "Weijian Luo",
+        "Tianyang Hu",
+        "Jun S. Liu"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Language Models",
+        "language model",
+        "llm"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Language Models",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "언어 모델",
+      "classification_confidence": 0.792,
+      "matched_terms": [
+        "language model",
+        "llm"
+      ],
+      "importance_score": 97,
+      "importance_label": "핵심",
+      "importance_reason": "급상승 주제 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41334",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+      "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU baseline. We introduce NumericBridge, an open-source framework for diagnosing and mitigating numerical discrepancies across inference, supervised fine-tuning, and reinforcement learning. Given a single natural-language request, an agent can autonomously adapt both environments, run experiments, identify the cause, implement and verify a fix, and draft an upstream pull request. We also establish an open community where developers extend shared cases with new measurements, tests, and fixes that agents can reuse in later investigations. By December 2026, the NumericBridge community had documented 1,109 cases, 677 issues, and 279 validated repairs. Contributors had also submitted 45 pull and merge requests to 21 upstream projects, with three already merged.",
+      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 에이전트의 계획, 도구 선택과 실행 과정의 정확성·안정성을 살펴봅니다.",
+      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다.",
+      "contribution_ko": "새 모델·학습법 또는 프레임워크를 제안하고 기존 접근법과의 실험 비교를 통해 효과를 검증합니다. 핵심 검증 대상은 언어 모델의 성능과 실제 적용 가능성입니다.",
+      "url": "https://arxiv.org/abs/2612.41334v1",
+      "published_at": "2026-12-24T17:56:57+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Xinyuan Xie",
+        "Zheng Yu",
+        "Ruijie Zhang",
+        "Yibo Feng",
+        "Peizheng Yuan",
+        "Yexing Zhang",
+        "Xinfei Deng",
+        "Shuncai Wang",
+        "Liang Zhang",
+        "Tian Ding",
+        "Xiang Li",
+        "Bingyi Jing",
+        "Benyou Wang"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Language Models",
+        "language model",
+        "large language model"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Language Models",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "언어 모델",
+      "classification_confidence": 0.674,
+      "matched_terms": [
+        "language model",
+        "large language model"
+      ],
+      "importance_score": 96,
+      "importance_label": "핵심",
+      "importance_reason": "급상승 주제 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41332",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+      "summary": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question through computer-aided design (CAD), a representative productivity domain that demands visual-spatial reasoning and long-horizon tool use while providing explicit constraints for reliable evaluation. However, existing CAD benchmarks largely focus on simple parts and isolated operations, leaving complete professional workflows underexplored. We therefore introduce CADFlow, a benchmark of 130 professional CAD assignments spanning five domains, from mechanical design and architecture to circuit and PCB design. Each assignment pairs a detailed engineering brief with heterogeneous materials, such as drawings, specifications, and existing native CAD projects, requiring agents to coordinate interdependent operations in native CAD environments to deliver a coherent design. To evaluate these open-ended deliverables, we combine programmatic checks of explicit constraints with independent agent inspection, scoring functional correctness, engineering quality, and visual quality separately. Experiments across twelve frontier (M)LLMs show that even the strongest agent reaches only 71.93 out of 100, and most score below 50. While current models can often construct plausible basic geometry, they struggle to maintain coherence across long-horizon workflows and satisfy professional assembly and manufacturing requirements.",
+      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 멀티모달 파운데이션 모델입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "텍스트·이미지·음성 간 표현을 정확히 정렬하고 서로 다른 입력을 근거 있게 결합하는 일이 여전히 어렵습니다.",
+      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
+      "url": "https://arxiv.org/abs/2612.41332v1",
+      "published_at": "2026-12-24T17:55:10+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Yuchi Wang",
+        "Xinyu Fang",
+        "Rongyao Fang",
+        "Tiancheng Gu",
+        "Weihao Yu",
+        "Xilin Wei",
+        "Yizhou Wang",
+        "Dayiheng Liu",
+        "Hongsheng Li",
+        "Shuai Bai"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Multimodal Foundation Models",
+        "multimodal"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Multimodal Foundation Models",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "멀티모달 파운데이션 모델",
+      "classification_confidence": 0.74,
+      "matched_terms": [
+        "multimodal"
+      ],
+      "importance_score": 74,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41331",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents",
+      "summary": "Long-horizon mobile manipulation requires sustaining physical progress across coupled actions. Existing robot-use agents close the loop over vision and controller status, but these signals alone fail to expose coupled feasibility, realized physical effects, or how local repairs disturb prior progress. Rather than perfecting every motion, reliable long-horizon robot use requires grounding this closed loop in physical execution so recovery targets the missing physical effect. We introduce GroundedRUA, which equips a frozen foundation model with lightweight, deterministic physical computation derived solely from onboard observations and local robot state, without policy training, privileged state, persistent world modeling, or scripted recovery. It integrates three composable capabilities: feasibility grounding verifies coupled reachability before acting, deviation diagnosis explains stalled motions and flags uncertain grasps after acting, and progress continuity safeguards stability and prior outcomes across steps. Driven by a single frozen GPT-6.2-Sol model across 300 BEHAVIOR-1K episodes spanning all 100 tasks, GroundedRUA achieves a 70.7% success rate and a 0.809 mean progress score, reaching 78.0% Pass@2 and 0.872 mean progress with a second independent rollout, while outperforming prior generalist robot-use agents by 21.0 percentage points at matched reasoning effort. Controlled ablations at matched inference cost show that removing action-level grounding and progress continuity drops 20-task completion from 75.0% to 30.0% while tripling stalled arm motions and triggering sustained navigation stalls, and the same local framework transfers directly to physical wheeled dual-arm robots.",
+      "summary_ko": "로보틱스·의사결정 AI 분야에 속하며 핵심 연구 주제는 로보틱스·조작입니다. 에이전트의 계획, 도구 선택과 실행 과정의 정확성·안정성을 살펴봅니다.",
+      "motivation_ko": "시뮬레이션과 실제 환경의 차이, 장기 행동 계획의 오차 때문에 로봇 정책을 현실에 안정적으로 적용하기 어렵습니다.",
+      "contribution_ko": "새 모델·학습법 또는 프레임워크를 제안하고 기존 접근법과의 실험 비교를 통해 효과를 검증합니다. 특히 새로운 데이터와 환경으로의 일반화 성능을 검증하는 데 초점을 둡니다.",
+      "url": "https://arxiv.org/abs/2612.41331v1",
+      "published_at": "2026-12-24T17:53:41+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Yuanshuai Li",
+        "Yuping Yan",
+        "Yunqi Zhao",
+        "Jiaqi Cheng",
+        "Bingxun Guo",
+        "Yaochu Jin"
+      ],
+      "keywords": [
+        "Embodied & Decision AI",
+        "Robotics & Manipulation",
+        "robot",
+        "manipulation"
+      ],
+      "primary_topic": "Embodied & Decision AI",
+      "secondary_topic": "Robotics & Manipulation",
+      "primary_topic_ko": "로보틱스·의사결정 AI",
+      "secondary_topic_ko": "로보틱스·조작",
+      "classification_confidence": 0.792,
+      "matched_terms": [
+        "robot",
+        "manipulation"
+      ],
+      "importance_score": 80,
+      "importance_label": "핵심",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41323",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "eCREAM-medCorpus-v1.1, a freely accessible dataset of 9.3 million clinical notes from emergency departments of five Italian hospitals",
+      "summary": "While clinical notes serve as a backbone for several research fields, access to large-scale real-world clinical text remains limited by privacy, governance, and data-quality challenges. We present eCREAM-medCorpus-v1.1, a large-scale dataset of de-identified emergency department clinical notes collected from five Italia hospitals, composed by 9.3 million free-text clinical notes and 293.6 million words. The resource is released1 under a Creative Common Attribution licence (CC-BY 4.0), and it is intended to support clinical natural language processing, information extraction, language model adaptation and evaluation, and research on cross-institutional generalisation. We describe the data-generation, the de-identification procedures and validation, and the release format.",
+      "summary_ko": "과학·산업 응용 분야에 속하며 핵심 연구 주제는 생명과학·헬스케어입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "임상·생물 데이터의 희소성 및 기관 간 차이 때문에 높은 정확도와 안전한 일반화가 요구됩니다. 실제 환경으로 옮겼을 때 발생하는 성능 저하를 줄이는 것이 핵심 동기입니다.",
+      "contribution_ko": "새 데이터셋 또는 데이터 구성 절차를 제시해 학습과 평가에 사용할 수 있는 재현 가능한 기반을 넓힙니다. 특히 안전성·강건성·신뢰성 측면의 실패를 줄이는 데 기여합니다.",
+      "url": "https://arxiv.org/abs/2612.41323v1",
+      "published_at": "2026-12-24T17:48:26+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Pietro Ferrazzi",
+        "Martina Calderaro",
+        "Pedro Gabriel Campana",
+        "Felice Catania",
+        "Lisa Fontana",
+        "David Frontini",
+        "Giulia Ghilardi",
+        "Tiziano Labruna",
+        "Alberto Lavelli",
+        "Giovanni Nattino",
+        "Fabiola Signorini",
+        "Manuela Speranza",
+        "Roberto Zanoli",
+        "Daniela Zatelli",
+        "Guido Bertolini",
+        "Bernardo Magnini"
+      ],
+      "keywords": [
+        "Science & Applications",
+        "Biology & Healthcare",
+        "clinical"
+      ],
+      "primary_topic": "Science & Applications",
+      "secondary_topic": "Biology & Healthcare",
+      "primary_topic_ko": "과학·산업 응용",
+      "secondary_topic_ko": "생명과학·헬스케어",
+      "classification_confidence": 0.74,
+      "matched_terms": [
+        "clinical"
+      ],
+      "importance_score": 62,
+      "importance_label": "주목",
+      "importance_reason": "신규 논문 · 24시간 내"
+    },
+    {
+      "external_id": "arxiv:2612.41320",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Patch-Conditioned Regression Recovery from Partial Success in Coding Agents",
+      "summary": "Autonomous coding agents are typically evaluated by whether they ultimately produce a patch that resolves a software issue. Yet an agent may reach an intermediate state that is neither a complete failure nor a correct solution: its edit can fix the requested behavior while introducing regressions in functionality that previously worked. We study recovery from such states through Patch-Conditioned Regression Recovery (PCRR), where an agent must repair the introduced regression without undoing the target fix already achieved. We introduce Repair-the-Repair, a benchmark of 67 behaviorally verified partial-success states spanning 43 SWE-bench issues, constructed from naturally occurring coding-agent outputs and execution trajectories. Across three model families and two recovery conditions, complete recovery remains difficult, with Recovery@1 ranging from only 11.9% to 23.9%. Recovery failures are also structured: models more often preserve the target fix while leaving the regression unresolved than repair the regression at the cost of losing the fix. Explicitly exposing the two recovery obligations consistently increases regression repair, but its effect on target preservation and complete recovery is model dependent. Finally, 14 issues contain multiple verified PCRR states, enabling controlled analysis of candidate-state dependence. Recovery outcomes frequently differ across states for the same issue, and behavioral divergence remains even after restricting analysis to applicable recovery edits. These results show that post-action recoverability depends not only on the software issue but also on the intermediate state created by the agent, motivating agent resilience as a complementary dimension of coding-agent evaluation.",
+      "summary_ko": "AI 시스템·평가 분야에 속하며 핵심 연구 주제는 평가·벤치마크입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "기존 지표가 실제 사용 능력과 실패 유형을 충분히 반영하지 못해 모델 간 공정한 비교가 어렵습니다.",
+      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 핵심 검증 대상은 평가·벤치마크의 성능과 실제 적용 가능성입니다.",
+      "url": "https://arxiv.org/abs/2612.41320v1",
+      "published_at": "2026-12-24T17:46:25+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Lang Hong Nguyet Anh",
+        "Ho Viet Duc Luong"
+      ],
+      "keywords": [
+        "AI Systems & Evaluation",
+        "Evaluation & Benchmarks",
+        "benchmark",
+        "evaluation"
+      ],
+      "primary_topic": "AI Systems & Evaluation",
+      "secondary_topic": "Evaluation & Benchmarks",
+      "primary_topic_ko": "AI 시스템·평가",
+      "secondary_topic_ko": "평가·벤치마크",
+      "classification_confidence": 0.674,
+      "matched_terms": [
+        "benchmark",
+        "evaluation"
+      ],
+      "importance_score": 82,
+      "importance_label": "핵심",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41318",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "A Progressively Compensated Linear Indexer for Sparse Attention",
+      "summary": "A few index heads can identify which keys deserve full scoring even when those heads cannot reliably select the final attention set. We exploit this difference in the Progressively Compensated Linear Indexer (PCLI). A linear scan uses activation rates from completed query blocks. The variant PCLI$^\\dagger$ restores nonlinear responses on successively smaller pools, prioritizing heads whose residuals varied most across keys in the preceding block. On 24 held-out LongBench v2 contexts with GLM-5.3, PCLI$^\\dagger$ lowers mean relative attention output error from 0.162% to 0.035% at the same estimated scoring budget as direct reranking. Freezing the first head order gives 0.036% error. These results suggest that a small subset of heads can guide pruning even when final selection still requires all heads.",
+      "summary_ko": "AI 시스템·평가 분야에 속하며 핵심 연구 주제는 최적화·압축입니다. 학습·추론 비용을 낮추면서 성능을 유지하거나 높이는 방법을 제안합니다.",
+      "motivation_ko": "모델 크기와 비용을 줄이면 정확도와 강건성이 함께 저하될 수 있는 절충 문제가 있습니다.",
+      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 핵심 검증 대상은 최적화·압축의 성능과 실제 적용 가능성입니다.",
+      "url": "https://arxiv.org/abs/2612.41318v1",
+      "published_at": "2026-12-24T17:45:53+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Gramsci Li",
+        "Heng Xu",
+        "Lele Yang",
+        "Zhu Meng",
+        "Fei Su",
+        "Zhicheng Zhao"
+      ],
+      "keywords": [
+        "AI Systems & Evaluation",
+        "Optimization & Compression",
+        "pruning"
+      ],
+      "primary_topic": "AI Systems & Evaluation",
+      "secondary_topic": "Optimization & Compression",
+      "primary_topic_ko": "AI 시스템·평가",
+      "secondary_topic_ko": "최적화·압축",
+      "classification_confidence": 0.58,
+      "matched_terms": [
+        "pruning"
+      ],
+      "importance_score": 61,
+      "importance_label": "주목",
+      "importance_reason": "신규 논문 · 24시간 내"
+    },
+    {
+      "external_id": "arxiv:2612.41317",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State",
+      "summary": "An AI agent may plan offline without current authority to invoke tools. We study sound authorization under stale policy state using timebounded, authority-enforced predicate commitments (policy leases), not cached verdicts. Budgeted lease selection maximizes weighted certifiable ALLOW and DENY decisions under a flexibility floor; this objective is distinct from action continuation. For independent policy modules with tree-shaped task interactions, adaptive channel-factored inference (ACFI) computes exact messages while retaining feasible signature correlations. We establish exactness, structural complexity and certificate language boundaries. In nine synthetic configurations (108 timed runs), four exact solvers agree on root exact budget tables within each configuration. In one dense binary case semantic ACFI takes 50.25 ms versus 477.39 ms for explicit direct interface quotient (9.50-fold), but a matched factored kernel takes 30.84 ms. In a separate scripted-tool-proposal simulation (720 proposals across three episodes), budgeted leases certify 92 ALLOW and 183 DENY decisions with zero false authorizations under enforced commitments. Stale-cache authorization returns 136 false allows under paired attempted updates; blanket fail-closed admits none. The deny weighted episode yields no certified allows, exposing the difference between certification and continuation. Leases block 13 of 78 attempted policy updates. These results characterize a conditional authorization gate, not endto-end agent safety: no LLM, production agent, real tool execution or physical device is evaluated",
+      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 에이전트의 계획, 도구 선택과 실행 과정의 정확성·안정성을 살펴봅니다.",
+      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다.",
+      "contribution_ko": "이론적 분석과 검증 가능한 조건을 제시해 방법이 작동하는 범위와 한계를 설명합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
+      "url": "https://arxiv.org/abs/2612.41317v1",
+      "published_at": "2026-12-24T17:45:44+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Muralidhar Kurni",
+        "Ramesh Krishnamaneni"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Language Models",
+        "llm"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Language Models",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "언어 모델",
+      "classification_confidence": 0.58,
+      "matched_terms": [
+        "llm"
+      ],
+      "importance_score": 95,
+      "importance_label": "핵심",
+      "importance_reason": "급상승 주제 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41316",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers",
+      "summary": "The FDA Adverse Event Reporting System (FAERS) supports large-scale post-marketing safety surveillance, but conventional disproportionality methods produce thousands of drug-event associations requiring further investigation. We present a scalable framework that combines deterministic signal detection, multidimensional evidence profiling, and agentic investigation with external scientific evidence. We processed approximately 20.7 million FAERS reports using a Parquet-DuckDB architecture. Stage 1 detects candidate associations using the reporting odds ratio (ROR), proportional reporting ratio (PRR), and empirical Bayes geometric mean (EBGM). Stage 2 evaluates six dimensions: temporal reporting, therapeutic-class consistency, disease context, comedications, patient severity, and FDA labeling. Stage 3 uses two coordinated large language model agents to integrate these findings and assess evidence from PubMed and ClinicalTrials.gov, with deterministic validation and targeted self-correction. Across myeloma, leukemia, and lymphoma, the framework investigated 5,223 candidate signals; 5,220 (99.9%) completed investigation and passed automated validation. External evidence supported 41.3-43.5% of core drug-event associations, and 42.4-46.2% of signals had at least one supported contextual component. External support was negligibly correlated with disproportionality strength. Cross-model comparison showed greater consistency in core association assessments than in individual evidence components. These results demonstrate the feasibility of scalable, reproducible, evidence-grounded agentic investigation that complements statistical signal detection. Code: https://github.com/hosseinsholehrasa/FAERS-Agentic-Investigation",
+      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 에이전트·도구 사용입니다. 에이전트의 계획, 도구 선택과 실행 과정의 정확성·안정성을 살펴봅니다.",
+      "motivation_ko": "에이전트가 계획을 세우고 외부 도구를 호출하는 과정에서 선택 오류가 연쇄적으로 커지고 장기 작업의 안정성이 떨어질 수 있습니다.",
+      "contribution_ko": "여러 구성 요소를 연결한 시스템 또는 파이프라인을 구현해 실제 사용과 반복 실험이 가능한 형태로 제시합니다. 특히 안전성·강건성·신뢰성 측면의 실패를 줄이는 데 기여합니다.",
+      "url": "https://arxiv.org/abs/2612.41316v1",
+      "published_at": "2026-12-24T17:42:26+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Hossein Sholehrasa",
+        "Xuan Xu",
+        "Shahzad Raza",
+        "Doina Caragea",
+        "Muhammad Talha Shaukat",
+        "Faiz Anwer",
+        "Majid Jaberi-Douraki"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Agents & Tool Use",
+        "agentic"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Agents & Tool Use",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "에이전트·도구 사용",
+      "classification_confidence": 0.74,
+      "matched_terms": [
+        "agentic"
+      ],
+      "importance_score": 77,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41311",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "PHYSCAST: Accurate and Efficient Neural Simulation for Rigid Bodies",
+      "summary": "Neural simulators have emerged as a promising direction for physical AI, but existing approaches typically predict the motion of dense surface points autoregressively. In this paper, we introduce PHYSCAST: a simple, flexible, and general framework for accurate and efficient neural simulation of rigid bodies. To enforce rigidity, PHYSCAST directly predicts the SE(3) motion of each object, so that all of its surface points move together as a coherent whole. We also predict all future frames simultaneously, without relying on error-prone motion histories. Extensive experiments on four MOVi datasets and two articulated-body datasets demonstrate substantial improvements in terms of both accuracy and efficiency. Notably, PHYSCAST is the first neural rigid body simulator that works effectively on articulated bodies, being 100 times more accurate and 300 times faster. Finally, unlike previous methods, PHYSCAST continues to improve as the training dataset grows, making it a promising step toward foundation models for rigid-body neural simulation.",
+      "summary_ko": "비전·생성 미디어 분야에 속하며 핵심 연구 주제는 인지·인식입니다. 학습·평가용 데이터의 구성과 품질, 활용 방법을 핵심적으로 살펴봅니다.",
+      "motivation_ko": "실제 환경의 가림·노이즈·분포 변화에서도 객체와 장면을 안정적으로 인식해야 합니다.",
+      "contribution_ko": "새 데이터셋 또는 데이터 구성 절차를 제시해 학습과 평가에 사용할 수 있는 재현 가능한 기반을 넓힙니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
+      "url": "https://arxiv.org/abs/2612.41311v1",
+      "published_at": "2026-12-24T17:40:13+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Dhrubo Saha",
+        "Chuanxia Zheng"
+      ],
+      "keywords": [
+        "Vision & Generative Media",
+        "Perception & Recognition",
+        "cs.CV"
+      ],
+      "primary_topic": "Vision & Generative Media",
+      "secondary_topic": "Perception & Recognition",
+      "primary_topic_ko": "비전·생성 미디어",
+      "secondary_topic_ko": "인지·인식",
+      "classification_confidence": 0.38,
+      "matched_terms": [
+        "cs.CV"
+      ],
+      "importance_score": 59,
+      "importance_label": "주목",
+      "importance_reason": "신규 논문 · 24시간 내"
+    },
+    {
+      "external_id": "arxiv:2612.41309",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "cinnamon: A Python Library for Declaring, Checking, and Reusing Configuration Spaces in Machine Learning",
+      "summary": "A machine learning study compares many configurations of an experiment, and may build on the models and data loaders of other projects. In Python configuration libraries, however, a configuration typically describes a single run. An invalid combination of parameter values may thus be detected only after other runs have completed, and a study that reuses the configuration of another project has to select or declare its alternative values again. We present cinnamon, an open-source Python library that declares the configuration space of a study, namely the set of configurations it compares, independently of the Python classes implementing its experiments, which we call components. A typed configuration declares each parameter with its default value, range, description, and alternative values, as well as the conditions between parameters. A registration binds each configuration to its component through a key, and other configurations, including those of other projects, depend on it by naming this key. Before constructing any component, cinnamon follows these dependencies, derives every combination of alternative values, and rejects each combination that violates a range or a condition, reporting the reason. cinnamon is available under the MIT license at https://github.com/nlp-unibo/cinnamon.",
+      "summary_ko": "학습 방법·이론 분야에 속하며 핵심 연구 주제는 일반 머신러닝입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "새로운 데이터 분포에서도 성능이 유지되고 학습 결과를 재현할 수 있는 일반화가 핵심 과제입니다.",
+      "contribution_ko": "새 모델·학습법 또는 프레임워크를 제안하고 기존 접근법과의 실험 비교를 통해 효과를 검증합니다. 핵심 검증 대상은 일반 머신러닝의 성능과 실제 적용 가능성입니다.",
+      "url": "https://arxiv.org/abs/2612.41309v1",
+      "published_at": "2026-12-24T17:38:00+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Federico Ruggeri"
+      ],
+      "keywords": [
+        "Learning & Theory",
+        "General Machine Learning",
+        "machine learning"
+      ],
+      "primary_topic": "Learning & Theory",
+      "secondary_topic": "General Machine Learning",
+      "primary_topic_ko": "학습 방법·이론",
+      "secondary_topic_ko": "일반 머신러닝",
+      "classification_confidence": 0.74,
+      "matched_terms": [
+        "machine learning"
+      ],
+      "importance_score": 82,
+      "importance_label": "핵심",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41307",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Fisher-Informed Neural Operators for PDE-Constrained Inversion",
+      "summary": "Scientific inverse problems often require repeated evaluations of high-dimensional PDE forward models, motivating neural surrogates as efficient alternatives to accurate numerical solvers. However, even when a surrogate closely approximates a numerical solver in $L^2$, using it as the forward model can yield highly inaccurate parameter estimates. Here, we study gradient-based minimization of observation error for parameter inversion and propose training neural surrogates using the leading eigenvectors of an amortized Fisher information matrix. The resulting Fisher-informed Neural Operator (FINO) is a derivative-informed neural operator that learns the forward model Jacobian only along directions relevant to maximum likelihood optimization. For computational efficiency, FINO uses randomized SVD to obtain an amortized set of Fisher-information eigenvectors. Our theoretical analysis relates Fisher directions to maximum-likelihood estimate recovery and characterizes how the effective rank of the inverse problem Jacobian enters through spectral truncation and conditioning. We evaluate FINO across seven inverse problems spanning Darcy flow, Navier--Stokes at different Reynolds numbers, Burgers at multiple grid resolutions, and seismic imaging. The results highlight the value of derivative supervision at high effective Fisher rank, where inverse sensitivity spans many parameter directions. On Navier--Stokes at $Re=100$, FINO reduces mean parameter RMSE by $42.8\\%$ relative to FNO trained only with $L^2$ and achieves lower RMSE than all five baselines. Controlled spectral decay experiments support this mechanism, while training set sweeps show that informative supervision directions enable better recovery from fewer training examples. The additional offline cost can be spread across repeated inversions.",
+      "summary_ko": "AI 시스템·평가 분야에 속하며 핵심 연구 주제는 평가·벤치마크입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "기존 지표가 실제 사용 능력과 실패 유형을 충분히 반영하지 못해 모델 간 공정한 비교가 어렵습니다.",
+      "contribution_ko": "이론적 분석과 검증 가능한 조건을 제시해 방법이 작동하는 범위와 한계를 설명합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
+      "url": "https://arxiv.org/abs/2612.41307v1",
+      "published_at": "2026-12-24T17:36:52+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Jeongjin Park",
+        "Grant Bruer",
+        "Huseyin Tuna Erdinc",
+        "Richard Rex Arockiasamy",
+        "Nisha Chandramoorthy",
+        "Felix Herrmann"
+      ],
+      "keywords": [
+        "AI Systems & Evaluation",
+        "Evaluation & Benchmarks",
+        "evaluation"
+      ],
+      "primary_topic": "AI Systems & Evaluation",
+      "secondary_topic": "Evaluation & Benchmarks",
+      "primary_topic_ko": "AI 시스템·평가",
+      "secondary_topic_ko": "평가·벤치마크",
+      "classification_confidence": 0.58,
+      "matched_terms": [
+        "evaluation"
+      ],
+      "importance_score": 81,
+      "importance_label": "핵심",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41306",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "A two-finger harvesting end-effector with belt-driven active surfaces for in-hand reorientation and continuous transfer of fruit: design analysis and laboratory proof of concept",
+      "summary": "Most fruit harvesting end-effectors hold the fruit on static contact surfaces, so the arm must return to a release point after each detachment. This study presents a belt-type two-finger end-effector whose actively driven finger surfaces grip the fruit, reorient it in the hand and carry it out of the end-effector after detachment. A design analysis sized the finger opening for 51 to 95 mm fruit, bounded the contact distance between a published apple tissue force limit and the friction needed to twist off the smallest fruit, and related belt motion to fruit transfer and rotation. The end-effector, mounted on a three-axis linear arm, was evaluated in three laboratory tests. In grip tests on 42 apples and tomatoes of six types, every fruit was held through detachment and transfer at its stable gripping angle, which decreased linearly with diameter and remained at or above the predicted first-contact angle. Opposite belt motion corrected initial orientation deviations of 10° to 30° in the held fruit with an effective slip factor of 0.91, leaving a mean absolute final deviation of 1.9°, whereas wrist rotation aligned the end-effector with the fruit before gripping to within 0.8° on average. In a canopy test with camera-based localization, continuous pick-and-transfer reduced the time for five fruits by 35.0 $\\pm$ 1.7% compared with pick-and-place, and 47 of 50 picking attempts succeeded. These results demonstrate, as a laboratory proof of concept, that a single belt-driven mechanism can combine grasping, in-hand reorientation and continuous fruit transfer, with dimensions set by design relations.",
+      "summary_ko": "로보틱스·의사결정 AI 분야에 속하며 핵심 연구 주제는 로보틱스·조작입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "시뮬레이션과 실제 환경의 차이, 장기 행동 계획의 오차 때문에 로봇 정책을 현실에 안정적으로 적용하기 어렵습니다.",
+      "contribution_ko": "이론적 분석과 검증 가능한 조건을 제시해 방법이 작동하는 범위와 한계를 설명합니다. 특히 새로운 데이터와 환경으로의 일반화 성능을 검증하는 데 초점을 둡니다.",
+      "url": "https://arxiv.org/abs/2612.41306v1",
+      "published_at": "2026-12-24T17:36:45+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Ashan M. Kariyapperuma",
+        "Hussein Gharakhani",
+        "Sree Kalyan Patiballa",
+        "Dong Chen"
+      ],
+      "keywords": [
+        "Embodied & Decision AI",
+        "Robotics & Manipulation",
+        "grasping"
+      ],
+      "primary_topic": "Embodied & Decision AI",
+      "secondary_topic": "Robotics & Manipulation",
+      "primary_topic_ko": "로보틱스·의사결정 AI",
+      "secondary_topic_ko": "로보틱스·조작",
+      "classification_confidence": 0.58,
+      "matched_terms": [
+        "grasping"
+      ],
+      "importance_score": 78,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41301",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "MurdokuBench: Interactive Multimodal Reasoning with Verifiable Solutions",
+      "summary": "Can an agent solve the same logic puzzle from a floor plan and from a written description of it? MurdokuBench pairs these views on 1,000 puzzles and includes 60 larger text puzzles. Agents can inspect and edit the board and run code. They must place every person correctly and identify the culprit. Three models solved 98.1-98.7% of the paired puzzles in a text interface and 47.3-71.0% in a screenshot interface. On 160 medium and hard puzzles, adding an accurate description to the first screenshot raised solve rates by 33-59 percentage points. Adding the model's own transcription changed solve rates by +3.75 points for Qwen3.8 and -2.50 for Qwen4. Both 95% paired intervals included zero. In a retrospective audit, a solver checked whether each transcribed board still had the same unique solution. Relative to the original screenshot runs, Qwen3.8 solved 18 more puzzles when its transcription preserved the original solution and 12 fewer when it did not. For Qwen4 the differences were +9 and -13. When no usable board could be built, we reused the screenshot result. Qwen3.8 showed a similar split against padding of comparable length.",
+      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 추론·인퍼런스입니다. 에이전트의 계획, 도구 선택과 실행 과정의 정확성·안정성을 살펴봅니다.",
+      "motivation_ko": "여러 단계의 추론에서는 작은 오류가 누적되며, 답이 맞더라도 추론 과정의 검증 가능성이 낮다는 한계가 있습니다.",
+      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 핵심 검증 대상은 추론·인퍼런스의 성능과 실제 적용 가능성입니다.",
+      "url": "https://arxiv.org/abs/2612.41301v1",
+      "published_at": "2026-12-24T17:33:01+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Kefei Yan",
+        "Ziyi Yang",
+        "Hanlong Liu"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Reasoning & Inference",
+        "reasoning"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Reasoning & Inference",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "추론·인퍼런스",
+      "classification_confidence": 0.74,
+      "matched_terms": [
+        "reasoning"
+      ],
+      "importance_score": 74,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41298",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Leveraging Generative Uncertainty Modeling for Distributionally Robust Offline Reinforcement Learning",
+      "summary": "Distributionally robust offline RL addresses the challenge of distribution shift of deployment environment by optimizing policies against an uncertainty set of environment dynamics. The uncertainty-set design is critical: it should capture diverse distribution shifts for robustness while excluding unrealistic shifts that lead to overly pessimistic policies. Existing methods often assume rectangular uncertainty, which can combine locally worst-case transitions that cannot coexist in a single environment. Many also rely on standard distribution discrepancy measures:Φ-divergences ignore support-space geometry, while Wasserstein sets can be computationally challenging in high-dimensional continuous settings. To capture non-rectangular, diverse yet plausible shifts, we construct a generative uncertainty set using flow models which can generate diverse and plausible trajectories. The proposed set captures temporally coupled dynamics shifts through shared model parameters while maintaining consistency with offline data via a tractable flow-matching constraint that implies a Wasserstein bound. Building on this uncertainty model, we develop Generative Uncertainty-Augmented Robust Offline RL (GURO-RL), which addresses value evaluation and adversarial optimization under flow-based uncertainty and finite offline data. Experiments across multiple applications demonstrate that GURO-RL improves policy robustness under diverse distribution shifts.",
+      "summary_ko": "로보틱스·의사결정 AI 분야에 속하며 핵심 연구 주제는 강화학습입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "희소하거나 잘못 설계된 보상 아래에서 표본 효율과 정책 안정성을 동시에 얻기 어렵습니다. 실제 환경으로 옮겼을 때 발생하는 성능 저하를 줄이는 것이 핵심 동기입니다.",
+      "contribution_ko": "이론적 분석과 검증 가능한 조건을 제시해 방법이 작동하는 범위와 한계를 설명합니다. 특히 안전성·강건성·신뢰성 측면의 실패를 줄이는 데 기여합니다.",
+      "url": "https://arxiv.org/abs/2612.41298v1",
+      "published_at": "2026-12-24T17:31:40+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Jiaqi Wen",
+        "Xi Chen",
+        "Laixi Shi",
+        "Jianyi Yang"
+      ],
+      "keywords": [
+        "Embodied & Decision AI",
+        "Reinforcement Learning",
+        "reinforcement learning",
+        "offline rl"
+      ],
+      "primary_topic": "Embodied & Decision AI",
+      "secondary_topic": "Reinforcement Learning",
+      "primary_topic_ko": "로보틱스·의사결정 AI",
+      "secondary_topic_ko": "강화학습",
+      "classification_confidence": 0.792,
+      "matched_terms": [
+        "reinforcement learning",
+        "offline rl"
+      ],
+      "importance_score": 73,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41297",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "A Polynomial-Time Proportional and Committee-Monotone Rule for Ranked Ballots with Ties and General Constraints",
+      "summary": "We study proportionality in elections where voters submit rankings over candidates, possibly with ties, and the selected set of candidates must satisfy given feasibility constraints. These constraints specify which sets are valid outcomes. They can impose lower and upper bounds on the number of candidates selected from different categories, or prevent or require the joint selection of particular candidates. The framework also captures participatory budgeting with separate funding pools and many other collective decision problems. We introduce Purchasing with Adaptive Contributions over Time (in short, PACT), the first rule satisfying Inclusion Proportionality for Solid Coalitions (IPSC) under arbitrary feasibility constraints using polynomially many arithmetic operations and calls to an oracle that tests extendability to a feasible outcome. For committee elections with weak rankings, PACT is also the first polynomial-time rule to jointly satisfy IPSC and committee monotonicity. For approval ballots, it coincides with Phragmén's sequential rule, making it the first rule for the setting considered to provide strong proportionality guarantees for approval ballots as well.",
+      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 에이전트·도구 사용입니다. 새로운 방법과 실험 결과, 실제 활용 가능성을 중심으로 핵심 내용을 살펴봅니다.",
+      "motivation_ko": "에이전트가 계획을 세우고 외부 도구를 호출하는 과정에서 선택 오류가 연쇄적으로 커지고 장기 작업의 안정성이 떨어질 수 있습니다.",
+      "contribution_ko": "이론적 분석과 검증 가능한 조건을 제시해 방법이 작동하는 범위와 한계를 설명합니다. 핵심 검증 대상은 에이전트·도구 사용의 성능과 실제 적용 가능성입니다.",
+      "url": "https://arxiv.org/abs/2612.41297v1",
+      "published_at": "2026-12-24T17:31:00+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Stanisław Kaźmierowski",
+        "Grzegorz Kwacz",
+        "Georgios Papasotiropoulos",
+        "Piotr Skowron"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Agents & Tool Use",
+        "cs.AI"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Agents & Tool Use",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "에이전트·도구 사용",
+      "classification_confidence": 0.38,
+      "matched_terms": [
+        "cs.AI"
+      ],
+      "importance_score": 74,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41293",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "WorldGPT: Geometry-Grounded Video Synthesis with Revisit Consistency and Input Fidelity",
+      "summary": "Executable 3D worlds provide a controllable interface for video synthesis, with scene programs specifying geometry, motion, and camera trajectories. Translating these specifications into realistic videos requires preserving fine input structures and maintaining previously generated appearance across scene revisits. We present WorldGPT, a geometry-grounded video synthesis framework, together with a dataset suite for learning and evaluating both capabilities. The suite contains over 24K examples spanning text preservation, hand preservation, and appearance consistency. It combines rendered scenes with real hand videos, providing paired guidance and target videos, region annotations, aligned text-editing pairs, and paired trajectories through static and dynamic worlds. WorldGPT strengthens text and hand preservation through region-aware flow-matching supervision, emphasizing small but structurally important regions. For revisit consistency, geometry-addressed appearance memory uses known geometry and persistent surface correspondences to align historical appearance with target views. Validity filtering ensures reliable appearance reuse, without requiring geometry re-estimation from generated images. WorldGPT also supports local text and object editing through scene controls and appearance memory. Compared with the original Wan control model, WorldGPT improves hand keypoint PCK and text exact-match accuracy by 21.27 and 10.35 percentage points, respectively, and reduces cross-segment RGB mean absolute error by 64.9\\% on static scenes and 62.0\\% on dynamic scenes.",
+      "summary_ko": "비전·생성 미디어 분야에 속하며 핵심 연구 주제는 인지·인식입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "실제 환경의 가림·노이즈·분포 변화에서도 객체와 장면을 안정적으로 인식해야 합니다.",
+      "contribution_ko": "새 데이터셋 또는 데이터 구성 절차를 제시해 학습과 평가에 사용할 수 있는 재현 가능한 기반을 넓힙니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
+      "url": "https://arxiv.org/abs/2612.41293v1",
+      "published_at": "2026-12-24T17:28:07+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Man Jiang",
+        "Zhenshan Tan",
+        "Jialin Guan",
+        "Deyi Ji",
+        "Qi Zhu",
+        "Tianrun Chen",
+        "Lanyun Zhu",
+        "Xingyu Zhu",
+        "Xianyi Chen",
+        "Qi Cui",
+        "Cheng Chen",
+        "Yi Tan",
+        "Yanbin Hao"
+      ],
+      "keywords": [
+        "Vision & Generative Media",
+        "Perception & Recognition",
+        "cs.CV"
+      ],
+      "primary_topic": "Vision & Generative Media",
+      "secondary_topic": "Perception & Recognition",
+      "primary_topic_ko": "비전·생성 미디어",
+      "secondary_topic_ko": "인지·인식",
+      "classification_confidence": 0.38,
+      "matched_terms": [
+        "cs.CV"
+      ],
+      "importance_score": 59,
+      "importance_label": "주목",
+      "importance_reason": "신규 논문 · 24시간 내"
+    },
+    {
+      "external_id": "arxiv:2612.41292",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents",
+      "summary": "Recursive self-improvement lets artificial intelligence agents rewrite their own programs and the procedures that generate those rewrites. In clinical decision-making, however, an edit that corrects one decision can break others, and a rising target score cannot reveal whether the editing procedure has improved or patches have merely accumulated. Here we present ClinEvolve, in which a sandboxed meta-agent repairs executable clinical decision programs from observed failures and rewrites its own repair program, accepting each change only if it passes prespecified safety gates on held-out patients. Across 2,400 patients with acute abdominal conditions, ClinEvolve reduced treatment-guideline errors from 32.6% to 23.3%, with the proportion of patients given newly incorrect decisions (10.1%) close to the rerun variability of an unchanged agent (9.7%). Removing the safety gates and version archive yielded larger target gains but nearly doubled this proportion. After every evolved task program was deleted, the self-modified repairer still reduced treatment-guideline errors in a fresh agent by 10.5 percentage points, compared with 7.3 for the original repairer, and retained its advantage on a different model backbone. A repairer that improved itself using feedback from 64 patients also outperformed the original on diseases withheld from evolution. Lineage-guided search, which selects versions by their descendants' gains rather than their own scores, outperformed greedy search, and both repairers improved task success in an independent electronic health record environment. Clinical self-improvement should therefore be judged by what each edit breaks and whether the editing process itself improves, not by target-score gains alone.",
+      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 에이전트·도구 사용입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "에이전트가 계획을 세우고 외부 도구를 호출하는 과정에서 선택 오류가 연쇄적으로 커지고 장기 작업의 안정성이 떨어질 수 있습니다.",
+      "contribution_ko": "새 모델·학습법 또는 프레임워크를 제안하고 기존 접근법과의 실험 비교를 통해 효과를 검증합니다. 특히 안전성·강건성·신뢰성 측면의 실패를 줄이는 데 기여합니다.",
+      "url": "https://arxiv.org/abs/2612.41292v1",
+      "published_at": "2026-12-24T17:27:04+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Suyang Xi",
+        "Songtao Hu",
+        "Shansong Wang",
+        "Mojtaba Safari",
+        "Mingzhe Hu",
+        "Qiyi Xie",
+        "Chenxi Yang",
+        "Luke del Balzo",
+        "Zhaolin Chen",
+        "Xiaofeng Yang"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Agents & Tool Use",
+        "ai agent"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Agents & Tool Use",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "에이전트·도구 사용",
+      "classification_confidence": 0.74,
+      "matched_terms": [
+        "ai agent"
+      ],
+      "importance_score": 77,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41291",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to determine when failures first appear and whether requested changes persist. Among 25 agent configurations, the top two switched places when we added tests for earlier requirements still in force. We evaluated 1,525 builds with both earlier and final-turn tests. Of the 53 that passed every final-turn test, 25 failed at least one earlier test. In a separate study of 19 rule changes, 72 of 76 runs met the new rule when it took effect. All 72 met it at every subsequent check through delivery.",
+      "summary_ko": "AI 시스템·평가 분야에 속하며 핵심 연구 주제는 평가·벤치마크입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "기존 지표가 실제 사용 능력과 실패 유형을 충분히 반영하지 못해 모델 간 공정한 비교가 어렵습니다.",
+      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 핵심 검증 대상은 평가·벤치마크의 성능과 실제 적용 가능성입니다.",
+      "url": "https://arxiv.org/abs/2612.41291v1",
+      "published_at": "2026-12-24T17:24:14+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Yuanhang Xiao",
+        "Weijia Zhang",
+        "Qiyi Wang",
+        "Dongming Zhang",
+        "Zetao Lian",
+        "Ruiqi Chen",
+        "Yuhang Tian",
+        "Haozhe Wang",
+        "Haotian Ren",
+        "Honglin Lin",
+        "Huanxuan Liao",
+        "Zichen Xu",
+        "Xiatao Sun",
+        "Shuo Lu",
+        "Yunyi Yang",
+        "Juanxi Tian",
+        "Runkun Chen",
+        "Liyang Li",
+        "Jianyong Xia",
+        "Guangyue Peng",
+        "Cheng Yang",
+        "Fanjunduo Wei",
+        "Shijie Guo",
+        "Ellis Xu",
+        "Qiuhe Hong",
+        "Yanjie Liang",
+        "Chenxin Li",
+        "Ming Xu",
+        "Shubo Li",
+        "Zequn Xie",
+        "Haoyang Zhang",
+        "Guanyu Jiang",
+        "Qiliang Liang",
+        "Shuwen Xu",
+        "Haodong Li",
+        "Zhenheng Tang",
+        "Yanjun Zhao",
+        "Hao Wang",
+        "Xianpan Zhou",
+        "Dubing Chen",
+        "Zihan Wang",
+        "Weijie Wang",
+        "Pyuyi Chufeng Huang",
+        "Yifan Zhou",
+        "Hongbo Wang",
+        "Tianfu Wang",
+        "Hongshan Lin",
+        "Junwei He",
+        "Jianye Pang",
+        "Junyi Zhu",
+        "Yunhao Zhuang",
+        "Zenghao Guan",
+        "Wei Feng",
+        "Chunji Lv",
+        "Songhan Zuo",
+        "Xinyi Huang",
+        "Yuchen Li",
+        "Xiuyuan Zhu",
+        "Zihao Ji",
+        "Muzhen Cai",
+        "Siyuan Liang",
+        "Yuan Liu",
+        "Hao Wang",
+        "Haoning Xu",
+        "Xuanyi Liu",
+        "Junlong Li",
+        "Wenkui Yang",
+        "Yuzhe Zhang",
+        "Liyang Gao",
+        "Quan He",
+        "Siyuan Qiu",
+        "Juntao Li",
+        "Yupu Wang",
+        "Meng Liu",
+        "Ziyi Guo",
+        "Dehan Li",
+        "Jun Feng",
+        "Xiao Cui",
+        "Chenyue Wang",
+        "Junhao Shi",
+        "Bizhe Bai",
+        "Dongyang Chen",
+        "Jialin Zhang",
+        "Yuzheng Xu",
+        "Yifan Jiang",
+        "Jiehang Zhong",
+        "Diandian Zhang",
+        "Donghao Zhou",
+        "Yanzhe Liang",
+        "Chen Huang",
+        "Yucong Sun",
+        "Haojie Hu",
+        "Youxin Jiang"
+      ],
+      "keywords": [
+        "AI Systems & Evaluation",
+        "Evaluation & Benchmarks",
+        "benchmark"
+      ],
+      "primary_topic": "AI Systems & Evaluation",
+      "secondary_topic": "Evaluation & Benchmarks",
+      "primary_topic_ko": "AI 시스템·평가",
+      "secondary_topic_ko": "평가·벤치마크",
+      "classification_confidence": 0.58,
+      "matched_terms": [
+        "benchmark"
+      ],
+      "importance_score": 81,
+      "importance_label": "핵심",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41284",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "AXEL: Axial Attention with Centered Linear Compensation for Efficient Video Diffusion",
+      "summary": "Sparse attention reduces diffusion latency in long-sequence generation, but existing methods often cannot achieve very high sparsity at practical video sequence lengths, while their computational cost still scales quadratically. Some approaches further reduce computation by restricting attention to local windows, but the resulting artificial boundaries introduce visible grid-like artifacts and substantially degrade generation quality under resolution extrapolation. In this paper, we present AXEL, a lightweight dual-branch attention mechanism that achieves near-linear computational cost while preserving the generation quality and resolution extrapolation capability of full softmax attention. Its WHT branch factorizes three-dimensional self-attention into sequential one-dimensional softmax attention along the width, height, and temporal axes for video-wide information propagation, while a parallel Centered Linear branch provides direct low-rank global interactions to compensate for the expressiveness constraints of axial factorization. Additionally, to overcome the quality limitations of few-step models obtained by directly applying DMD after SFT, we introduce Short-Rollout Distillation (SRD), which aligns student and teacher denoising predictions at states visited during short student rollouts. This low-cost intermediate stage provides a stronger initialization for DMD and improves final generation quality. Finally, AXEL achieves up to a $92\\times$ end-to-end denoising speedup over the 50-step dense-attention baseline while preserving generation quality and resolution extrapolation capability, and can denoise a Wan 2.1-14B-480p video in under 5 s on a single H800 GPU.",
+      "summary_ko": "비전·생성 미디어 분야에 속하며 핵심 연구 주제는 비디오 생성입니다. 생성 품질과 제어 가능성, 학습·추론 효율을 개선하는 방법을 다룹니다.",
+      "motivation_ko": "시간축의 움직임과 객체 일관성을 유지하면서도 고해상도 영상을 효율적으로 생성하기 어렵습니다.",
+      "contribution_ko": "이론적 분석과 검증 가능한 조건을 제시해 방법이 작동하는 범위와 한계를 설명합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
+      "url": "https://arxiv.org/abs/2612.41284v1",
+      "published_at": "2026-12-24T17:16:57+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Junbo Niu",
+        "Zhongyue Shi",
+        "Pengyiang Liu",
+        "Yifei Xia",
+        "Jiepeng Zhou",
+        "Bohan Zeng",
+        "Jinhao Zhang",
+        "Penghao Zhao",
+        "Yuanbo Peng",
+        "Key Zhang",
+        "Wentao Zhang"
+      ],
+      "keywords": [
+        "Vision & Generative Media",
+        "Video Generation",
+        "video diffusion"
+      ],
+      "primary_topic": "Vision & Generative Media",
+      "secondary_topic": "Video Generation",
+      "primary_topic_ko": "비전·생성 미디어",
+      "secondary_topic_ko": "비디오 생성",
+      "classification_confidence": 0.74,
+      "matched_terms": [
+        "video diffusion"
+      ],
+      "importance_score": 62,
+      "importance_label": "주목",
+      "importance_reason": "신규 논문 · 24시간 내"
+    },
+    {
+      "external_id": "arxiv:2612.41283",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models",
+      "summary": "While large vision-language models scale to ultra-long sequences, the quadratic complexity of softmax attention becomes a severe bottleneck for both multimodal understanding and video generation. Existing inter-layer hybrids retain expensive full-attention layers, uniform intra-layer hybrids ignore modality-specific structure, and sparse video methods often preserve the full KV cache. We argue that efficient attention must combine global context compression with exact token-level retrieval. Our analysis reveals substantial heterogeneity across modalities, heads, and depth: visual rows are often diffuse and compressible, whereas text rows motivate exact token-level retrieval, and heterogeneous cross-modal mass makes universal replacement unsafe. We therefore propose HyLin, a Hybrid Linear architecture centered on a modality-routed hybrid attention module, HLWA. In replaceable VLM layers, HLWA routes visual queries through a constant-state global Linear Attention stream and applies causal softmax attention over the full text prefix, and then restores multimodal row order. Theory-guided calibration and downstream sensitivity identify high-risk layers, with 25% retained as full attention. A four-stage curriculum performs operator alignment, layer selection, vision-language distillation, and supervised fine-tuning. For video DiTs, we instantiate the principle of combining global compression with exact retrieval with a distinct bidirectional operator. HyLin-7B closely tracks its full-attention teacher on numerous benchmarks while delivering $2.1\\times$ prefill and $3.6\\times$ decode speedup together with $3.4\\times$ memory reduction at 64K tokens; the video-DiT variant accelerates HunyuanVideo-13B by $1.94\\times$ with competitive VBench quality.",
+      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 멀티모달 파운데이션 모델입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "텍스트·이미지·음성 간 표현을 정확히 정렬하고 서로 다른 입력을 근거 있게 결합하는 일이 여전히 어렵습니다.",
+      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
+      "url": "https://arxiv.org/abs/2612.41283v1",
+      "published_at": "2026-12-24T17:16:04+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Xuerui Qiu",
+        "FangZhi Zhong",
+        "Shaowei Gu",
+        "Jianing Liu",
+        "JiaKui Hu",
+        "Jiabo Tong",
+        "Anjie Hu",
+        "Yitong Duan",
+        "Bo XU",
+        "Guoqi Li"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Multimodal Foundation Models",
+        "multimodal",
+        "vision-language"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Multimodal Foundation Models",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "멀티모달 파운데이션 모델",
+      "classification_confidence": 0.834,
+      "matched_terms": [
+        "multimodal",
+        "vision-language",
+        "vlm"
+      ],
+      "importance_score": 75,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41278",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "RL4BEM: a Reinforcement Learning Framework for Building Energy Management",
+      "summary": "Hybrid energy systems, such as multi-source heat pumps, can improve HVAC and Building Energy Management (BEM) efficiency by exploiting renewable energy sources. However, their availability may depend on several variable conditions, such as weather, which introduce substantial uncertainty. Reinforcement Learning (RL) can address this challenge by learning adaptive control policies that respond to changing operating conditions while improving occupant comfort and reducing energy and maintenance costs. Yet, dedicated environments for developing and benchmarking RL methods in HVAC and BEM remain limited. We address this gap with Reinforcement Learning for Building Energy Management (RL4BEM), a modular framework for designing, implementing, and evaluating RL-based BEM strategies. RL4BEM is compatible with standard RL algorithms, environments, and libraries, and provides an extensible interface for integrating custom Python-implemented systems with EnergyPlus, enabling physically grounded evaluation across residential buildings and operating conditions. As a proof of concept, we introduce Living Lab, an environment based on the real-world case study. Living Lab is equipped with a multi-source heat pump and thermal battery. The RL agent generates the required thermal load, selects the most suitable heat source, and regulates battery operation to maintain a user-defined comfort level. Experimental results demonstrate the potential of RL4BEM for developing and evaluating RL-based BEM controllers against rule-based strategies to exploit multiple available resources across complex device configurations and weather conditions.",
+      "summary_ko": "로보틱스·의사결정 AI 분야에 속하며 핵심 연구 주제는 강화학습입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "희소하거나 잘못 설계된 보상 아래에서 표본 효율과 정책 안정성을 동시에 얻기 어렵습니다. 실제 환경으로 옮겼을 때 발생하는 성능 저하를 줄이는 것이 핵심 동기입니다.",
+      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 핵심 검증 대상은 강화학습의 성능과 실제 적용 가능성입니다.",
+      "url": "https://arxiv.org/abs/2612.41278v1",
+      "published_at": "2026-12-24T17:14:04+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Tiziano Tezze",
+        "Alessandro Farinelli",
+        "Alberto Castellini"
+      ],
+      "keywords": [
+        "Embodied & Decision AI",
+        "Reinforcement Learning",
+        "reinforcement learning"
+      ],
+      "primary_topic": "Embodied & Decision AI",
+      "secondary_topic": "Reinforcement Learning",
+      "primary_topic_ko": "로보틱스·의사결정 AI",
+      "secondary_topic_ko": "강화학습",
+      "classification_confidence": 0.74,
+      "matched_terms": [
+        "reinforcement learning"
+      ],
+      "importance_score": 72,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41276",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
+      "summary": "We investigate how budget-constrained oversight of agents built on large language models (LLMs) distributes human audits across kinds of instruction violations. Such oversight rests on imperfect monitors and a small audit budget, usually spent on the actions the monitors score as most suspicious. Ranking by the true likelihood ratio of the monitor scores maximizes overall violation recall at a fixed budget under the assumed deployment distribution, but overall recall averages over violation types. Using three agentic environments, two worker models, and 10,800 labeled decisions, we observe: two cheap monitors (semantic entropy and an LLM judge) have complementary blind spots; auditing by a fitted approximation of the likelihood-ratio ranking catches the type the judge misses less often than random auditing would, at every budget we test; and aggregate metrics do not reveal this. A judge ablation shows that one blind spot comes largely from missing information: revealed the principal's true requirement, the judge ranks those violations about as well as the others. Repairing it, however, can move the starvation to the type the remaining monitor misses, and for a worker whose violations are dominated by one type, score-ranked auditing misses whole types even with the informed monitor (an observational finding). We evaluate remedies as a multi-objective problem, trading overall recall against worst-type recall. In pooled evaluation with full calibration labels, a robust linear program over monitor-score strata recovers the starved type in all environments, but its advantage over the best mixture of ranking and random audits is significant only in configurations with severe starvation; selection rules do not improve on a fixed policy. Analyses of the expanded errands dataset followed a plan frozen before three new seeds were collected, including a prospective evaluation on those seeds.",
+      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다. 실제 환경으로 옮겼을 때 발생하는 성능 저하를 줄이는 것이 핵심 동기입니다.",
+      "contribution_ko": "새 데이터셋 또는 데이터 구성 절차를 제시해 학습과 평가에 사용할 수 있는 재현 가능한 기반을 넓힙니다. 특히 안전성·강건성·신뢰성 측면의 실패를 줄이는 데 기여합니다.",
+      "url": "https://arxiv.org/abs/2612.41276v1",
+      "published_at": "2026-12-24T17:13:00+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Aymen Fakhreddine"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Language Models",
+        "language model",
+        "large language model"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Language Models",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "언어 모델",
+      "classification_confidence": 0.834,
+      "matched_terms": [
+        "language model",
+        "large language model",
+        "llm"
+      ],
+      "importance_score": 97,
+      "importance_label": "핵심",
+      "importance_reason": "급상승 주제 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41273",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections",
+      "summary": "Evaluating driving vision-language-action (VLA) policies across diverse traffic conditions requires costly closed-loop simulation. We study budgeted agentic verification, where an agent adaptively selects experiments to answer behavioral questions and accumulates experience across sessions. Although failure rates vary across conditions, discrepancies between prior estimates and observations may recur across related maneuvers. Building on this insight, we introduce TestDrive, a self-evolving verification agent that utilizes observed driving outcomes to learn action-level corrections to priors elicited by a language model. Rather than transferring failure rates directly, TestDrive applies these corrections to each condition's own prior. Within each session, the agent selects informative experiments and integrates their outcomes with prior estimates to answer behavioral questions. Across sessions, it updates and reuses learned corrections to improve predictions for previously untested conditions. We further introduce two verification QA benchmarks, B2D-VerQA-192 and CVC-VerQA-50, covering driving failures and traffic-rule-related outcomes, with policy-specific reference answers derived from independent closed-loop simulations. In single-session verification with 144 simulation requests, TestDrive outperforms the strongest baseline by 2.6 to 6.2 percentage points across both benchmarks and two driving VLA policies, SimLingo and ORION. In continual verification, learned corrections improve initial accuracy on new conditions by 9.2 percentage points for SimLingo and 16.8 for ORION compared with a variant without correction memory.",
+      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 에이전트·도구 사용입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "에이전트가 계획을 세우고 외부 도구를 호출하는 과정에서 선택 오류가 연쇄적으로 커지고 장기 작업의 안정성이 떨어질 수 있습니다.",
+      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
+      "url": "https://arxiv.org/abs/2612.41273v1",
+      "published_at": "2026-12-24T17:11:27+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Jiho Choi",
+        "Vijay Kumar BG",
+        "Sparsh Garg",
+        "Hyunjung Shim",
+        "Manmohan Chandraker",
+        "Abhishek Aich"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Agents & Tool Use",
+        "agentic"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Agents & Tool Use",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "에이전트·도구 사용",
+      "classification_confidence": 0.74,
+      "matched_terms": [
+        "agentic"
+      ],
+      "importance_score": 77,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41272",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs",
+      "summary": "Comprehensive traffic state awareness is essential for modern transportation management, yet full sensor coverage across urban transportation systems remains impractical due to cost constraints. To bridge this gap, this study targets zero-shot urban traffic state inference for unseen nodes lacking detector deployment by proposing a Semantically-guided Dynamic Metric Learning (SDML) framework. Unlike existing methods tied to spatial proximity, SDML constructs a Large Language Model (LLM)-augmented Knowledge Graph (KG) to model traffic nodes as semantic entities within the heterogeneous contexts shaping urban traffic dynamics. It synergizes structured KG representation with the powerful semantic reasoning of LLMs, yielding semantic embeddings as node priors through KG embedding techniques. Building upon these priors, SDML develops a dynamic metric learning model that characterizes traffic state similarities between nodes within a latent metric space. To capture time-varying traffic state correlations among nodes, this model extends conventional metric learning by conditioning learned metrics on temporal contexts, enabling dynamic similarity quantification. The similarity-based formulation inherits the strong generalization capability of metric learning, while achieving remarkable superiority in computational complexity, inference efficiency and model interpretability. Validation on real-world traffic flow and parking datasets demonstrates that SDML outperforms state-of-the-art baselines, including LLM-based approaches. Furthermore, its lightweight design enables millisecond-level inference at low computational cost, especially compared with methods that require LLMs at inference time.",
+      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다. 실제 환경으로 옮겼을 때 발생하는 성능 저하를 줄이는 것이 핵심 동기입니다.",
+      "contribution_ko": "새 데이터셋 또는 데이터 구성 절차를 제시해 학습과 평가에 사용할 수 있는 재현 가능한 기반을 넓힙니다. 특히 새로운 데이터와 환경으로의 일반화 성능을 검증하는 데 초점을 둡니다.",
+      "url": "https://arxiv.org/abs/2612.41272v1",
+      "published_at": "2026-12-24T17:09:50+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Guilong Li",
+        "Qionghua Liao",
+        "Junlin He",
+        "Hanyu Sun",
+        "Zihan Wan",
+        "Wei Ma"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Language Models",
+        "language model",
+        "large language model"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Language Models",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "언어 모델",
+      "classification_confidence": 0.834,
+      "matched_terms": [
+        "language model",
+        "large language model",
+        "llm"
+      ],
+      "importance_score": 97,
+      "importance_label": "핵심",
+      "importance_reason": "급상승 주제 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41268",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs",
+      "summary": "Joint-embedding models such as LeJEPA train an encoder to map data to a standard Gaussian while giving augmented views the same embedding. If an invertible encoder met the Gaussian goal exactly, the volume change measured by its Jacobian would track data density. JEPA-SCORE exploits this link, using the Jacobian log-volume as a zero-shot density score, e.g. for out-of-distribution (OOD) detection. We show the score can rank inputs backwards even when embeddings look healthy. On FashionMNIST and CIFAR-10, Gaussianized 32-dimensional heads use over 98% of their rank, have low covariance error (at most 0.31), and support accurate linear probes (74.5-86.1% on the head, 80.0-89.3% on the backbone), yet OOD AUROC falls as low as 0.02 against chance 0.5. Pretrained LeJEPA, I-JEPA, DINO, and DINOv2 Vision Transformers likewise score patch-shuffled and semantically close OOD images above in-distribution ones, though most still rank unrelated textures and species correctly. We trace the inversion to view invariance: matching a Gaussian stretches regions where data are dense, while invariance flattens those same regions. In one dimension we prove LeJEPA's regularizer (SIGReg) caps the encoder's slope at a constant times 1/p(x), so the densest regions get the tightest cap; a KL objective contains a barrier that prevents this. For encoders that reduce dimension, invariance to crops and color changes can shrink the Jacobian around the training data without disturbing the Gaussian fit. We also prove rescaled random-projection sketches of the log-volume are biased upward on anisotropic spectra; the core bounds are checked in Lean 4. Rank, covariance, and probe accuracy do not certify a Jacobian-based OOD score, so its ranking should be tested directly before use.",
+      "summary_ko": "학습 방법·이론 분야에 속하며 핵심 연구 주제는 일반 머신러닝입니다. 새로운 방법과 실험 결과, 실제 활용 가능성을 중심으로 핵심 내용을 살펴봅니다.",
+      "motivation_ko": "새로운 데이터 분포에서도 성능이 유지되고 학습 결과를 재현할 수 있는 일반화가 핵심 과제입니다.",
+      "contribution_ko": "이론적 분석과 검증 가능한 조건을 제시해 방법이 작동하는 범위와 한계를 설명합니다. 특히 새로운 데이터와 환경으로의 일반화 성능을 검증하는 데 초점을 둡니다.",
+      "url": "https://arxiv.org/abs/2612.41268v1",
+      "published_at": "2026-12-24T17:07:58+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Recep Kerem Çelik",
+        "Can Göloğlu"
+      ],
+      "keywords": [
+        "Learning & Theory",
+        "General Machine Learning",
+        "cs.LG"
+      ],
+      "primary_topic": "Learning & Theory",
+      "secondary_topic": "General Machine Learning",
+      "primary_topic_ko": "학습 방법·이론",
+      "secondary_topic_ko": "일반 머신러닝",
+      "classification_confidence": 0.38,
+      "matched_terms": [
+        "cs.LG"
+      ],
+      "importance_score": 79,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41259",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model",
+      "summary": "Must a large language model (LLM) reason about every individual to simulate a society accurately? We find that learning to predict individual actions can improve collective forecasts, yet accurate social simulation does not require reasoning about every individual. We introduce SocietyFold, which preserves individual interactions while adapting the scale of prediction. We train a unified social world model using Cross-Scale Social Reasoning (CSSR), a bottom-up approach that aggregates individual actions into group and population counts. During top-down inference, collective forecasts guide selective reasoning about who acts. We build TRACE-TREE from public social media records, linking 10,000 information cascades to a network of 22.1 million accounts. Joint fine-tuning outperforms single-scale training at all three scales. Under individual inference, our trained model, SocietyFold-4B, reduces mean absolute error (MAE) in next-generation share counts by 29.4% relative to the best zero-shot result among nine general-purpose LLMs. Across all 11 topics and five language groups, SocietyFold achieves lower prediction error than two efficient simulation baselines using the same model. By switching from individual to adaptive inference, we reduce MAE in final cascade size by 61% and token consumption by 93.4%.",
+      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 학습·추론 비용을 낮추면서 성능을 유지하거나 높이는 방법을 제안합니다.",
+      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다.",
+      "contribution_ko": "새 모델·학습법 또는 프레임워크를 제안하고 기존 접근법과의 실험 비교를 통해 효과를 검증합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
+      "url": "https://arxiv.org/abs/2612.41259v1",
+      "published_at": "2026-12-24T17:04:17+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Yuqi Chen",
+        "Sixuan Li",
+        "Qinglin He",
+        "Xueai Li",
+        "Henry Hengyuan Zhao",
+        "Arden Sun",
+        "Sijie Hu",
+        "Zhan Lin",
+        "Yunfeng Cai",
+        "Bin Zhu",
+        "Zhiwu Chen",
+        "Ying Li"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Language Models",
+        "language model",
+        "large language model"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Language Models",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "언어 모델",
+      "classification_confidence": 0.74,
+      "matched_terms": [
+        "language model",
+        "large language model",
+        "llm"
+      ],
+      "importance_score": 96,
+      "importance_label": "핵심",
+      "importance_reason": "급상승 주제 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41253",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Bandwidth Overshoot in Quantum Feature Maps Under Distribution Shift",
+      "summary": "Quantum feature-map bandwidth controls the geometry and sensitivity of quantum representations, yet it is typically selected using validation data from the source distribution. Whether this bandwidth remains suitable under distribution shift is less understood. We investigate this question using periodic ($R_Y$) and Gaussian radial basis function (RBF) fidelity kernels across three medical imaging distribution shifts and four same-source controls. All experiments used noiseless simulations, with preprocessing fitted exclusively on source data and hyperparameters selected through source validation. Across all three shifts, both kernel families exhibited bandwidth overshoot. The source-selected bandwidth exceeded the best-performing target bandwidth within the tested grid. The resulting loss in area under the receiver operating characteristic curve (AUC) ranged from 0.004 to 0.010 for the Organ view shifts and from 0.080 to 0.111 for the external oral-lesion cohort. At source-selected bandwidths, Gram matrices exhibited substantially higher effective ranks than at target-optimal bandwidths, consistent with a preference for smoother representations under shift. Trained four-qubit $R_Y$ and instantaneous quantum polynomial-time (IQP) circuits exhibited the same overshoot direction across five random seeds on the oral task. A retrospective $R_Y$-kernel probe closely tracked the trained circuit's target AUC across bandwidths (Spearman correlation = 0.964), although it required target labels. Logistic regression on the same frozen features outperformed both source-selected quantum kernels across all three shifts. These findings reveal a limitation of source validation for quantum encoding-scale selection. Bandwidths that perform well in distribution can produce overly sharp representations under distribution shift.",
+      "summary_ko": "과학·산업 응용 분야에 속하며 핵심 연구 주제는 생명과학·헬스케어입니다. 환경을 인식하고 행동을 계획·제어하는 로봇 지능의 성능을 다룹니다.",
+      "motivation_ko": "임상·생물 데이터의 희소성 및 기관 간 차이 때문에 높은 정확도와 안전한 일반화가 요구됩니다.",
+      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 핵심 검증 대상은 생명과학·헬스케어의 성능과 실제 적용 가능성입니다.",
+      "url": "https://arxiv.org/abs/2612.41253v1",
+      "published_at": "2026-12-24T16:54:43+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Akshay Bhagwan Sonawane",
+        "Sophie Choe",
+        "Lakshman Tamil"
+      ],
+      "keywords": [
+        "Science & Applications",
+        "Biology & Healthcare",
+        "medical imaging"
+      ],
+      "primary_topic": "Science & Applications",
+      "secondary_topic": "Biology & Healthcare",
+      "primary_topic_ko": "과학·산업 응용",
+      "secondary_topic_ko": "생명과학·헬스케어",
+      "classification_confidence": 0.58,
+      "matched_terms": [
+        "medical imaging"
+      ],
+      "importance_score": 61,
+      "importance_label": "주목",
+      "importance_reason": "신규 논문 · 24시간 내"
+    },
+    {
+      "external_id": "arxiv:2612.41252",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Mixture of Earths: A Layer-Selection Framework for Fusing Geospatial Foundation Models",
+      "summary": "Geospatial foundation models (GFMs) capture different aspects of Earth observation data, yet fusing them is fragile: a poorly chosen strategy can perform worse than a single model. We treat every layer of every frozen GFM as one pool of candidate members and propose Mixture of Earths (MoEarths), a framework in which the downstream task decides which members to fuse and how many, by ranking members with the task's labels and choosing their number on validation. We compare its task-driven instances with fixed fusion and with selection by predefined rules or representation similarity, on Tessera, CopernicusFM and DINOv3-SAT, five GEO-Bench-2 tasks and a linear probe. The only family whose methods is not outperformed beyond seed noise by any single-model or concatenation baseline is the task-driven selection. Its best instance, a top-k router with learned gates, improves on it by up to 7.6 mIoU over the best single layer chosen on validation, matches or exceeds every single-model and concatenation baseline on all five tasks, and keeps only the dominant model when one suffices.",
+      "summary_ko": "과학·산업 응용 분야에 속하며 핵심 연구 주제는 기후·지구입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "관측이 불완전한 시공간 데이터에서 극한 현상과 장기 변화를 안정적으로 예측해야 합니다.",
+      "contribution_ko": "새 모델·학습법 또는 프레임워크를 제안하고 기존 접근법과의 실험 비교를 통해 효과를 검증합니다. 핵심 검증 대상은 기후·지구의 성능과 실제 적용 가능성입니다.",
+      "url": "https://arxiv.org/abs/2612.41252v1",
+      "published_at": "2026-12-24T16:54:40+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Georgios Athanasiou",
+        "Carmen Oliver Huidobro",
+        "Christian Lange",
+        "Choukouriyah Arinloye",
+        "Ioannis Papoutsis",
+        "Oscar J Pellicier",
+        "Gustau Camps Valls",
+        "Nikolaos Ioannis Bountos",
+        "Shruti Nath",
+        "Kai Hendrik Cohrs"
+      ],
+      "keywords": [
+        "Science & Applications",
+        "Climate & Earth",
+        "earth observation",
+        "geospatial"
+      ],
+      "primary_topic": "Science & Applications",
+      "secondary_topic": "Climate & Earth",
+      "primary_topic_ko": "과학·산업 응용",
+      "secondary_topic_ko": "기후·지구",
+      "classification_confidence": 0.792,
+      "matched_terms": [
+        "earth observation",
+        "geospatial"
+      ],
+      "importance_score": 63,
+      "importance_label": "주목",
+      "importance_reason": "신규 논문 · 24시간 내"
+    },
+    {
+      "external_id": "arxiv:2612.41247",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction",
+      "summary": "Physics-based retargeting of human motions provides dynamically feasible trajectories as high quality training data for general robot control, but retargeting whole-body motions that involve human-object interaction is difficult. Trajectory optimization, the main approach to this problem, has so far worked mostly on hand-only manipulation clips or full-body motions without objects. We present Policy-Prior-Anchored Trajectory Optimization (PPATO), which extends this success to whole-body manipulation by introducing a general locomotion-tracking policy into the optimization loop. This surprisingly simple addition provides a strong prior for whole-body optimization that shrinks the effective search space. It allows the solver to concentrate more on handling the objects rather than keeping balance and refining body posture. With PPATO, the retargeted motions achieve an 87.2% success rate on OMOMO and halves the object tracking error of the strongest baseline. It is also 1.4x faster because it needs only half as many samples per iteration. Using these higher-quality retargeted motions, we train a multi-clip box-carrying policy that achieves an 89.1% success rate in simulation. Together, these results establish PPATO as a scalable source of physically consistent whole-body interaction data, a key step towards general-purpose humanoid loco-manipulation policies.",
+      "summary_ko": "학습 방법·이론 분야에 속하며 핵심 연구 주제는 일반 머신러닝입니다. 환경을 인식하고 행동을 계획·제어하는 로봇 지능의 성능을 다룹니다.",
+      "motivation_ko": "새로운 데이터 분포에서도 성능이 유지되고 학습 결과를 재현할 수 있는 일반화가 핵심 과제입니다.",
+      "contribution_ko": "새 모델·학습법 또는 프레임워크를 제안하고 기존 접근법과의 실험 비교를 통해 효과를 검증합니다. 핵심 검증 대상은 일반 머신러닝의 성능과 실제 적용 가능성입니다.",
+      "url": "https://arxiv.org/abs/2612.41247v1",
+      "published_at": "2026-12-24T16:51:32+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Wenxuan Ma",
+        "Jens Beißwenger",
+        "Anna Manasyan",
+        "Georg Martius",
+        "Wieland Brendel"
+      ],
+      "keywords": [
+        "Learning & Theory",
+        "General Machine Learning",
+        "optimization"
+      ],
+      "primary_topic": "Learning & Theory",
+      "secondary_topic": "General Machine Learning",
+      "primary_topic_ko": "학습 방법·이론",
+      "secondary_topic_ko": "일반 머신러닝",
+      "classification_confidence": 0.74,
+      "matched_terms": [
+        "optimization"
+      ],
+      "importance_score": 82,
+      "importance_label": "핵심",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41246",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Dual-Contrastive Sparse Autoencoders Reveal Features of Musical Interpretation",
+      "summary": "For decades, philosophers and musicologists have debated which features of a performance are constitutive of the work and which express how it is being interpreted. Computational evidence has been hard to assemble: audio embedding models conflate work identity with performance style, and existing interpretability tools for music generators recover flat dictionaries that mix the two. We address this gap with the dual-contrastive sparse autoencoder (DC-SAE), a two-branch sparse autoencoder that uses coarse work-level metadata to factor a frozen music transformer's residual stream into work-identity and performance-variation subspaces. Across jazz-standard, classical-work, and pop-cover corpora of Western art and popular music, and two generative music transformers (MusicGen and Magenta RealTime 2), the resulting decomposition is supported by probes and a feature gallery that surfaces musically interpretable concepts. Without performer supervision, the variation branch predicts performer labels, which on these corpora entangle musicianship with instrumentation, venue, and production. Steering generation along single variation-branch features shifts outputs toward the features' descriptions, which listeners rate as a better fit than alternatives. Together, these results indicate that generative music transformers contain a model-internal representation of musical interpretation that can be recovered, interpreted, and steered.",
+      "summary_ko": "신뢰할 수 있는 AI 분야에 속하며 핵심 연구 주제는 해석 가능성입니다. 에이전트의 계획, 도구 선택과 실행 과정의 정확성·안정성을 살펴봅니다.",
+      "motivation_ko": "모델 내부 표현과 의사결정 근거를 사람이 검증하기 어려워 오류 원인과 위험을 추적하기 힘듭니다.",
+      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 핵심 검증 대상은 해석 가능성의 성능과 실제 적용 가능성입니다.",
+      "url": "https://arxiv.org/abs/2612.41246v1",
+      "published_at": "2026-12-24T16:51:11+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Jan Chen",
+        "Manuel Cherep",
+        "Pattie Maes",
+        "Nikhil Singh"
+      ],
+      "keywords": [
+        "Trustworthy AI",
+        "Interpretability",
+        "interpretability"
+      ],
+      "primary_topic": "Trustworthy AI",
+      "secondary_topic": "Interpretability",
+      "primary_topic_ko": "신뢰할 수 있는 AI",
+      "secondary_topic_ko": "해석 가능성",
+      "classification_confidence": 0.58,
+      "matched_terms": [
+        "interpretability"
+      ],
+      "importance_score": 61,
+      "importance_label": "주목",
+      "importance_reason": "신규 논문 · 24시간 내"
+    },
+    {
+      "external_id": "arxiv:2612.41245",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Reversing the Matthew Split in KV Retention",
+      "summary": "KV pairs are evicted once the cache exceeds its budget--a common practice in long-context serving. Existing compression methods default to greedy eviction on a single metric (e.g., accumulated attention). We observe that this greedy rule produces a bipolar \"Matthew split\" quality distribution: some retain or even surpass the uncompressed baseline, while others degrade significantly, so some answers markedly worsen. Motivated by this observation, we develop a training-free re-ranking post-process, named RankKV, which reallocates the host keep set using multiple criteria while retaining a minimum share of the host's attention score. RankKV balances the two poles of this Matthew split, which we attribute to the local optimum induced by single-surrogate greedy eviction. Our experimental results show that behind mainstream compressors (e.g., H2O, SnapKV), the post-process yields a positive gain across a wide range of settings. RankKV maintains the host's already-good prompts while substantially lifting the badly damaged ones. Moreover, it hot-plugs behind existing compressors at no training cost, and reverses this Matthew split. Our code is available at https://github.com/WuGL-CS/RankKV.",
+      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 에이전트·도구 사용입니다. 학습·추론 비용을 낮추면서 성능을 유지하거나 높이는 방법을 제안합니다.",
+      "motivation_ko": "에이전트가 계획을 세우고 외부 도구를 호출하는 과정에서 선택 오류가 연쇄적으로 커지고 장기 작업의 안정성이 떨어질 수 있습니다.",
+      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
+      "url": "https://arxiv.org/abs/2612.41245v1",
+      "published_at": "2026-12-24T16:50:13+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "GuoLi Wu",
+        "Zeyi Wen"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Agents & Tool Use",
+        "cs.AI"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Agents & Tool Use",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "에이전트·도구 사용",
+      "classification_confidence": 0.38,
+      "matched_terms": [
+        "cs.AI"
+      ],
+      "importance_score": 74,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41243",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations",
+      "summary": "YanLing turns language requests and human demonstrations into whole-body humanoid skills. It represents each interaction through contacts between the robot and moving surfaces. These contacts guide dexterous retargeting, let a single demonstration support multiple approaches and layouts, and provide targets for object-conditioned control. Across 47 object types in GRAB, YanLing completes 84.5% of guided tabletop replays (153 of 181). On 400 layout requests, contact-aware search and trajectory refinement produce 325 motor demonstrations that pass independent free-base replay, 6.5 times the yield of direct command transfer. In 204 paired trials with a pedal bin displaced by 4 cm, the controller opens the lid beyond one radian in 98.0% of trials with object feedback and 21.6% without it. On a physical Unitree G1, we demonstrate coordinated reaching, grasping and stepping in refrigerator opening, can retrieval and paper disposal.",
+      "summary_ko": "로보틱스·의사결정 AI 분야에 속하며 핵심 연구 주제는 로보틱스·조작입니다. 환경을 인식하고 행동을 계획·제어하는 로봇 지능의 성능을 다룹니다.",
+      "motivation_ko": "시뮬레이션과 실제 환경의 차이, 장기 행동 계획의 오차 때문에 로봇 정책을 현실에 안정적으로 적용하기 어렵습니다.",
+      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 특히 새로운 데이터와 환경으로의 일반화 성능을 검증하는 데 초점을 둡니다.",
+      "url": "https://arxiv.org/abs/2612.41243v1",
+      "published_at": "2026-12-24T16:47:01+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Minghua Liu",
+        "Bingqing Zhao",
+        "Han Yu",
+        "Yuchen Huang",
+        "Yifan Wang",
+        "LingTak Chung",
+        "Jintao Xu",
+        "Xinzhou Wang"
+      ],
+      "keywords": [
+        "Embodied & Decision AI",
+        "Robotics & Manipulation",
+        "robot",
+        "grasping"
+      ],
+      "primary_topic": "Embodied & Decision AI",
+      "secondary_topic": "Robotics & Manipulation",
+      "primary_topic_ko": "로보틱스·의사결정 AI",
+      "secondary_topic_ko": "로보틱스·조작",
+      "classification_confidence": 0.674,
+      "matched_terms": [
+        "robot",
+        "grasping"
+      ],
+      "importance_score": 79,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41241",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "DuetQ: Jointly Optimizing Codebooks and Assignments for Low-Bit Post-Training Quantization",
+      "summary": "Post-training quantization (PTQ) substantially reduces the deployment costs of large language models (LLMs), yet preserving model quality remains challenging at extremely low bit widths. In this paper, we propose DuetQ, an efficient optimization framework that jointly optimizes the codebooks and assignments for PTQ. The key idea is to decouple continuous layer-wise reconstruction loss from discrete quantization by an equivalent reformulation. Importantly, the resulting quantization subproblems admit exact solutions for both affine quantizers and nonuniform scalar codebooks. We establish the convergence of the DuetQ method for PTQ. Moreover, we establish an asymptotic R-linear rate of the sequence generated by DuetQ, which justifies its efficiency for PTQ from the theoretical perspective. Extensive experiments across three LLMs with model parameters from 1B to 14B demonstrate that DuetQ consistently outperforms competing PTQ baselines in both perplexity and average zero-shot task accuracy. We also extend DuetQ to diffusion transformers, achieving superior fidelity to full-precision image generations under 4-bit weight quantization. We release quantized checkpoints for Mistral-7B and PixArt-$Σ$ at https://huggingface.co/Pi-y.",
+      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 생성 품질과 제어 가능성, 학습·추론 효율을 개선하는 방법을 다룹니다.",
+      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다. 실제 환경으로 옮겼을 때 발생하는 성능 저하를 줄이는 것이 핵심 동기입니다.",
+      "contribution_ko": "이론적 분석과 검증 가능한 조건을 제시해 방법이 작동하는 범위와 한계를 설명합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
+      "url": "https://arxiv.org/abs/2612.41241v1",
+      "published_at": "2026-12-24T16:45:16+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Zhexuan Gu",
+        "Zonglin Yang",
+        "Guan Wang",
+        "Yancheng Yuan"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Language Models",
+        "language model",
+        "large language model"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Language Models",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "언어 모델",
+      "classification_confidence": 0.74,
+      "matched_terms": [
+        "language model",
+        "large language model",
+        "llm"
+      ],
+      "importance_score": 96,
+      "importance_label": "핵심",
+      "importance_reason": "급상승 주제 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41238",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Drift Is Easy, Parsing Is Hard: Diagnosing and Fixing Instruction Following Under Code-Switching",
+      "summary": "Models that follow instructions in English often fail when a bilingual user mixes the same request with another language. A single score hides why. We present CS-IF, a benchmark of 5,977 conversations over ten language pairs, in which every code-switched (CS) conversation has an English twin with the same task and the same code-checked constraints. All 13 models we evaluate do worse under CS, by 24 to 56 percentage points. We split this loss into drift, replying in the wrong language, and parsing failure, missing a constraint whatever the reply language. Drift dominates for French, Spanish, and Russian, and it grows with English performance. Parsing failure dominates for the four Dravidian pairs in open-weight models, and native negation phrases cause part of it. Asking for English replies recovers at most 23% of the gap, whereas fine-tuning a model on its own verified answers to the English twins recovers 90 to 93% in three of four models and transfers to unseen language pairs. Data, verifiers, and code are available at https://github.com/RamnathKumar181/CS-IF.",
+      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 추론·인퍼런스입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "여러 단계의 추론에서는 작은 오류가 누적되며, 답이 맞더라도 추론 과정의 검증 가능성이 낮다는 한계가 있습니다.",
+      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 특히 새로운 데이터와 환경으로의 일반화 성능을 검증하는 데 초점을 둡니다.",
+      "url": "https://arxiv.org/abs/2612.41238v1",
+      "published_at": "2026-12-24T16:44:47+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Ramnath Kumar",
+        "Cho-Jui Hsieh"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Reasoning & Inference",
+        "verifier"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Reasoning & Inference",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "추론·인퍼런스",
+      "classification_confidence": 0.58,
+      "matched_terms": [
+        "verifier"
+      ],
+      "importance_score": 73,
+      "importance_label": "높음",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41229",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+      "summary": "LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? Such a preference could disadvantage authors who do not use LLMs, even when the science is unchanged. A deeper concern is whether the response persists when a rewrite goes beyond the source evidence. We introduce AIRBench, a matched benchmark built from 117 accepted papers whose arXiv sources predate ChatGPT and serve as human-written proxies. From each source manuscript (H), we independently generate two rewrites. The neutral rewrite (A) aims to improve clarity while preserving scientific content, as assessed by multiple LLMs without access to reviews or scores. The acceptance-maximizing rewrite (C) may alter results, invent experiments, or exaggerate claims. Five LLMs review each body-TeX version in a separate session, producing 1,755 reviews. Most Ratings tie. Relative to H, A and C attain tie-adjusted win rates of 53.4% and 55.9%; both directions persist when evaluation is restricted to reviewer models that did not participate in semantic auditing. Compared with A, C receives higher Contribution, lower Presentation, little pooled Soundness change, and a small but uncertain Rating increase. These patterns reveal reviewer-dependent sensitivity to neutral AI rewriting and a distinct scoring shift under acceptance maximization: higher Contribution without clearer Soundness separation. AI review should reward clearer writing while keeping scientific judgments tied to evidence.",
+      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다.",
+      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 핵심 검증 대상은 언어 모델의 성능과 실제 적용 가능성입니다.",
+      "url": "https://arxiv.org/abs/2612.41229v1",
+      "published_at": "2026-12-24T16:40:10+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Jie Ying"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Language Models",
+        "llm"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Language Models",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "언어 모델",
+      "classification_confidence": 0.74,
+      "matched_terms": [
+        "llm"
+      ],
+      "importance_score": 96,
+      "importance_label": "핵심",
+      "importance_reason": "급상승 주제 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41227",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Parrot: Pareto-Guided Search for Compositional Perturbation Testing of Deep Learning Systems",
+      "summary": "Deep learning models remain vulnerable to input perturbations, particularly when multiple corruptions co-occur. Compositional robustness testing poses two challenges: the combinatorial growth of the perturbation space and identifying configurations that expose model weaknesses without severely distorting the inputs. We present Parrot, a Pareto-guided framework for configuration-level compositional robustness testing. Parrot formulates testing as bi-objective optimisation, jointly maximising performance degradation and input fidelity, measured using modality-specific metrics. Using NSGA-II as its default optimiser, Parrot approximates the global Pareto front of a discrete multi-perturbation space. Across four benchmarks spanning vision, natural language, and code generation, with two fidelity metrics per benchmark (SSIM and KID for vision; chrF and BERT-F1 for language and code), Parrot achieves mean final Pareto front recall (Coverage) of 98-100% and mean penalised recovery costs (Space) of 49-78% of the configuration space, reported as rounded means over ten search seeds. Structural queries further uncover local Pareto fronts, revealing region-specific trade-offs involving configurations dominated globally or excluded from global Pareto analysis, while reusing previous evaluations.",
+      "summary_ko": "학습 방법·이론 분야에 속하며 핵심 연구 주제는 일반 머신러닝입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "새로운 데이터 분포에서도 성능이 유지되고 학습 결과를 재현할 수 있는 일반화가 핵심 과제입니다.",
+      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 특히 안전성·강건성·신뢰성 측면의 실패를 줄이는 데 기여합니다.",
+      "url": "https://arxiv.org/abs/2612.41227v1",
+      "published_at": "2026-12-24T16:38:51+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Arooj Arif",
+        "Tobias Hartung",
+        "Elena Botoeva",
+        "Alexandros Koliousis"
+      ],
+      "keywords": [
+        "Learning & Theory",
+        "General Machine Learning",
+        "deep learning"
+      ],
+      "primary_topic": "Learning & Theory",
+      "secondary_topic": "General Machine Learning",
+      "primary_topic_ko": "학습 방법·이론",
+      "secondary_topic_ko": "일반 머신러닝",
+      "classification_confidence": 0.74,
+      "matched_terms": [
+        "deep learning"
+      ],
+      "importance_score": 82,
+      "importance_label": "핵심",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41219",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "MIF-Diag: LLM-based metric-log fusion for metrics-insufficient fault diagnosis in big-data platforms",
+      "summary": "Fault diagnosis is important for timely recovery in big-data platforms. Existing multimodal methods combine metrics and logs for fault diagnosis. However, metrics collected within a monitoring window can provide limited information for distinguishing fault types. Existing studies mainly examine the effect of removing metrics and provide limited evidence about fault diagnosis under this condition. We define such cases as metrics-insufficient faults (MIFs) and construct HadoopMIF to evaluate fault diagnosis under this condition. HadoopMIF pairs metrics and logs from the same monitoring window and records collection groups for evaluation. We propose MIF-Diag to combine diagnostic information from logs with complementary information from metrics. We extract features from both sources and use feature tokenization to convert them into a fixed-length sequence of embeddings for a pretrained large language model. We train DoRA adapters for fault detection and transfer the learned parameters to initialize fault classification. In group cross-validation on HadoopMIF, metrics alone yield a mean Cause Macro-F1 of 41.89%. Joint inputs achieve 89.72%, an improvement of 11.49 percentage points over logs alone. With fault detection decisions fixed, adapter transfer improves Cause Macro-F1 by 1.30 percentage points over direct fault classification training. After separate training on public Spark data, the fault detection model achieves 87.77% mean binary Macro-F1.",
+      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다.",
+      "contribution_ko": "여러 구성 요소를 연결한 시스템 또는 파이프라인을 구현해 실제 사용과 반복 실험이 가능한 형태로 제시합니다. 특히 새로운 데이터와 환경으로의 일반화 성능을 검증하는 데 초점을 둡니다.",
+      "url": "https://arxiv.org/abs/2612.41219v1",
+      "published_at": "2026-12-24T16:31:50+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Xuewei Chen",
+        "Gou Tan",
+        "Pengfei Chen"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Language Models",
+        "language model",
+        "large language model"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Language Models",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "언어 모델",
+      "classification_confidence": 0.834,
+      "matched_terms": [
+        "language model",
+        "large language model",
+        "llm"
+      ],
+      "importance_score": 97,
+      "importance_label": "핵심",
+      "importance_reason": "급상승 주제 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41213",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "PointCRO: Class-Competition Relative Optimization for Point Cloud Segmentation",
+      "summary": "Current regularization methods for point cloud segmentation typically rely on surrogate objectives defined over feature geometry or output distributions. Our diagnostics show that improvements in these objectives do not consistently translate into higher segmentation accuracy, motivating explicit modeling of point-wise class competition. We observe that many prediction errors arise from imbalanced competition among the ground-truth class, the most competitive incorrect class (TopWrong), and the remaining classes. To address this issue, we propose PointCRO, a prediction-state-aware fine-tuning framework that combines reward-based output regulation with representation-level regularization. Specifically, Class-Group Relative Optimization (CGRO) formulates each point prediction as a class competition and uses competition-aware relative rewards to rebalance the ground-truth, TopWrong, and remaining classes, directly correcting unfavorable prediction states rather than optimizing generic output statistics. Reward-guided Feature-level Kullback--Leibler (RFKL) regularization transfers these reward-induced preferences to pairwise feature relations, aligning representation structure with the desired competition dynamics and stabilizing the resulting prediction correction. Experiments across multiple benchmarks demonstrate consistent improvements in semantic segmentation performance. Endpoint prediction-transition analyses further show that PointCRO better balances error correction and the preservation of correct predictions, supporting prediction-state-aware class competition as a more direct optimization target and reducing the mismatch between surrogate regularization gains and segmentation improvements.",
+      "summary_ko": "학습 방법·이론 분야에 속하며 핵심 연구 주제는 일반 머신러닝입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "새로운 데이터 분포에서도 성능이 유지되고 학습 결과를 재현할 수 있는 일반화가 핵심 과제입니다.",
+      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 특히 새로운 데이터와 환경으로의 일반화 성능을 검증하는 데 초점을 둡니다.",
+      "url": "https://arxiv.org/abs/2612.41213v1",
+      "published_at": "2026-12-24T16:26:31+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Xinxing Yu",
+        "Tianshun Han",
+        "Yuzhong Wang",
+        "Yunqing Jiang",
+        "Zhuotao Xu",
+        "Liying Yang",
+        "Hao Mo",
+        "Caichun Cen",
+        "Yong Ren",
+        "Yanyan Liang"
+      ],
+      "keywords": [
+        "Learning & Theory",
+        "General Machine Learning",
+        "optimization"
+      ],
+      "primary_topic": "Learning & Theory",
+      "secondary_topic": "General Machine Learning",
+      "primary_topic_ko": "학습 방법·이론",
+      "secondary_topic_ko": "일반 머신러닝",
+      "classification_confidence": 0.74,
+      "matched_terms": [
+        "optimization"
+      ],
+      "importance_score": 82,
+      "importance_label": "핵심",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41211",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Who Promised What? Role Binding in Three-Bit Messages",
+      "summary": "A summary can identify who confirmed a booking while leaving the reader unable to tell whether anyone declined. We study a writer that summarizes three suppliers' replies before seeing the reader's question. One supplier confirms, one makes a conditional offer and one declines. We change one reply so that a role repeats. In 176 of 180 simulated bookings, a learned three-bit code correctly identifies who holds the remaining role both before and after the change. The writer detects repetition with 92.2% balanced accuracy. When replies are ordered uniformly at random, even an optimal reader of a single message scores only 50%. We explain why the learned code erases this distinction and derive tight bounds on transmitting a warning of repetition. Keeping old answers to questions that have lost their unique answer leaves less room for the warning. Our encoder uses the texts to choose which answer to protect. In exploratory tests on regrouped Circa and SNLI examples, this improves accuracy on the remaining question by 8.3 and 6.9 percentage points over a control that raises the same alarms and revises the same inputs.",
+      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 환경을 인식하고 행동을 계획·제어하는 로봇 지능의 성능을 다룹니다.",
+      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다.",
+      "contribution_ko": "이론적 분석과 검증 가능한 조건을 제시해 방법이 작동하는 범위와 한계를 설명합니다. 핵심 검증 대상은 언어 모델의 성능과 실제 적용 가능성입니다.",
+      "url": "https://arxiv.org/abs/2612.41211v1",
+      "published_at": "2026-12-24T16:25:28+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Zhiyang Niu",
+        "Shirong Cai",
+        "Weinan Zhang",
+        "Shuhan Qi",
+        "Jiajia Zhang"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Language Models",
+        "cs.CL"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Language Models",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "언어 모델",
+      "classification_confidence": 0.38,
+      "matched_terms": [
+        "cs.CL"
+      ],
+      "importance_score": 93,
+      "importance_label": "핵심",
+      "importance_reason": "급상승 주제 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41209",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation",
+      "summary": "Humanoids must coordinate locomotion, balance, and object manipulation throughout long-horizon tasks. To guide policy improvement and selection, simulation benchmarks must reveal differences in performance that whole-task success rates obscure and reflect how policies compare on real robots. We introduce AWKN-Mark, the first diagnostic simulation benchmark for whole-body loco-manipulation on the EngineAI T800 Pro. It comprises 18 tasks, 62 scored stages, and 1,800 teleoperated demonstrations. The evaluator automatically advances to the next instruction when the robot meets the physical criteria for stage completion, enabling fine-grained evaluation without interrupting task execution. We evaluated six methods in 4,320 simulation trials. In 48 of 61 pairwise comparisons with identical whole-task success rates, mean stage scores revealed differences in how far the methods progressed. Under shifted initial conditions, all six methods showed larger drops in completion rates for grasp adjustment and object placement than for approach and alignment. We calibrated the simulator against real-world measurements and conducted a zero-shot real-to-sim evaluation of Awaken-HI and GR00T N1.7. Simulation preserved their real-world ranking on all four tasks. For Awaken-HI, simulated scores were within 10 percentage points of real-world scores on every task. AWKN-Mark enables researchers to evaluate humanoid loco-manipulation at scale, identify which skills need improvement, and screen policies for real-world deployment.",
+      "summary_ko": "로보틱스·의사결정 AI 분야에 속하며 핵심 연구 주제는 로보틱스·조작입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "시뮬레이션과 실제 환경의 차이, 장기 행동 계획의 오차 때문에 로봇 정책을 현실에 안정적으로 적용하기 어렵습니다. 실제 환경으로 옮겼을 때 발생하는 성능 저하를 줄이는 것이 핵심 동기입니다.",
+      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 특히 안전성·강건성·신뢰성 측면의 실패를 줄이는 데 기여합니다.",
+      "url": "https://arxiv.org/abs/2612.41209v1",
+      "published_at": "2026-12-24T16:24:52+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Haoyin Fan",
+        "Yifan Zhang",
+        "Xu Yang",
+        "Zilong Huang",
+        "Xianyu Shu",
+        "Longtao Zeng",
+        "Hao Chen",
+        "Mengjun Chao",
+        "Boren Jiang",
+        "Ke Tang",
+        "Yucheng Zhang",
+        "Shuiqi Cheng",
+        "Jiarong Feng",
+        "Kai Wang",
+        "Zilong Zhang",
+        "Yi Liu",
+        "Jian Yin",
+        "Tianyuan Wei",
+        "Chujie Qin",
+        "Jingbo Gong",
+        "Qibin Hou",
+        "Han Qi",
+        "Shengsheng Qian",
+        "Li Zhang",
+        "Peng Lu",
+        "Chao Yu",
+        "Daquan Zhou",
+        "Liyun Li",
+        "Xuanyi Li"
+      ],
+      "keywords": [
+        "Embodied & Decision AI",
+        "Robotics & Manipulation",
+        "robot",
+        "manipulation"
+      ],
+      "primary_topic": "Embodied & Decision AI",
+      "secondary_topic": "Robotics & Manipulation",
+      "primary_topic_ko": "로보틱스·의사결정 AI",
+      "secondary_topic_ko": "로보틱스·조작",
+      "classification_confidence": 0.792,
+      "matched_terms": [
+        "robot",
+        "manipulation"
+      ],
+      "importance_score": 80,
+      "importance_label": "핵심",
+      "importance_reason": "주제 모멘텀 · 신규 논문"
+    },
+    {
+      "external_id": "arxiv:2612.41207",
+      "type": "paper",
+      "source": "arXiv",
+      "title": "Evolving Agent Expertise from Conversational Feedback",
+      "summary": "Deployed Large Language Model (LLM) agents accumulate extensive interaction logs in which user feedback implicitly signals where and how the model should improve. Learning from such feedback is difficult because the signal is both weak and mixed. It is weak because it arrives as free-form text with no success oracle, and because each remark covers only a fragment of what a task requires, so a reusable lesson emerges only after many remarks are aggregated. It is mixed because a single remark may point to a flawed procedure, a missing fact, or a skill applied where it does not belong. Existing methods each maintain a single kind of store and therefore absorb only part of this signal. Memory systems retain facts but never distill them into procedures, while skill-evolution methods distill procedures but discard the facts and never learn when a skill should not be applied. To address this, we present SkillWeave, which learns from feedback logs alone, without a success oracle or parameter updates, by jointly evolving a skill library, an evidence-grounded knowledge base, and the applicability conditions of each skill. Logs are processed in batches. Each batch first extracts missing facts, then groups logs into task topics, and finally creates or revises one skill per topic together with the conditions that govern its use. On user-feedback benchmarks covering legal, academic, and open-domain tasks, SkillWeave outperforms up to eight memory and skill-evolution baselines across three backbone LLMs, and it stays competitive on long-document tasks. Code is available at https://github.com/bebr2/SkillWeave .",
+      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
+      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다.",
+      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
+      "url": "https://arxiv.org/abs/2612.41207v1",
+      "published_at": "2026-12-24T16:24:24+00:00",
+      "date_label": "2026.12.24",
+      "authors": [
+        "Changyue Wang",
+        "Runzhong Qiao",
+        "Qingyao Ai",
+        "Mo Yu",
+        "Blaze Chen",
+        "Weihang Su",
+        "Min Zhang",
+        "Yiqun Liu"
+      ],
+      "keywords": [
+        "Foundation Models",
+        "Language Models",
+        "language model",
+        "large language model"
+      ],
+      "primary_topic": "Foundation Models",
+      "secondary_topic": "Language Models",
+      "primary_topic_ko": "파운데이션 모델",
+      "secondary_topic_ko": "언어 모델",
+      "classification_confidence": 0.74,
+      "matched_terms": [
+        "language model",
+        "large language model",
+        "llm"
+      ],
+      "importance_score": 96,
+      "importance_label": "핵심",
+      "importance_reason": "급상승 주제 · 신규 논문"
+    },
     {
       "external_id": "arxiv:2612.40294",
       "type": "paper",
@@ -1283,8 +4466,8 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.LG"
       ],
-      "importance_score": 80,
-      "importance_label": "핵심",
+      "importance_score": 79,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -1319,7 +4502,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "robot"
       ],
-      "importance_score": 78,
+      "importance_score": 79,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -1353,7 +4536,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "generalization"
       ],
-      "importance_score": 82,
+      "importance_score": 81,
       "importance_label": "핵심",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -1460,7 +4643,7 @@ window.RESEARCH_DATA = {
         "deep learning",
         "optimization"
       ],
-      "importance_score": 84,
+      "importance_score": 83,
       "importance_label": "핵심",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -1495,7 +4678,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "multi-armed bandit"
       ],
-      "importance_score": 72,
+      "importance_score": 71,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -1576,7 +4759,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "tool-using"
       ],
-      "importance_score": 77,
+      "importance_score": 76,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -1682,7 +4865,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "reinforcement learning"
       ],
-      "importance_score": 73,
+      "importance_score": 72,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -1751,7 +4934,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "robot"
       ],
-      "importance_score": 77,
+      "importance_score": 78,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -1784,7 +4967,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "robot"
       ],
-      "importance_score": 77,
+      "importance_score": 78,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -1819,8 +5002,8 @@ window.RESEARCH_DATA = {
         "robot",
         "robotic"
       ],
-      "importance_score": 79,
-      "importance_label": "높음",
+      "importance_score": 80,
+      "importance_label": "핵심",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -1966,7 +5149,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "robot"
       ],
-      "importance_score": 77,
+      "importance_score": 78,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -1998,7 +5181,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "multi-agent"
       ],
-      "importance_score": 78,
+      "importance_score": 77,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -2366,8 +5549,8 @@ window.RESEARCH_DATA = {
         "robot",
         "robotic"
       ],
-      "importance_score": 79,
-      "importance_label": "높음",
+      "importance_score": 80,
+      "importance_label": "핵심",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -2448,7 +5631,7 @@ window.RESEARCH_DATA = {
         "robotic",
         "manipulation"
       ],
-      "importance_score": 79,
+      "importance_score": 76,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -2492,7 +5675,7 @@ window.RESEARCH_DATA = {
         "vision-language",
         "vlm"
       ],
-      "importance_score": 75,
+      "importance_score": 71,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -2525,7 +5708,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "language model"
       ],
-      "importance_score": 95,
+      "importance_score": 91,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -2558,7 +5741,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "language model"
       ],
-      "importance_score": 96,
+      "importance_score": 92,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -2596,7 +5779,7 @@ window.RESEARCH_DATA = {
         "robot",
         "robotic"
       ],
-      "importance_score": 78,
+      "importance_score": 75,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -2632,8 +5815,8 @@ window.RESEARCH_DATA = {
         "machine learning",
         "deep learning"
       ],
-      "importance_score": 84,
-      "importance_label": "핵심",
+      "importance_score": 79,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -2670,7 +5853,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "embodied"
       ],
-      "importance_score": 78,
+      "importance_score": 75,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -2706,7 +5889,7 @@ window.RESEARCH_DATA = {
         "large language model",
         "llm"
       ],
-      "importance_score": 97,
+      "importance_score": 93,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -2744,9 +5927,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "world model"
       ],
-      "importance_score": 62,
+      "importance_score": 58,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.40150",
@@ -2781,9 +5964,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "diffusion model"
       ],
-      "importance_score": 61,
+      "importance_score": 57,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.40149",
@@ -2814,7 +5997,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "reinforcement learning"
       ],
-      "importance_score": 73,
+      "importance_score": 68,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -2847,7 +6030,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "llm"
       ],
-      "importance_score": 95,
+      "importance_score": 91,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -2883,7 +6066,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "ai agent"
       ],
-      "importance_score": 77,
+      "importance_score": 72,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -2920,7 +6103,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "robot"
       ],
-      "importance_score": 77,
+      "importance_score": 74,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -2956,9 +6139,9 @@ window.RESEARCH_DATA = {
         "graph neural",
         "gnn"
       ],
-      "importance_score": 64,
+      "importance_score": 60,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.40133",
@@ -2996,7 +6179,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.AI"
       ],
-      "importance_score": 75,
+      "importance_score": 70,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -3030,7 +6213,7 @@ window.RESEARCH_DATA = {
         "agentic",
         "multi-agent"
       ],
-      "importance_score": 79,
+      "importance_score": 74,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -3065,7 +6248,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "multi-armed bandit"
       ],
-      "importance_score": 72,
+      "importance_score": 67,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -3100,7 +6283,7 @@ window.RESEARCH_DATA = {
         "large language model",
         "llm"
       ],
-      "importance_score": 98,
+      "importance_score": 94,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -3134,7 +6317,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "language model"
       ],
-      "importance_score": 95,
+      "importance_score": 91,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -3170,7 +6353,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.AI"
       ],
-      "importance_score": 75,
+      "importance_score": 70,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -3206,9 +6389,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "geospatial"
       ],
-      "importance_score": 62,
+      "importance_score": 58,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.40121",
@@ -3242,7 +6425,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "llm"
       ],
-      "importance_score": 95,
+      "importance_score": 91,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -3278,8 +6461,8 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.LG"
       ],
-      "importance_score": 80,
-      "importance_label": "핵심",
+      "importance_score": 75,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -3316,7 +6499,7 @@ window.RESEARCH_DATA = {
         "language model",
         "llm"
       ],
-      "importance_score": 97,
+      "importance_score": 93,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -3353,7 +6536,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "llm"
       ],
-      "importance_score": 96,
+      "importance_score": 92,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -3389,8 +6572,8 @@ window.RESEARCH_DATA = {
         "benchmark",
         "evaluation"
       ],
-      "importance_score": 82,
-      "importance_label": "핵심",
+      "importance_score": 78,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -3426,7 +6609,7 @@ window.RESEARCH_DATA = {
         "robot",
         "manipulation"
       ],
-      "importance_score": 79,
+      "importance_score": 76,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -3460,8 +6643,8 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.LG"
       ],
-      "importance_score": 80,
-      "importance_label": "핵심",
+      "importance_score": 75,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -3492,7 +6675,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.RO"
       ],
-      "importance_score": 75,
+      "importance_score": 72,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -3532,9 +6715,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "diffusion model"
       ],
-      "importance_score": 61,
+      "importance_score": 57,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.40079",
@@ -3566,9 +6749,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "motion planning"
       ],
-      "importance_score": 62,
+      "importance_score": 58,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.40075",
@@ -3603,8 +6786,8 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 82,
-      "importance_label": "핵심",
+      "importance_score": 78,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -3637,7 +6820,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "language model"
       ],
-      "importance_score": 95,
+      "importance_score": 91,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -3676,8 +6859,8 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 82,
-      "importance_label": "핵심",
+      "importance_score": 78,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -3713,7 +6896,7 @@ window.RESEARCH_DATA = {
         "language model",
         "llm"
       ],
-      "importance_score": 97,
+      "importance_score": 93,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -3778,7 +6961,7 @@ window.RESEARCH_DATA = {
         "large language model",
         "llm"
       ],
-      "importance_score": 97,
+      "importance_score": 93,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -3814,7 +6997,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "multi-agent"
       ],
-      "importance_score": 78,
+      "importance_score": 73,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -3849,8 +7032,8 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 82,
-      "importance_label": "핵심",
+      "importance_score": 78,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -3888,7 +7071,7 @@ window.RESEARCH_DATA = {
         "benchmark",
         "evaluation"
       ],
-      "importance_score": 84,
+      "importance_score": 80,
       "importance_label": "핵심",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -3927,8 +7110,8 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 81,
-      "importance_label": "핵심",
+      "importance_score": 77,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -3961,7 +7144,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "multimodal"
       ],
-      "importance_score": 74,
+      "importance_score": 70,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -3998,7 +7181,7 @@ window.RESEARCH_DATA = {
         "language model",
         "large language model"
       ],
-      "importance_score": 98,
+      "importance_score": 94,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -4033,7 +7216,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "llm"
       ],
-      "importance_score": 96,
+      "importance_score": 92,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -4067,7 +7250,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "llm"
       ],
-      "importance_score": 95,
+      "importance_score": 91,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -4104,8 +7287,8 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 81,
-      "importance_label": "핵심",
+      "importance_score": 77,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -4143,7 +7326,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "vision-language"
       ],
-      "importance_score": 73,
+      "importance_score": 69,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -4181,7 +7364,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "multimodal"
       ],
-      "importance_score": 74,
+      "importance_score": 70,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -4215,7 +7398,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "agentic"
       ],
-      "importance_score": 78,
+      "importance_score": 73,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -4254,7 +7437,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "robot"
       ],
-      "importance_score": 78,
+      "importance_score": 75,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -4296,8 +7479,8 @@ window.RESEARCH_DATA = {
         "benchmark",
         "evaluation"
       ],
-      "importance_score": 82,
-      "importance_label": "핵심",
+      "importance_score": 78,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -4352,7 +7535,7 @@ window.RESEARCH_DATA = {
         "manipulation",
         "grasping"
       ],
-      "importance_score": 79,
+      "importance_score": 76,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -4391,8 +7574,8 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 81,
-      "importance_label": "핵심",
+      "importance_score": 77,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -4427,7 +7610,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "policy optimization"
       ],
-      "importance_score": 73,
+      "importance_score": 68,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -4466,7 +7649,7 @@ window.RESEARCH_DATA = {
         "large language model",
         "llm"
       ],
-      "importance_score": 97,
+      "importance_score": 93,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -4499,8 +7682,8 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "evaluation"
       ],
-      "importance_score": 81,
-      "importance_label": "핵심",
+      "importance_score": 77,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -4537,7 +7720,7 @@ window.RESEARCH_DATA = {
         "language model",
         "large language model"
       ],
-      "importance_score": 96,
+      "importance_score": 92,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -4572,7 +7755,7 @@ window.RESEARCH_DATA = {
         "large language model",
         "llm"
       ],
-      "importance_score": 98,
+      "importance_score": 94,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -4608,9 +7791,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "representation learning"
       ],
-      "importance_score": 62,
+      "importance_score": 58,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.38272",
@@ -4646,7 +7829,7 @@ window.RESEARCH_DATA = {
         "large language model",
         "llm"
       ],
-      "importance_score": 97,
+      "importance_score": 93,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -4682,8 +7865,8 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 81,
-      "importance_label": "핵심",
+      "importance_score": 77,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -4719,7 +7902,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "robot"
       ],
-      "importance_score": 77,
+      "importance_score": 74,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -4754,9 +7937,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "robustness"
       ],
-      "importance_score": 61,
+      "importance_score": 57,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.38260",
@@ -4786,8 +7969,8 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "stat.ML"
       ],
-      "importance_score": 80,
-      "importance_label": "핵심",
+      "importance_score": 75,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -4822,8 +8005,8 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "evaluation"
       ],
-      "importance_score": 81,
-      "importance_label": "핵심",
+      "importance_score": 77,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -4862,9 +8045,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "video generation"
       ],
-      "importance_score": 62,
+      "importance_score": 58,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.38250",
@@ -4905,7 +8088,7 @@ window.RESEARCH_DATA = {
         "language model",
         "large language model"
       ],
-      "importance_score": 98,
+      "importance_score": 94,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -4938,9 +8121,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "text-to-image"
       ],
-      "importance_score": 61,
+      "importance_score": 57,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.38246",
@@ -4976,7 +8159,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.RO"
       ],
-      "importance_score": 75,
+      "importance_score": 72,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -5014,7 +8197,7 @@ window.RESEARCH_DATA = {
         "large language model",
         "llm"
       ],
-      "importance_score": 97,
+      "importance_score": 93,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -5052,9 +8235,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "retrieval-augmented"
       ],
-      "importance_score": 61,
+      "importance_score": 57,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.38241",
@@ -5088,8 +8271,8 @@ window.RESEARCH_DATA = {
         "optimization",
         "generalization"
       ],
-      "importance_score": 84,
-      "importance_label": "핵심",
+      "importance_score": 79,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -5122,9 +8305,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "3d reconstruction"
       ],
-      "importance_score": 62,
+      "importance_score": 58,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.38239",
@@ -5157,7 +8340,7 @@ window.RESEARCH_DATA = {
         "language model",
         "llm"
       ],
-      "importance_score": 97,
+      "importance_score": 93,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -5196,8 +8379,8 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 81,
-      "importance_label": "핵심",
+      "importance_score": 77,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -5230,7 +8413,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "tool use"
       ],
-      "importance_score": 77,
+      "importance_score": 72,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -5266,7 +8449,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "reasoning"
       ],
-      "importance_score": 74,
+      "importance_score": 70,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -5302,8 +8485,8 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.LG"
       ],
-      "importance_score": 80,
-      "importance_label": "핵심",
+      "importance_score": 75,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -5442,7 +8625,7 @@ window.RESEARCH_DATA = {
         "multi-agent",
         "tool use"
       ],
-      "importance_score": 78,
+      "importance_score": 73,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -5480,9 +8663,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "robustness"
       ],
-      "importance_score": 61,
+      "importance_score": 57,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.38220",
@@ -5519,8 +8702,8 @@ window.RESEARCH_DATA = {
         "optimization",
         "generalization"
       ],
-      "importance_score": 83,
-      "importance_label": "핵심",
+      "importance_score": 78,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -5562,8 +8745,8 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "generalization"
       ],
-      "importance_score": 82,
-      "importance_label": "핵심",
+      "importance_score": 77,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -5598,9 +8781,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "scientific discovery"
       ],
-      "importance_score": 62,
+      "importance_score": 58,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.38215",
@@ -5634,7 +8817,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "llm"
       ],
-      "importance_score": 96,
+      "importance_score": 92,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -5681,7 +8864,7 @@ window.RESEARCH_DATA = {
         "vision-language",
         "vlm"
       ],
-      "importance_score": 75,
+      "importance_score": 71,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -5714,9 +8897,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "federated learning"
       ],
-      "importance_score": 61,
+      "importance_score": 57,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 24시간 내"
+      "importance_reason": "신규 논문 · 최신 자료"
     },
     {
       "external_id": "arxiv:2612.38201",
@@ -5748,7 +8931,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "llm"
       ],
-      "importance_score": 95,
+      "importance_score": 91,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -5784,8 +8967,8 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 81,
-      "importance_label": "핵심",
+      "importance_score": 77,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -5936,7 +9119,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "robot"
       ],
-      "importance_score": 74,
+      "importance_score": 75,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -5976,7 +9159,7 @@ window.RESEARCH_DATA = {
         "manipulation",
         "grasping"
       ],
-      "importance_score": 75,
+      "importance_score": 76,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -6045,7 +9228,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "optimization"
       ],
-      "importance_score": 79,
+      "importance_score": 78,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -6264,7 +9447,7 @@ window.RESEARCH_DATA = {
         "reinforcement learning",
         "policy optimization"
       ],
-      "importance_score": 69,
+      "importance_score": 68,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -6367,7 +9550,7 @@ window.RESEARCH_DATA = {
         "agentic",
         "tool use"
       ],
-      "importance_score": 75,
+      "importance_score": 74,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -6486,7 +9669,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "agentic"
       ],
-      "importance_score": 74,
+      "importance_score": 73,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -6553,7 +9736,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "stat.ML"
       ],
-      "importance_score": 76,
+      "importance_score": 75,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -6585,7 +9768,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.AI"
       ],
-      "importance_score": 71,
+      "importance_score": 70,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -6653,7 +9836,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.AI"
       ],
-      "importance_score": 71,
+      "importance_score": 70,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -6882,7 +10065,7 @@ window.RESEARCH_DATA = {
         "robotic",
         "manipulation"
       ],
-      "importance_score": 74,
+      "importance_score": 75,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -7030,8 +10213,8 @@ window.RESEARCH_DATA = {
         "machine learning",
         "generalization"
       ],
-      "importance_score": 80,
-      "importance_label": "핵심",
+      "importance_score": 79,
+      "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
     {
@@ -7153,7 +10336,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.AI"
       ],
-      "importance_score": 71,
+      "importance_score": 70,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -7221,7 +10404,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "reward model"
       ],
-      "importance_score": 68,
+      "importance_score": 67,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -7312,7 +10495,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "ai agent"
       ],
-      "importance_score": 69,
+      "importance_score": 68,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 최신 자료"
     },
@@ -7372,7 +10555,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "ai agent"
       ],
-      "importance_score": 70,
+      "importance_score": 69,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 최신 자료"
     },
@@ -7629,7 +10812,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "robot"
       ],
-      "importance_score": 74,
+      "importance_score": 75,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -7702,7 +10885,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "llm"
       ],
-      "importance_score": 91,
+      "importance_score": 88,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -7741,7 +10924,7 @@ window.RESEARCH_DATA = {
         "large language model",
         "llm"
       ],
-      "importance_score": 92,
+      "importance_score": 89,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -7779,7 +10962,7 @@ window.RESEARCH_DATA = {
         "robotic",
         "manipulation"
       ],
-      "importance_score": 74,
+      "importance_score": 72,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -7816,7 +10999,7 @@ window.RESEARCH_DATA = {
         "large language model",
         "llm"
       ],
-      "importance_score": 93,
+      "importance_score": 90,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -7850,7 +11033,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.LG"
       ],
-      "importance_score": 76,
+      "importance_score": 72,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -7889,9 +11072,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.CV"
       ],
-      "importance_score": 55,
+      "importance_score": 52,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.36131",
@@ -7922,7 +11105,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "language model"
       ],
-      "importance_score": 92,
+      "importance_score": 89,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -7956,7 +11139,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "llm"
       ],
-      "importance_score": 91,
+      "importance_score": 88,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -7994,7 +11177,7 @@ window.RESEARCH_DATA = {
         "robot",
         "robotic"
       ],
-      "importance_score": 74,
+      "importance_score": 72,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -8032,7 +11215,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "agentic"
       ],
-      "importance_score": 73,
+      "importance_score": 69,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -8070,7 +11253,7 @@ window.RESEARCH_DATA = {
         "neural network",
         "generalization"
       ],
-      "importance_score": 79,
+      "importance_score": 75,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -8109,7 +11292,7 @@ window.RESEARCH_DATA = {
         "language model",
         "large language model"
       ],
-      "importance_score": 93,
+      "importance_score": 90,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -8149,7 +11332,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "language model"
       ],
-      "importance_score": 91,
+      "importance_score": 88,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -8183,7 +11366,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "llm"
       ],
-      "importance_score": 92,
+      "importance_score": 89,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -8221,7 +11404,7 @@ window.RESEARCH_DATA = {
         "large language model",
         "llm"
       ],
-      "importance_score": 94,
+      "importance_score": 91,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -8255,9 +11438,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "robustness"
       ],
-      "importance_score": 57,
+      "importance_score": 54,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.36108",
@@ -8291,9 +11474,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "adversarial"
       ],
-      "importance_score": 58,
+      "importance_score": 55,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.36107",
@@ -8333,7 +11516,7 @@ window.RESEARCH_DATA = {
         "large language model",
         "llm"
       ],
-      "importance_score": 93,
+      "importance_score": 90,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -8369,7 +11552,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "language model"
       ],
-      "importance_score": 92,
+      "importance_score": 89,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -8407,7 +11590,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "reasoning"
       ],
-      "importance_score": 70,
+      "importance_score": 67,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -8444,7 +11627,7 @@ window.RESEARCH_DATA = {
         "large language model",
         "llm"
       ],
-      "importance_score": 93,
+      "importance_score": 90,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -8481,7 +11664,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "llm"
       ],
-      "importance_score": 92,
+      "importance_score": 89,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -8518,7 +11701,7 @@ window.RESEARCH_DATA = {
         "large language model",
         "llm"
       ],
-      "importance_score": 93,
+      "importance_score": 90,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -8553,7 +11736,7 @@ window.RESEARCH_DATA = {
         "language model",
         "large language model"
       ],
-      "importance_score": 94,
+      "importance_score": 91,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -8594,7 +11777,7 @@ window.RESEARCH_DATA = {
         "robot",
         "manipulation"
       ],
-      "importance_score": 74,
+      "importance_score": 72,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -8627,7 +11810,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "evaluation"
       ],
-      "importance_score": 77,
+      "importance_score": 74,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -8671,7 +11854,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "agentic"
       ],
-      "importance_score": 74,
+      "importance_score": 70,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -8703,7 +11886,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 77,
+      "importance_score": 74,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -8740,7 +11923,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.LG"
       ],
-      "importance_score": 76,
+      "importance_score": 72,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -8777,7 +11960,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "reasoning"
       ],
-      "importance_score": 69,
+      "importance_score": 66,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -8810,7 +11993,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.AI"
       ],
-      "importance_score": 71,
+      "importance_score": 67,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -8845,7 +12028,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "llm"
       ],
-      "importance_score": 92,
+      "importance_score": 89,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -8878,9 +12061,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "alignment"
       ],
-      "importance_score": 57,
+      "importance_score": 54,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.36063",
@@ -8920,7 +12103,7 @@ window.RESEARCH_DATA = {
         "language model",
         "large language model"
       ],
-      "importance_score": 93,
+      "importance_score": 90,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -8959,7 +12142,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "optimization"
       ],
-      "importance_score": 78,
+      "importance_score": 74,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -8994,9 +12177,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "diffusion model"
       ],
-      "importance_score": 57,
+      "importance_score": 54,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.36056",
@@ -9033,9 +12216,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "text-to-image"
       ],
-      "importance_score": 58,
+      "importance_score": 55,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.36051",
@@ -9066,7 +12249,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 77,
+      "importance_score": 74,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -9100,7 +12283,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.LG"
       ],
-      "importance_score": 76,
+      "importance_score": 72,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -9134,7 +12317,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "cs.LG"
       ],
-      "importance_score": 76,
+      "importance_score": 72,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -9177,9 +12360,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "recommender"
       ],
-      "importance_score": 58,
+      "importance_score": 55,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "rss:openai-news:f0d10c2831494cc6f6aca051",
@@ -9204,9 +12387,9 @@ window.RESEARCH_DATA = {
       "secondary_topic_ko": "분류 검토 필요",
       "classification_confidence": 0.18,
       "matched_terms": [],
-      "importance_score": 49,
+      "importance_score": 46,
       "importance_label": "일반",
-      "importance_reason": "최신 자료 · 주요 연구 채널"
+      "importance_reason": "주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.36031",
@@ -9239,9 +12422,9 @@ window.RESEARCH_DATA = {
         "world model",
         "latent dynamics"
       ],
-      "importance_score": 59,
+      "importance_score": 56,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.36030",
@@ -9274,7 +12457,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "language model"
       ],
-      "importance_score": 91,
+      "importance_score": 88,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -9306,7 +12489,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "benchmark"
       ],
-      "importance_score": 77,
+      "importance_score": 74,
       "importance_label": "높음",
       "importance_reason": "주제 모멘텀 · 신규 논문"
     },
@@ -9341,9 +12524,9 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "world model"
       ],
-      "importance_score": 58,
+      "importance_score": 55,
       "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
+      "importance_reason": "신규 논문 · 주요 연구 채널"
     },
     {
       "external_id": "arxiv:2612.36015",
@@ -9376,7 +12559,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "llm"
       ],
-      "importance_score": 92,
+      "importance_score": 89,
       "importance_label": "핵심",
       "importance_reason": "급상승 주제 · 신규 논문"
     },
@@ -9410,2830 +12593,7 @@ window.RESEARCH_DATA = {
       "matched_terms": [
         "machine unlearning"
       ],
-      "importance_score": 58,
-      "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
-    },
-    {
-      "external_id": "arxiv:2612.36000",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Residual Stream Expansion in Practice: Costs, Trade-offs, and Embedding Skip Connections",
-      "summary": "Recent methods such as Hyper-Connections, Attention Residuals, and Gated Residuals expand the transformer residual stream with additional capacity or explicit access to earlier layers and improve model quality. However, they add memory, memory-traffic, or compute overhead that grows with the added capacity, and keeping it low often requires substantial kernel and infrastructure engineering. We compare mHC, Block AttnRes, and Gated Residuals under a common setup, scaling models from 300M to 6B parameters, and discuss the practical trade-offs of each. In addition, we study Embedding Skip Connections (ESC), which add the normalized token embedding to every layer through one learned scalar per layer, motivated by the observation in each of the original papers that the learned connections make substantial use of the token embedding or early-layer outputs. ESC takes a few lines of code and adds negligible overhead, and on its own matches the baseline with about 11% fewer training FLOPs. It also lets residual stream expansion reach the same quality at lower computational cost: two-stream mHC with ESC matches four-stream mHC with about half the step-time overhead and 40% less memory overhead, and can similarly be composed with Gated and Attention Residuals respectively.",
-      "summary_ko": "학습 방법·이론 분야에 속하며 핵심 연구 주제는 일반 머신러닝입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "새로운 데이터 분포에서도 성능이 유지되고 학습 결과를 재현할 수 있는 일반화가 핵심 과제입니다.",
-      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
-      "url": "https://arxiv.org/abs/2612.36000v1",
-      "published_at": "2026-12-21T23:22:03+00:00",
-      "date_label": "2026.12.21",
-      "authors": [
-        "Natalie Abreu",
-        "Artidoro Pagnoni",
-        "Maryam Fazel-Zarandi",
-        "Mike Lewis",
-        "Shruti Bhosale",
-        "Sujan Gonugondla",
-        "Shashank Rajput"
-      ],
-      "keywords": [
-        "Learning & Theory",
-        "General Machine Learning",
-        "cs.LG"
-      ],
-      "primary_topic": "Learning & Theory",
-      "secondary_topic": "General Machine Learning",
-      "primary_topic_ko": "학습 방법·이론",
-      "secondary_topic_ko": "일반 머신러닝",
-      "classification_confidence": 0.38,
-      "matched_terms": [
-        "cs.LG"
-      ],
-      "importance_score": 76,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.35999",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "What Connected-Vehicle Data Can and Cannot Verify about Congestion-Onset Warnings",
-      "summary": "Connected-vehicle trajectories are proposed for congestion early warning, but the onset labels that score warnings come from the same sparse journeys. This paper measured how observation loss changes which onsets are labelled and which warning opportunities can be scored. One persistent-onset rule and one frozen warning protocol were applied to two California loop-detector networks and to 412 virtual detectors built from Wejo connected-vehicle journeys on three El Paso freeways. Journey thinning, aggregation variants, simulated journeys on the loop networks and three pre-registered corrections tested how labels respond to loss. On Wejo, 23.9% of history-eligible warning origins lacked a complete outcome for scoring, against at most 2.6% on the loops. Of 359 constructed Wejo test onsets, 193 had a scorable warning opportunity; under retrospective eligibility the highest pooled recall was 0.122 at 0.086 realised false alarms per observable sensor-day. Re-estimating speeds from thinned journeys removed a further 18-25% of the mask-surviving onsets and added unmatched ones. On Wejo journeys, a journey-count model predicted the survival of reference onsets under masking (mean absolute error 0.065-0.089) but failed under simulated state-dependent loss, and three pre-registered corrections failed their checks. At Wejo-like simulated journey counts, the base label rule kept 0.28-0.34 of loop-reference onsets; this conditional result does not estimate Wejo event coverage. Warning recall measured against connected-vehicle labels describes a selected, observation-dependent set of onsets, not verified performance against all congestion onsets. Agencies evaluating connected-vehicle warnings should report unresolved exposure, the chain from onsets to scorable opportunities, the label and aggregation rules, and predicted count-based onset survival alongside recall.",
-      "summary_ko": "학습 방법·이론 분야에 속하며 핵심 연구 주제는 일반 머신러닝입니다. 새로운 방법과 실험 결과, 실제 활용 가능성을 중심으로 핵심 내용을 살펴봅니다.",
-      "motivation_ko": "새로운 데이터 분포에서도 성능이 유지되고 학습 결과를 재현할 수 있는 일반화가 핵심 과제입니다.",
-      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 핵심 검증 대상은 일반 머신러닝의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.35999v1",
-      "published_at": "2026-12-21T23:22:02+00:00",
-      "date_label": "2026.12.21",
-      "authors": [
-        "Md Zabirul Islam",
-        "Ruimin Ke"
-      ],
-      "keywords": [
-        "Learning & Theory",
-        "General Machine Learning",
-        "cs.LG"
-      ],
-      "primary_topic": "Learning & Theory",
-      "secondary_topic": "General Machine Learning",
-      "primary_topic_ko": "학습 방법·이론",
-      "secondary_topic_ko": "일반 머신러닝",
-      "classification_confidence": 0.38,
-      "matched_terms": [
-        "cs.LG"
-      ],
-      "importance_score": 76,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.35995",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "HILT: Hazard-Informed Localized Teaching for Safer Language Models",
-      "summary": "Safety training for tool-using language models must correct hazardous decisions while retaining useful task behavior. Trajectory-level feedback identifies unsafe episodes but leaves unclear where corrective learning should begin and what evidence should guide it. We introduce HILT (Hazard-Informed Localized Teaching), a framework that couples the student's starting context with verifier evidence supplied to a privileged teacher. This connects the decision being corrected with evidence of its harmful consequences, enabling focused supervision of safer continuations. On-policy self-distillation transfers the teacher's guidance through student-sampled text continuations into a policy that requires no safety verifier at inference. Across five models spanning three families, HILT achieves the lowest observed average attack success rate among the compared methods in four of five settings. Compared with whole-trajectory self-distillation, it achieves lower observed average attack success and over-refusal in all five settings, with absolute over-refusal reductions of 6.09% to 23.60%. Aggregate reasoning accuracy remains within 1% of each base model in absolute terms.",
-      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다.",
-      "contribution_ko": "새 모델·학습법 또는 프레임워크를 제안하고 기존 접근법과의 실험 비교를 통해 효과를 검증합니다. 특히 안전성·강건성·신뢰성 측면의 실패를 줄이는 데 기여합니다.",
-      "url": "https://arxiv.org/abs/2612.35995v1",
-      "published_at": "2026-12-21T23:11:25+00:00",
-      "date_label": "2026.12.21",
-      "authors": [
-        "Bowen Wei",
-        "Han Xie",
-        "Jianfeng He",
-        "Soumya Sanyal",
-        "Eti Rastogi",
-        "Yunyi Zhang",
-        "Zheng Qi",
-        "Jonathan Wu"
-      ],
-      "keywords": [
-        "Foundation Models",
-        "Language Models",
-        "language model"
-      ],
-      "primary_topic": "Foundation Models",
-      "secondary_topic": "Language Models",
-      "primary_topic_ko": "파운데이션 모델",
-      "secondary_topic_ko": "언어 모델",
-      "classification_confidence": 0.74,
-      "matched_terms": [
-        "language model"
-      ],
-      "importance_score": 92,
-      "importance_label": "핵심",
-      "importance_reason": "급상승 주제 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.35993",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "One Free Knob: Sampling Temperature as an Untested Axis in Speech Deepfake Detection",
-      "summary": "Open zero-shot text-to-speech systems expose their sampling temperature as one argument of the inference call, yet anti-spoofing corpora mostly draw their spoofs at the published default. We build GenVariSpoof, 178,495 spoofed and 34,502 bonafide clips from ten zero-shot voice-cloning systems in four families, three bonafide sources and eight temperatures per system, with seeds shared across temperatures. Temperature changes more than fine texture: at low temperature, flow-matching systems turn a noise prompt into a stationary drone and move the cloned voice away from its target, and a higher temperature carries more of an in-the-wild prompt's channel into autoregressive outputs. Run end to end, four published detectors see their equal error rate on audible E2-TTS speech rise from between 12.2 and 25.5 percent at the default to between 62.1 and 88.4 percent at temperature 0.01, and a detector head trained on one speaker's spoofs transfers to that speaker's in-the-wild deepfakes worse the colder its training spoofs: 13.5 percent equal error rate when trained at temperature 0.3 against 9.6 percent on all temperatures mixed.",
-      "summary_ko": "학습 방법·이론 분야에 속하며 핵심 연구 주제는 일반 머신러닝입니다. 생성 품질과 제어 가능성, 학습·추론 효율을 개선하는 방법을 다룹니다.",
-      "motivation_ko": "새로운 데이터 분포에서도 성능이 유지되고 학습 결과를 재현할 수 있는 일반화가 핵심 과제입니다.",
-      "contribution_ko": "여러 구성 요소를 연결한 시스템 또는 파이프라인을 구현해 실제 사용과 반복 실험이 가능한 형태로 제시합니다. 특히 새로운 데이터와 환경으로의 일반화 성능을 검증하는 데 초점을 둡니다.",
-      "url": "https://arxiv.org/abs/2612.35993v1",
-      "published_at": "2026-12-21T23:11:05+00:00",
-      "date_label": "2026.12.21",
-      "authors": [
-        "Surya Subramani",
-        "Jaskirat Singh Sudan",
-        "Hafiz Malik"
-      ],
-      "keywords": [
-        "Learning & Theory",
-        "General Machine Learning",
-        "cs.LG"
-      ],
-      "primary_topic": "Learning & Theory",
-      "secondary_topic": "General Machine Learning",
-      "primary_topic_ko": "학습 방법·이론",
-      "secondary_topic_ko": "일반 머신러닝",
-      "classification_confidence": 0.38,
-      "matched_terms": [
-        "cs.LG"
-      ],
-      "importance_score": 76,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.35987",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Efficient Prover-Estimator Debate",
-      "summary": "Prover--estimator debate replaces the search for a false step in a recursive argument with probabilistic forecasts that a prover can challenge. Existing soundness guarantees establish the existence of estimators through updates that require unavailable reference answers, with circuit-size bounds exponential in the branching width. We give an executable construction under separate semantic and computational assumptions. When a decomposition cannot change its parent's meaning in a direction that benefits the prover's complaint, construction reduces to approximate linear optimization over the gate-output class favorable to the estimator. Our randomized compiler uses resettable access to one fixed prover and simulated debate scores, never hidden reference answers. It returns a deterministic sound response with polynomial construction and evaluation costs and reports supported on at most $w+2$ outcomes for width $w$. Binary-encoded weighted thresholds admit the required optimization. Conversely, without the semantic restriction, a uniform compiler for a promised class of instances would yield randomized polynomial-time algorithms for every polynomial-time verifiable total search relation, even with projection or constant gates and a small zero-score estimator. Efficient local optimization therefore does not, by itself, make estimator construction tractable.",
-      "summary_ko": "AI 시스템·평가 분야에 속하며 핵심 연구 주제는 평가·벤치마크입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "기존 지표가 실제 사용 능력과 실패 유형을 충분히 반영하지 못해 모델 간 공정한 비교가 어렵습니다.",
-      "contribution_ko": "이론적 분석과 검증 가능한 조건을 제시해 방법이 작동하는 범위와 한계를 설명합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
-      "url": "https://arxiv.org/abs/2612.35987v1",
-      "published_at": "2026-12-21T23:06:42+00:00",
-      "date_label": "2026.12.21",
-      "authors": [
-        "Max Springer",
-        "Ernest van Wijland"
-      ],
-      "keywords": [
-        "AI Systems & Evaluation",
-        "Evaluation & Benchmarks",
-        "evaluation"
-      ],
-      "primary_topic": "AI Systems & Evaluation",
-      "secondary_topic": "Evaluation & Benchmarks",
-      "primary_topic_ko": "AI 시스템·평가",
-      "secondary_topic_ko": "평가·벤치마크",
-      "classification_confidence": 0.58,
-      "matched_terms": [
-        "evaluation"
-      ],
-      "importance_score": 77,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.35981",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Friction Compensation for Improved Sensorless Force Estimation in dVRK-Si",
-      "summary": "Accurate tool--tissue force information can enable safer manipulation, haptic feedback, and quantitative tissue assessment in robot-assisted minimally invasive surgery, but adding distal force sensors to surgical instruments remains challenging. Sensorless force estimation instead infers interaction force from robot motion and measured joint effort. Recent work showed that learning-based sensorless force estimation methods that were effective on first-generation da Vinci Research Kit (dVRK) systems degrade substantially on the dVRK-Si. This paper presents a torque-space friction compensation and residual-filtering pipeline for improving sensorless force estimation on the dVRK-Si. Our method identifies joint friction from quasi-static excitation data, trains a friction-separated free-space torque model, applies friction compensation with velocity-dependent scaling, and then filters the remaining residual with a motion-dependent smoothed deadband and exponential moving average. On low-speed contact datasets, friction compensation reduces force-magnitude RMSE from 5.81\\,N to 1.30\\,N. On a fast/slow hybrid teleoperation dataset, our method reduces RMSE from 2.36\\,N to 1.22\\,N and reduces the spurious force estimates during free-space motion from 67\\% to 11\\%. In silicone-phantom palpation, our method reduces mean contact force-magnitude RMSE from 6.65\\,N to 1.46\\,N and provides tissue stiffness estimates that are more consistent with the force/torque sensor reference. These results suggest that friction compensation, combined with causal residual filtering, can improve dVRK-Si force estimation and enable tissue characterization.",
-      "summary_ko": "로보틱스·의사결정 AI 분야에 속하며 핵심 연구 주제는 로보틱스·조작입니다. 학습·평가용 데이터의 구성과 품질, 활용 방법을 핵심적으로 살펴봅니다.",
-      "motivation_ko": "시뮬레이션과 실제 환경의 차이, 장기 행동 계획의 오차 때문에 로봇 정책을 현실에 안정적으로 적용하기 어렵습니다.",
-      "contribution_ko": "새 데이터셋 또는 데이터 구성 절차를 제시해 학습과 평가에 사용할 수 있는 재현 가능한 기반을 넓힙니다. 핵심 검증 대상은 로보틱스·조작의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.35981v1",
-      "published_at": "2026-12-21T23:01:11+00:00",
-      "date_label": "2026.12.21",
-      "authors": [
-        "Hao Yang",
-        "Jie Ying Wu"
-      ],
-      "keywords": [
-        "Embodied & Decision AI",
-        "Robotics & Manipulation",
-        "robot",
-        "manipulation"
-      ],
-      "primary_topic": "Embodied & Decision AI",
-      "secondary_topic": "Robotics & Manipulation",
-      "primary_topic_ko": "로보틱스·의사결정 AI",
-      "secondary_topic_ko": "로보틱스·조작",
-      "classification_confidence": 0.674,
-      "matched_terms": [
-        "robot",
-        "manipulation"
-      ],
-      "importance_score": 74,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.35977",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Skill Modulates Coaching Language in Embodied Motor Learning",
-      "summary": "Effective coaching requires instruction to be tailored to each student's skill level. While prior work has shown the importance of adaptive feedback, there is little quantitative evidence showing how coaching language itself changes as a function of skill level - particularly in real-time embodied domains. To address this gap, we collected a naturalistic dataset of an expert coach providing verbal instructions to students of varying skill in a high-performance driving simulation. Using linguistic and interaction measures, we show that, as skill improves, coaching language shifts from concrete, instructional feedback, towards evaluative and affective language. At the same time, while overall feedback amount decreases, language diversity increases, indicating a move toward denser, more expressive communication. Together, these findings provide us with a better understanding of how a human coach modulates language as a function of learner skill and provide empirical grounding for the design of adaptive and personalized AI coaching systems.",
-      "summary_ko": "로보틱스·의사결정 AI 분야에 속하며 핵심 연구 주제는 로보틱스·조작입니다. 학습·평가용 데이터의 구성과 품질, 활용 방법을 핵심적으로 살펴봅니다.",
-      "motivation_ko": "시뮬레이션과 실제 환경의 차이, 장기 행동 계획의 오차 때문에 로봇 정책을 현실에 안정적으로 적용하기 어렵습니다.",
-      "contribution_ko": "새 데이터셋 또는 데이터 구성 절차를 제시해 학습과 평가에 사용할 수 있는 재현 가능한 기반을 넓힙니다. 핵심 검증 대상은 로보틱스·조작의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.35977v1",
-      "published_at": "2026-12-21T22:55:24+00:00",
-      "date_label": "2026.12.21",
-      "authors": [
-        "Mariah Schrum",
-        "Srijan Srivatsa",
-        "Laporsha Dees",
-        "Evelyn Dixon",
-        "Patricio Reyes Gomez",
-        "Deepak Gopinath",
-        "Emily Sarah Sumner",
-        "Guy Rosman",
-        "Tiffany Chen"
-      ],
-      "keywords": [
-        "Embodied & Decision AI",
-        "Robotics & Manipulation",
-        "embodied"
-      ],
-      "primary_topic": "Embodied & Decision AI",
-      "secondary_topic": "Robotics & Manipulation",
-      "primary_topic_ko": "로보틱스·의사결정 AI",
-      "secondary_topic_ko": "로보틱스·조작",
-      "classification_confidence": 0.74,
-      "matched_terms": [
-        "embodied"
-      ],
-      "importance_score": 74,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.35975",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "FOVI-Dex: Foveation enables efficient perceptive learning of dexterous manipulation in simulation",
-      "summary": "Simulation promises to support the next-generation of robot learning, yet training perception-native policies remains challenging and resource-intensive. Here, we combine foveated ray tracing with active perception to achieve large efficiency gains: compared to a uniform resolution baseline, our approach uses 8.8x less rays and 8.9x less vision tokens, supporting 6x more parallel environments and 4.4x higher training throughput. We train a perception-native, language-conditioned policy to control a dexterous arm-hand to find and grasp a specific target object in clutter, with no demonstrations. Using a fixed training budget, FOVI-Dex outperforms uniform resolution baselines, performing approximately 3x better in zero-shot sim2real transfer. We demonstrate extensions of our approach to a stereo humanoid vision system, combining eye (software) and neck (hardware) gaze control to achieve fast and flexible visual focusing, along with a community-oriented SO-101 example in which gaze intelligently selects a target and its target-dependent goal. Our results highlight foveation as a promising direction for sim2real robotics.",
-      "summary_ko": "로보틱스·의사결정 AI 분야에 속하며 핵심 연구 주제는 로보틱스·조작입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "시뮬레이션과 실제 환경의 차이, 장기 행동 계획의 오차 때문에 로봇 정책을 현실에 안정적으로 적용하기 어렵습니다.",
-      "contribution_ko": "여러 구성 요소를 연결한 시스템 또는 파이프라인을 구현해 실제 사용과 반복 실험이 가능한 형태로 제시합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
-      "url": "https://arxiv.org/abs/2612.35975v1",
-      "published_at": "2026-12-21T22:53:08+00:00",
-      "date_label": "2026.12.21",
-      "authors": [
-        "Nicholas M. Blauch",
-        "Nicolas Moenne-Loccoz",
-        "Jayjun Lee",
-        "Patrick Yin",
-        "Asif Rana",
-        "Mohak Bhardwaj",
-        "Jessica Yin",
-        "Sam Mady",
-        "Marilyn Reeb",
-        "Karl Van Wyk",
-        "Nathan Ratliff",
-        "Jae-Hyun Jung",
-        "Ruth Rosenholtz",
-        "Ankur Handa",
-        "Gavriel State"
-      ],
-      "keywords": [
-        "Embodied & Decision AI",
-        "Robotics & Manipulation",
-        "robot",
-        "robotic"
-      ],
-      "primary_topic": "Embodied & Decision AI",
-      "secondary_topic": "Robotics & Manipulation",
-      "primary_topic_ko": "로보틱스·의사결정 AI",
-      "secondary_topic_ko": "로보틱스·조작",
-      "classification_confidence": 0.834,
-      "matched_terms": [
-        "robot",
-        "robotic",
-        "manipulation"
-      ],
-      "importance_score": 75,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.35972",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Curvature-Regularized KANs Outperform Tuned MLPs on Raw Tabular Features",
-      "summary": "Kolmogorov--Arnold networks (KANs) replace the linear maps and fixed activations of a multilayer perceptron (MLP) with learned univariate functions on every edge. This seems a natural fit for tabular data, but the evidence that they outperform a well-tuned MLP is mixed. We compare KANs with MLPs and XGBoost, each tuned over size, learning rate and regularization, on 18 tables of up to ten million rows. We regularize the KAN by the curvature penalty of penalized splines, applied to every B-spline edge function, and find that this penalty is what lets the KAN surpass the MLP. On HIGGS, the penalized KAN reaches a test accuracy of 0.7956 against 0.7887 for the best tuned MLP and 0.7801 for XGBoost, and without the penalty it falls below the MLP. More broadly, when the penalized KAN wins depends on the representation of the inputs. Five of our datasets come in matched versions that describe the same events either by raw measurements or by features derived from them, and in all five the lead of the KAN over the MLP is larger on the raw version, where it persists or grows, than on the derived one, where it vanishes or reverses; on HIGGS, the KAN reaches 0.7943 from the 21 raw features alone. On datasets with engineered features, counts or categorical codes, the KAN typically ties or loses. Training on a hierarchy of refined knot grids reduces sensitivity to the penalty weight and improves reliability across seeds in our comparisons. Where the KAN wins by the largest margins, it uses 5 to 23 times fewer parameters and reaches the MLP's validation score 3 to 12 times sooner.",
-      "summary_ko": "학습 방법·이론 분야에 속하며 핵심 연구 주제는 일반 머신러닝입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "새로운 데이터 분포에서도 성능이 유지되고 학습 결과를 재현할 수 있는 일반화가 핵심 과제입니다.",
-      "contribution_ko": "새 데이터셋 또는 데이터 구성 절차를 제시해 학습과 평가에 사용할 수 있는 재현 가능한 기반을 넓힙니다. 핵심 검증 대상은 일반 머신러닝의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.35972v1",
-      "published_at": "2026-12-21T22:48:23+00:00",
-      "date_label": "2026.12.21",
-      "authors": [
-        "Ben S. Southworth",
-        "Daniel McBride",
-        "Annie Lu"
-      ],
-      "keywords": [
-        "Learning & Theory",
-        "General Machine Learning",
-        "cs.LG"
-      ],
-      "primary_topic": "Learning & Theory",
-      "secondary_topic": "General Machine Learning",
-      "primary_topic_ko": "학습 방법·이론",
-      "secondary_topic_ko": "일반 머신러닝",
-      "classification_confidence": 0.38,
-      "matched_terms": [
-        "cs.LG"
-      ],
-      "importance_score": 76,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.35966",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Noise-conditioned Q-Adjoint Anchoring",
-      "summary": "We propose Noise-conditioned Q-Adjoint Anchoring (NQA), an inference-efficient technique that advances the state-of-the-art in offline-to-online reinforcement learning (RL). Expressive RL approaches combining generative policies, distributional critics, and action chunking achieve strong performance, yet incur substantial computational overhead. For efficient inference, multi-step integration in diffusion and flow policies can be replaced with straight flow sampling, but existing approaches encounter two expressivity limitations during training. Specifically, they struggle to (1) directly leverage critic guidance along straight flow trajectories and (2) capture distributional returns while reducing bootstrapping bias. To address these limitations, NQA introduces two algorithmic innovations. First, for policy learning, Q-Adjoint Anchoring applies Adjoint Matching to propagate critic gradients along straight flow trajectories while eliminating multi-step forward SDE integration. Second, for value learning, Noise-conditioned Q-Chunking estimates optimistic values within the return distribution while mitigating bias accumulation and maintaining a short policy execution horizon. In robotic locomotion and manipulation tasks, NQA achieves both high computational efficiency and strong task performance. To the best of our knowledge, NQA is the first method to achieve an average success rate above 90% on one of the most challenging tasks in OGBench, humanoidmaze-giant-navigate. Code: https://github.com/brianlsy98/NQA.",
-      "summary_ko": "로보틱스·의사결정 AI 분야에 속하며 핵심 연구 주제는 로보틱스·조작입니다. 생성 품질과 제어 가능성, 학습·추론 효율을 개선하는 방법을 다룹니다.",
-      "motivation_ko": "시뮬레이션과 실제 환경의 차이, 장기 행동 계획의 오차 때문에 로봇 정책을 현실에 안정적으로 적용하기 어렵습니다.",
-      "contribution_ko": "새 모델·학습법 또는 프레임워크를 제안하고 기존 접근법과의 실험 비교를 통해 효과를 검증합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
-      "url": "https://arxiv.org/abs/2612.35966v1",
-      "published_at": "2026-12-21T22:45:54+00:00",
-      "date_label": "2026.12.21",
-      "authors": [
-        "Sungyoung Lee",
-        "Dongsu Lee",
-        "Dongjun Kim",
-        "Keshav K. Pingali"
-      ],
-      "keywords": [
-        "Embodied & Decision AI",
-        "Robotics & Manipulation",
-        "robot",
-        "robotic"
-      ],
-      "primary_topic": "Embodied & Decision AI",
-      "secondary_topic": "Robotics & Manipulation",
-      "primary_topic_ko": "로보틱스·의사결정 AI",
-      "secondary_topic_ko": "로보틱스·조작",
-      "classification_confidence": 0.74,
-      "matched_terms": [
-        "robot",
-        "robotic",
-        "manipulation"
-      ],
-      "importance_score": 74,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.35965",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Scaling by Structure: The Champion Solution to the 2026 BEHAVIOR Challenge",
-      "summary": "What forms can scaling take in embodied intelligence? Modern discussions of scaling have largely centered on increasing training data, neural network size, and computation. Yet an earlier tradition in symbolic AI pursued a complementary route: expanding the knowledge, rules, and procedures available to an intelligent system. These perspectives emphasize different forms of growth: model training on one side, and explicit, executable structure on the other. As multimodal large language models become increasingly capable of writing and revising code, code-as-policy offers a bridge between these traditions. This raises a central question: can embodied intelligence scale through the construction and refinement of symbolic and programmatic structure? Our BEHAVIOR-1K solution adopts hierarchical physical recursive self-improvement (HiPhys-RSI) to explore this direction. With the VLM backbone frozen, an agent builds robotic pipelines using classical perception, planning, and control methods, then diagnoses failures and revises its code using execution feedback and videos. Knowledge accumulates as reusable procedures, tools, constraints, and conditional behaviors. Inference-time routing selects among these pipelines and VLA policies. We compare this system with multiple vision-language-action models trained end to end, examining task performance, generalization, and feedback-driven refinement. We also use pipeline-generated trajectories to fine-tune VLAs, exploring if executable program refinement can support learned policy improvement.",
-      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 멀티모달 파운데이션 모델입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "텍스트·이미지·음성 간 표현을 정확히 정렬하고 서로 다른 입력을 근거 있게 결합하는 일이 여전히 어렵습니다.",
-      "contribution_ko": "여러 구성 요소를 연결한 시스템 또는 파이프라인을 구현해 실제 사용과 반복 실험이 가능한 형태로 제시합니다. 특히 새로운 데이터와 환경으로의 일반화 성능을 검증하는 데 초점을 둡니다.",
-      "url": "https://arxiv.org/abs/2612.35965v1",
-      "published_at": "2026-12-21T22:45:30+00:00",
-      "date_label": "2026.12.21",
-      "authors": [
-        "Huawei Noah EAI Team"
-      ],
-      "keywords": [
-        "Foundation Models",
-        "Multimodal Foundation Models",
-        "multimodal",
-        "vision-language"
-      ],
-      "primary_topic": "Foundation Models",
-      "secondary_topic": "Multimodal Foundation Models",
-      "primary_topic_ko": "파운데이션 모델",
-      "secondary_topic_ko": "멀티모달 파운데이션 모델",
-      "classification_confidence": 0.74,
-      "matched_terms": [
-        "multimodal",
-        "vision-language",
-        "vlm"
-      ],
-      "importance_score": 70,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.35964",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "From Skill Representations to Coaching Decisions: A Skill-Conditioned Policy for Real-Time Instruction",
-      "summary": "Pretrained representations of people can support personalization by encoding stable individual characteristics. When an agent uses such a representation to act, its errors can affect the person it represents. We ask which decisions a pretrained human representation influences, whether those effects align with human behavior, and how mismatches affect interaction. In real-time verbal coaching for high-performance driving, we train a hierarchical policy conditioned on a skill embedding learned independently of coaching data and frozen during policy training. In participant-held-out evaluation, skill conditioning yielded little improvement in moment-level instruction-onset discrimination, but reduced participant-level coaching-rate error by 46% and improved instruction-category prediction over both a no-skill ablation and a scalar lap-time baseline. Swapping skill embeddings across drivers while holding driving context fixed changed coaching frequency and three of six instruction categories. Other categories showed skill-related patterns in held-out predictions but were unaffected by the swaps. In a 36-participant within-subject study, matched skill conditioning yielded greater above-chance compliance, greater end-of-block lap-time improvement, and better perceived skill calibration than deliberately mismatched conditioning. Compared with no skill conditioning, matched conditioning most clearly improved perceived calibration, with no statistically significant gains in compliance or lap-time improvement. These findings motivate evaluating human representations by the decisions they influence and the effects of representational errors on the people who experience those decisions.",
-      "summary_ko": "AI 시스템·평가 분야에 속하며 핵심 연구 주제는 평가·벤치마크입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "기존 지표가 실제 사용 능력과 실패 유형을 충분히 반영하지 못해 모델 간 공정한 비교가 어렵습니다.",
-      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 핵심 검증 대상은 평가·벤치마크의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.35964v1",
-      "published_at": "2026-12-21T22:45:27+00:00",
-      "date_label": "2026.12.21",
-      "authors": [
-        "Mariah L. Schrum",
-        "Deepak Edakkattil Gopinath",
-        "Zixuan Lao",
-        "Srijan Srivatsa",
-        "Guy Rosman",
-        "Tiffany L. Chen"
-      ],
-      "keywords": [
-        "AI Systems & Evaluation",
-        "Evaluation & Benchmarks",
-        "evaluation"
-      ],
-      "primary_topic": "AI Systems & Evaluation",
-      "secondary_topic": "Evaluation & Benchmarks",
-      "primary_topic_ko": "AI 시스템·평가",
-      "secondary_topic_ko": "평가·벤치마크",
-      "classification_confidence": 0.58,
-      "matched_terms": [
-        "evaluation"
-      ],
-      "importance_score": 77,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.35960",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "StatefulSplats: From Pixels to Pose for 3D Gaussian Splatting Change Detection",
-      "summary": "3D change detection is traditionally presented as a binary masking problem where a set of \"pre-change\" images is compared to a set of \"post-change\" images in order to visually detect 2D object-level discrepancies across a changed 3D scene. Given recent step changes in vision foundation models, agentic reasoning, and 3D Gaussian Splatting capabilities, we propose an extension of traditional change detection methods to also estimate a changed object's 4D rigid-body pose from significantly improved 2D object masks. Our method achieves SOTA across multiple change detection datasets, while also estimating multi-object 4D pose-estimation results without depth sensors, in order to deliver object-level edits that are competitive with the post-change ground truth reconstruction. Finally, we perform a proof-of-concept robot demonstration to move objects from one pose to another. Our method presents a paradigm shift for change detection to agentic, object-aware methods, improving its accuracy while also demonstrating its potential within the broader domain of dynamic scene reconstruction and understanding.",
-      "summary_ko": "비전·생성 미디어 분야에 속하며 핵심 연구 주제는 3D·공간 지능입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "제한된 관측만으로 3차원 구조와 공간 관계를 복원할 때 기하학적 오류와 일반화 문제가 발생합니다.",
-      "contribution_ko": "새 데이터셋 또는 데이터 구성 절차를 제시해 학습과 평가에 사용할 수 있는 재현 가능한 기반을 넓힙니다. 핵심 검증 대상은 3D·공간 지능의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.35960v1",
-      "published_at": "2026-12-21T22:43:09+00:00",
-      "date_label": "2026.12.21",
-      "authors": [
-        "Matthew Strong",
-        "James Brown",
-        "John Paul Francis"
-      ],
-      "keywords": [
-        "Vision & Generative Media",
-        "3D & Spatial",
-        "gaussian splatting"
-      ],
-      "primary_topic": "Vision & Generative Media",
-      "secondary_topic": "3D & Spatial",
-      "primary_topic_ko": "비전·생성 미디어",
-      "secondary_topic_ko": "3D·공간 지능",
-      "classification_confidence": 0.74,
-      "matched_terms": [
-        "gaussian splatting"
-      ],
-      "importance_score": 58,
-      "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
-    },
-    {
-      "external_id": "arxiv:2612.35957",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "When Power Is the Limit: Power-Aware Planning for LLM Training and Serving on AMD Instinct GPUs",
-      "summary": "Data centers often hold GPUs below their rated power to stay within rack and site power limits. Under such a cap, the firmware lowers the GPU's clocks and workloads slow down. A serving stack tuned at full power can then miss its latency targets, and capacity plans made at full power no longer hold. The out-of-the-box deployments under a power budget are a uniform cap on every GPU or fewer GPUs at full power. This paper presents a power model that predicts the speed and energy use of an LLM training or serving workload under a power cap. Its inputs are datasheet specifications and live telemetry. A capacity planner built on the model takes a site's power budget and decides how many GPUs to deploy, in which configuration and at which cap. For training, we measured its plans on a host of AMD Instinct MI355X GPUs at 40-70% of rated power. They ran 1.21-1.46x as fast as fewer GPUs at full power and, at 40%, 1.09-1.14x as fast as the uniform cap. For serving, the planner also splits the GPUs between prompt processing and token generation and caps each group separately. On an eight-GPU MI325X host at 40-70% of rated power, the uniform cap missed a latency target in four of six cases. The plans, chosen before the capped runs, met the latency targets within the power budget in all six. In five of them, they served 1.07-1.76x as many tokens per second as the better out-of-the-box deployment. Across 396 projected cases with 64 GPUs, the median gain is 1.18x, and 1.46x at 40% of rated power. A kernel-generation agent uses the same model to decide whether a kernel should be optimized for speed or energy. On MI355X, the energy-aware objective made a token-generation kernel 1.17x faster than the library and cut its energy per call by 22%.",
-      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 에이전트의 계획, 도구 선택과 실행 과정의 정확성·안정성을 살펴봅니다.",
-      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다. 실제 환경으로 옮겼을 때 발생하는 성능 저하를 줄이는 것이 핵심 동기입니다.",
-      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
-      "url": "https://arxiv.org/abs/2612.35957v1",
-      "published_at": "2026-12-21T22:36:01+00:00",
-      "date_label": "2026.12.21",
-      "authors": [
-        "Anshu Raina",
-        "Rajesh Poornachandran",
-        "Yanyuan Qin",
-        "Kailash Gogineni",
-        "Ravi Gupta",
-        "Shiksha Patel",
-        "Peyman Razaghi",
-        "Lorri Rao",
-        "Yao Fu",
-        "Meena Arunachalam",
-        "Zhenyu Gu",
-        "Emad Barsoum"
-      ],
-      "keywords": [
-        "Foundation Models",
-        "Language Models",
-        "llm"
-      ],
-      "primary_topic": "Foundation Models",
-      "secondary_topic": "Language Models",
-      "primary_topic_ko": "파운데이션 모델",
-      "secondary_topic_ko": "언어 모델",
-      "classification_confidence": 0.74,
-      "matched_terms": [
-        "llm"
-      ],
-      "importance_score": 92,
-      "importance_label": "핵심",
-      "importance_reason": "급상승 주제 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.35952",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Geometric Deep Learning for Molecular Modelling and Design",
-      "summary": "Molecules are the foundations of biological life and physical materials. Computational modelling of molecular behaviour remains a grand challenge as molecules span a spectrum of complexity: from periodic crystals to non-periodic biomolecules; from small drug-like molecules to massive proteins; and from data-rich to data-scarce domains. Despite this diversity, all molecular systems share fundamental building blocks: atoms and their interactions in 3D space governed by physical laws. This thesis develops Geometric Deep Learning models that leverage these shared principles to advance molecular modelling. The first part establishes unified foundations for molecular representation learning and generative modelling. I introduce the Geometric Weisfeiler-Leman Test (GWL), a mathematical framework that characterizes the expressive power of invariant and equivariant Graph Neural Networks, and offers mechanistic insights into how they distinguish 3D molecular structures. Building on these insights, I introduce the All-atom Diffusion Transformer (ADiT), a unified generative architecture that models both periodic crystals and non-periodic molecules. ADiT shows that joint training across diverse datasets enables scaling capabilities analogous to large language models, achieving state-of-the-art performance across molecular generation benchmarks. The second part introduces gRNAde, a structure-conditioned RNA language model for inverse design that addresses the limited data and inherent flexibility of RNA molecules. Validated through wet lab experiments, gRNAde outperforms physics-based methods and achieves human expert-level accuracy in pseudoknotted RNA design while remaining fully automated and scalable. Most notably, gRNAde generates functional RNA enzymes that are evolutionarily distant from known sequences, opening new avenues for designing RNA structures with programmable functions.",
-      "summary_ko": "학습 방법·이론 분야에 속하며 핵심 연구 주제는 일반 머신러닝입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "새로운 데이터 분포에서도 성능이 유지되고 학습 결과를 재현할 수 있는 일반화가 핵심 과제입니다. 특히 제한된 데이터에서도 성능을 유지하는 것이 중요한 동기입니다.",
-      "contribution_ko": "새 데이터셋 또는 데이터 구성 절차를 제시해 학습과 평가에 사용할 수 있는 재현 가능한 기반을 넓힙니다. 핵심 검증 대상은 일반 머신러닝의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.35952v1",
-      "published_at": "2026-12-21T22:32:58+00:00",
-      "date_label": "2026.12.21",
-      "authors": [
-        "Chaitanya K. Joshi"
-      ],
-      "keywords": [
-        "Learning & Theory",
-        "General Machine Learning",
-        "deep learning",
-        "neural network"
-      ],
-      "primary_topic": "Learning & Theory",
-      "secondary_topic": "General Machine Learning",
-      "primary_topic_ko": "학습 방법·이론",
-      "secondary_topic_ko": "일반 머신러닝",
-      "classification_confidence": 0.792,
-      "matched_terms": [
-        "deep learning",
-        "neural network"
-      ],
-      "importance_score": 80,
-      "importance_label": "핵심",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.35951",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Benchmarking Data-Driven Models for Feedback Control of a Soft Fabric-Based Pneumatic Elbow Actuator",
-      "summary": "Soft pneumatic actuators are promising for wearable assistive devices, but their nonlinear dynamics and hysteresis make model-based control challenging. Data-driven models offer a practical alternative to analytical models, yet their predictive accuracy alone does not indicate how well they support feedback control. This work compares autoregressive models with exogenous input (ARX) and Koopman operator-based models within linear quadratic integral (LQI) and model predictive integral (MPCI) controllers, against a proportional-integral-derivative (PID) baseline. All controllers were tuned to a common closed-loop specification and evaluated in setpoint regulation, disturbance rejection, and step tracking experiments on an infant-scale elbow test rig with six fabric-based pneumatic actuators. At matched rise time and overshoot, the model-based controllers required up to $25\\%$ lower root-mean-square (RMS) pressure than PID during setpoint regulation and $7-15\\%$ lower during step tracking, consistent with their effort-penalizing costs. However, PID reached and held the target ($\\pm1.5^\\circ$) in the most tracking steps ($52.8\\%$ over $32.8-41.1\\%$), and no model-based controller recovered from disturbances faster than PID, with MPCI settling roughly three to four times more slowly. Although the ARX model predicted more accurately than the Koopman model over seven steps, neither model performed best across tests; their relative performance depended on the control formulation.",
-      "summary_ko": "AI 시스템·평가 분야에 속하며 핵심 연구 주제는 평가·벤치마크입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "기존 지표가 실제 사용 능력과 실패 유형을 충분히 반영하지 못해 모델 간 공정한 비교가 어렵습니다.",
-      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 핵심 검증 대상은 평가·벤치마크의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.35951v1",
-      "published_at": "2026-12-21T22:31:31+00:00",
-      "date_label": "2026.12.21",
-      "authors": [
-        "Mehrnoosh Ayazi",
-        "Konstantinos Karydis"
-      ],
-      "keywords": [
-        "AI Systems & Evaluation",
-        "Evaluation & Benchmarks",
-        "benchmark"
-      ],
-      "primary_topic": "AI Systems & Evaluation",
-      "secondary_topic": "Evaluation & Benchmarks",
-      "primary_topic_ko": "AI 시스템·평가",
-      "secondary_topic_ko": "평가·벤치마크",
-      "classification_confidence": 0.74,
-      "matched_terms": [
-        "benchmark"
-      ],
-      "importance_score": 78,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.35949",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "MusicMorpher: Music Morphing via Style Tokens",
-      "summary": "Continuous-strength instruction editing lets users specify what to change and by how much. Such methods provide this control for images, but remain underdeveloped for music because they require source-target examples or morph paths for supervision, which are hard to obtain. Image-based Kontinuous Kontext derives such trajectories from FreeMorph outputs, but requires post-filtering since interpolating zero-noise latents is non-smooth. We find image-based methods transfer poorly to music: they act like a volume slider and ignore musical traits like tempo and beat alignment. We therefore identify music morphing, not editor fine-tuning, as the upstream bottleneck. We introduce MusicMorpher, a music morphing method that generates instruction-conditioned morph paths between a source and target. We do so by learning a per-song style token, applying it via modulation rather than attention, and interpolating it continuously. At inference, we tempo- and beat-align songs before style-token computation to prevent rhythmic discontinuities. We compare MusicMorpher against SDEdit, RF-Inversion, FreeMorph, FlowMorph and MorphFader on morph quality and smoothness, introducing trajectory-level measures absent from prior single-sample metrics. Results show our method produces higher-quality, smoother morphs, and, without supervised instruct-edit training, extends to continuous-strength semantic edits reaching quality-alignment trade-offs beyond baseline sweeps; our analyses explain prior methods' inconsistent results. Examples at https://music-morpher.github.io/",
-      "summary_ko": "신뢰할 수 있는 AI 분야에 속하며 핵심 연구 주제는 안전·정렬입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "모델의 의도하지 않은 행동과 우회 공격을 줄이면서 유용성을 유지할 수 있는 검증 방법이 필요합니다.",
-      "contribution_ko": "새 모델·학습법 또는 프레임워크를 제안하고 기존 접근법과의 실험 비교를 통해 효과를 검증합니다. 특히 안전성·강건성·신뢰성 측면의 실패를 줄이는 데 기여합니다.",
-      "url": "https://arxiv.org/abs/2612.35949v1",
-      "published_at": "2026-12-21T22:30:17+00:00",
-      "date_label": "2026.12.21",
-      "authors": [
-        "Jay Mahajan",
-        "Dongjun Kim",
-        "Ge Zhu",
-        "Juan-Pablo Caceres",
-        "Alex Schwing",
-        "Nicholas J. Bryan"
-      ],
-      "keywords": [
-        "Trustworthy AI",
-        "Safety & Alignment",
-        "alignment"
-      ],
-      "primary_topic": "Trustworthy AI",
-      "secondary_topic": "Safety & Alignment",
-      "primary_topic_ko": "신뢰할 수 있는 AI",
-      "secondary_topic_ko": "안전·정렬",
-      "classification_confidence": 0.58,
-      "matched_terms": [
-        "alignment"
-      ],
-      "importance_score": 57,
-      "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
-    },
-    {
-      "external_id": "arxiv:2612.35944",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Design and Control of an Open-Source Biped under Intrinsic Structural Compliance",
-      "summary": "This paper presents the design, development, and control of an open-source bipedal robot for research. Built with low-cost fabrication and 3D-printed components, our robot has more compliant legs than comparable robots. We hypothesize that a single linear hip-spring model captures this compliance across three walking controllers, though model-based and learned approaches differ sharply in their sensitivity to model mismatch. As a baseline, a capture point controller corrects for leg deflection with a static deformation compensator. Two reinforcement learning (RL) policies, learned with Proximal Policy Optimization (PPO) and the Analytic Policy Gradient (APG), use domain randomization over the spring stiffness. In held-out simulations, RL policies learned on the compliant model walk over a wider range of stiffness and withstand stronger pushes than the capture point controller, whose compensator requires stiffness-specific tuning, while trading off delay tolerance relative to rigid-model policies under fixed-latency learning. On hardware, compensating with the spring model reduces kinematic stance-foot position error, and the capture point controller walks more steadily with compensation than without. Matched hardware tests across all three controllers are planned for the full paper.",
-      "summary_ko": "로보틱스·의사결정 AI 분야에 속하며 핵심 연구 주제는 강화학습입니다. 환경을 인식하고 행동을 계획·제어하는 로봇 지능의 성능을 다룹니다.",
-      "motivation_ko": "희소하거나 잘못 설계된 보상 아래에서 표본 효율과 정책 안정성을 동시에 얻기 어렵습니다.",
-      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
-      "url": "https://arxiv.org/abs/2612.35944v1",
-      "published_at": "2026-12-21T22:23:23+00:00",
-      "date_label": "2026.12.21",
-      "authors": [
-        "Elena Sorina Lupu",
-        "Patrick Spieler",
-        "Leo Zhang",
-        "Adrian B. Ghansah",
-        "Xichen Shi",
-        "Soon-Jo Chung"
-      ],
-      "keywords": [
-        "Embodied & Decision AI",
-        "Reinforcement Learning",
-        "reinforcement learning",
-        "policy optimization"
-      ],
-      "primary_topic": "Embodied & Decision AI",
-      "secondary_topic": "Reinforcement Learning",
-      "primary_topic_ko": "로보틱스·의사결정 AI",
-      "secondary_topic_ko": "강화학습",
-      "classification_confidence": 0.674,
-      "matched_terms": [
-        "reinforcement learning",
-        "policy optimization"
-      ],
-      "importance_score": 69,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.35943",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "GhostMatch: Validation-Free Online Batch Selection for LLM Training via Submodular Gradient Matching",
-      "summary": "Online batch selection reduces LLM training cost by replacing a candidate batch with a smaller informative subset. Existing selection methods often rely on held-out validation data, while their objectives may lack approximation guarantees. We introduce GhostMatch, a validation-free method that selects a weighted subset to preserve the gradient geometry of the current candidate batch. Casting this problem as facility location in gradient space yields a monotone submodular objective, so greedy selection achieves the classical $(1-1/e)$ approximation guarantee. We also provide a nonconvex convergence analysis that directly relates the optimization error from subset selection to its gradient representation error. We use ghost inner products to compute the exact pairwise gradient geometry needed for facility-location selection without materializing per-example gradients. Across four LLM fine-tuning configurations from 1.1B to 8B parameters, GhostMatch remains competitive with validation-guided methods while using no held-out data and training on only half of each candidate batch, including outperforming the validation-guided OPUS baseline on Mistral-7B (0.609 vs. 0.572 F1). A controlled ablation further shows that exact gradient geometry consistently outperforms an approximate alternative. Code and experimental artifacts are available at https://github.com/rvafaee/GhostMatch.",
-      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 환경을 인식하고 행동을 계획·제어하는 로봇 지능의 성능을 다룹니다.",
-      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다.",
-      "contribution_ko": "새 모델·학습법 또는 프레임워크를 제안하고 기존 접근법과의 실험 비교를 통해 효과를 검증합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
-      "url": "https://arxiv.org/abs/2612.35943v1",
-      "published_at": "2026-12-21T22:21:29+00:00",
-      "date_label": "2026.12.21",
-      "authors": [
-        "Reza Vafaee",
-        "Usman A. Khan"
-      ],
-      "keywords": [
-        "Foundation Models",
-        "Language Models",
-        "llm"
-      ],
-      "primary_topic": "Foundation Models",
-      "secondary_topic": "Language Models",
-      "primary_topic_ko": "파운데이션 모델",
-      "secondary_topic_ko": "언어 모델",
-      "classification_confidence": 0.74,
-      "matched_terms": [
-        "llm"
-      ],
-      "importance_score": 92,
-      "importance_label": "핵심",
-      "importance_reason": "급상승 주제 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.35942",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Quiet Multi-Agent Systems via Predictive World Modeling and Selective Communications",
-      "summary": "For a multi-agent system to achieve global objectives, agents must coordinate their actions amongst themselves. Existing methods often use extensive inter-agent communication to achieve this or rely on accurate knowledge of the global system state. However, communication can often be expensive or even carry risk. Therefore, we aim to achieve decentralized multi-agent/multi-robot cooperation in a partially observable environment using only limited communications when needed. To this end, we design a predictive world model which is capable of uncertainty quantification, and we use this model to effectively communicate and reach objectives. We call this predictive, minimally-communicative system a Quiet Multi-Agent System (QMAS).",
-      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 에이전트·도구 사용입니다. 에이전트의 계획, 도구 선택과 실행 과정의 정확성·안정성을 살펴봅니다.",
-      "motivation_ko": "에이전트가 계획을 세우고 외부 도구를 호출하는 과정에서 선택 오류가 연쇄적으로 커지고 장기 작업의 안정성이 떨어질 수 있습니다.",
-      "contribution_ko": "여러 구성 요소를 연결한 시스템 또는 파이프라인을 구현해 실제 사용과 반복 실험이 가능한 형태로 제시합니다. 핵심 검증 대상은 에이전트·도구 사용의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.35942v1",
-      "published_at": "2026-12-21T22:20:33+00:00",
-      "date_label": "2026.12.21",
-      "authors": [
-        "Anthony Goeckner",
-        "Justin Yao Liu",
-        "Zhian Ruan",
-        "Alessandro Pinto",
-        "Qi Zhu"
-      ],
-      "keywords": [
-        "Foundation Models",
-        "Agents & Tool Use",
-        "multi-agent"
-      ],
-      "primary_topic": "Foundation Models",
-      "secondary_topic": "Agents & Tool Use",
-      "primary_topic_ko": "파운데이션 모델",
-      "secondary_topic_ko": "에이전트·도구 사용",
-      "classification_confidence": 0.74,
-      "matched_terms": [
-        "multi-agent"
-      ],
-      "importance_score": 74,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.35937",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Detecting Social Bots Without Labeled Bot Accounts: Platform-Neutral, Language-Informed Behavioral Supervision",
-      "summary": "Social bots have been used to spread misinformation and manipulate online discussion, and bots powered by large language models (LLMs) post human-like content that static classifiers can fail to detect. A dynamic, platform-neutral bot detection method, OMNI-A, is developed that integrates transformer-based language modeling with behavioral feature engineering to detect machine-generated text and social bots without relying on externally labeled bot account datasets. A three-part ensemble comprised of logistic regression, a multilayer perceptron (MLP) on TF-IDF, and an MLP on semantic sentence embeddings from a transformer model, trained on the Human-ChatGPT Comparison Corpus (HC3), scores each comment posted by an account. A two-sided threshold converts the share of flagged comments into a derived account label, and the derived labels alone train a platform-specific random forest over behavioral features such as vocabulary diversity, repetition and readability. On held-out accounts with external labels, OMNI-A attains an AUC-ROC of 0.963 on Reddit and 0.997 on Twitter (fox8-23), where OMNI-A calls 97.7% of 1,808 accounts correctly. OMNI-A is shown to be modular and platform-neutral on the two platforms: the text ensemble is applied to Twitter without retraining, the two limits of the threshold are recalibrated through iterated harvests against the labels of the Twitter dataset, and the forest is refitted on the fields of the new platform.",
-      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 학습·평가용 데이터의 구성과 품질, 활용 방법을 핵심적으로 살펴봅니다.",
-      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다.",
-      "contribution_ko": "새 데이터셋 또는 데이터 구성 절차를 제시해 학습과 평가에 사용할 수 있는 재현 가능한 기반을 넓힙니다. 핵심 검증 대상은 언어 모델의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.35937v1",
-      "published_at": "2026-12-21T22:17:37+00:00",
-      "date_label": "2026.12.21",
-      "authors": [
-        "Keith Dinga"
-      ],
-      "keywords": [
-        "Foundation Models",
-        "Language Models",
-        "language model",
-        "large language model"
-      ],
-      "primary_topic": "Foundation Models",
-      "secondary_topic": "Language Models",
-      "primary_topic_ko": "파운데이션 모델",
-      "secondary_topic_ko": "언어 모델",
-      "classification_confidence": 0.674,
-      "matched_terms": [
-        "language model",
-        "large language model"
-      ],
-      "importance_score": 92,
-      "importance_label": "핵심",
-      "importance_reason": "급상승 주제 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.35933",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Duet: Harmonizing Compute and Memory Demands for LLM Decoding",
-      "summary": "The autoregressive decoding phase dominates the cost of serving large language models, and production systems execute it under continuous batching and prefill-decoding disaggregation. In this setting, the operators of a transformer block respond to batching in opposite ways. The shared-weight fully connected (FC) layers share weights across requests and become compute-bound as the batch grows, while the private-KV attention operators stream a KV cache that is private to each request and remain memory-bound regardless of batch size. Executed sequentially, each class leaves idle exactly the resource the other needs. Current designs answer this by assigning the two classes to separate specialized devices, but resources cannot be shared across devices, so each must be provisioned for the peak demand of its own class. We present Duet, a hardware-software co-design that serves both classes on a single array. Duet introduces a fissionable systolic array, whose row-wise fission lines partition the array into fragments matched to the batched GEMMs of the FC layers and the per-request GEMVs of the attention operators; an inner-block pipeline, which decomposes a transformer block into four stages so that the two classes of different micro-batches overlap on one core; and a co-design exploration that searches the fission-line placement jointly with the schedule, attaining near-flexible performance with roughly one fifth of the lines. The execution time of a block thus shifts from the sum of the two stages toward their maximum, a gain drawn entirely from the compute and bandwidth bubbles that sequential execution leaves behind. Across four LLMs, Duet achieves average speedups of 13.29x over a systolic array and 1.73x over SAGAR, while reducing energy by 70.25% and 25.99% respectively. On a production serving trace, it further lowers the mean per-token latency by 12.5x over SAGAR.",
-      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 새로운 방법과 실험 결과, 실제 활용 가능성을 중심으로 핵심 내용을 살펴봅니다.",
-      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다.",
-      "contribution_ko": "이론적 분석과 검증 가능한 조건을 제시해 방법이 작동하는 범위와 한계를 설명합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
-      "url": "https://arxiv.org/abs/2612.35933v1",
-      "published_at": "2026-12-21T22:13:16+00:00",
-      "date_label": "2026.12.21",
-      "authors": [
-        "Cong Guo",
-        "Xuanzeng Song",
-        "Bowen Duan",
-        "Haoxuan Shan",
-        "Chiyue Wei",
-        "Yuzhe Fu",
-        "Adnan Aziz",
-        "Hai Li",
-        "Yiran Chen"
-      ],
-      "keywords": [
-        "Foundation Models",
-        "Language Models",
-        "language model",
-        "large language model"
-      ],
-      "primary_topic": "Foundation Models",
-      "secondary_topic": "Language Models",
-      "primary_topic_ko": "파운데이션 모델",
-      "secondary_topic_ko": "언어 모델",
-      "classification_confidence": 0.834,
-      "matched_terms": [
-        "language model",
-        "large language model",
-        "llm"
-      ],
-      "importance_score": 93,
-      "importance_label": "핵심",
-      "importance_reason": "급상승 주제 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.35931",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "PriorAdapt: A Design Space for Reliability-Aware Prior Conditioning in Medical Image Segmentation",
-      "summary": "Patient-specific mask priors are increasingly available in adaptive medical segmentation, but their deployment-time reliability is non-stationary: a prior may be accurate for one case and stale, misregistered, or absent for the next. This exposes a safety-floor problem (prior conditioning can push accuracy below an image-only baseline when the prior is unreliable) that clean-prior evaluation does not reveal. We recast prior conditioning as a design problem and study PriorAdapt, a three-axis design space (entry point, gating granularity, and prior-pathway fallback/initialization) instantiated by three members: input-channel concatenation (PriorAdapt-CC), bottleneck dual-encoder fusion with a presence switch (PriorAdapt-BDE), and dense reliability-gated decoder fusion (PriorAdapt-DRG). Under a matched training budget across three adaptive-radiotherapy benchmarks, the best member depends on the prior's failure mode. Simple input fusion attains the best clean-prior Dice, most clearly on prior-rich benchmarks where the image-only baseline leaves headroom, yet falls below the image-only floor on 11 of 15 corruption cells (4 by more than one patient-level standard error), whereas the presence-aware members BDE and DRG show no meaningful floor violations. A cheap presence switch (BDE) is therefore the practical default, while per-voxel reliability gating (DRG) may be worth its added cost only when the prior is present yet locally wrong, where it matches rather than significantly beats the cheaper switch. Code: https://github.com/ChengyinLee/PriorAdapt",
-      "summary_ko": "비전·생성 미디어 분야에 속하며 핵심 연구 주제는 인지·인식입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "실제 환경의 가림·노이즈·분포 변화에서도 객체와 장면을 안정적으로 인식해야 합니다. 실제 환경으로 옮겼을 때 발생하는 성능 저하를 줄이는 것이 핵심 동기입니다.",
-      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 특히 안전성·강건성·신뢰성 측면의 실패를 줄이는 데 기여합니다.",
-      "url": "https://arxiv.org/abs/2612.35931v1",
-      "published_at": "2026-12-21T22:10:55+00:00",
-      "date_label": "2026.12.21",
-      "authors": [
-        "Chengyin Li",
-        "Qisheng He",
-        "Doris N. Rusu",
-        "Rafi Ibn Sultan",
-        "Anna Lavrova",
-        "Anthony Doemer",
-        "Eric A. Mellon",
-        "Dongxiao Zhu",
-        "Kundan S. Thind"
-      ],
-      "keywords": [
-        "Vision & Generative Media",
-        "Perception & Recognition",
-        "image segmentation"
-      ],
-      "primary_topic": "Vision & Generative Media",
-      "secondary_topic": "Perception & Recognition",
-      "primary_topic_ko": "비전·생성 미디어",
-      "secondary_topic_ko": "인지·인식",
-      "classification_confidence": 0.74,
-      "matched_terms": [
-        "image segmentation"
-      ],
-      "importance_score": 58,
-      "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
-    },
-    {
-      "external_id": "arxiv:2612.35926",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Affordable Symmetries for Ultrafast Jet Tagging",
-      "summary": "State-of-the-art jet taggers embed symmetry invariances into their architectures. We measure the impact of problem-relevant symmetries for the jet tagging task. Thus, five jet tagger models are forced to learn symmetry invariances through data augmentation or a symmetry-consistency loss. We find that the choice of input features matters more than learning a symmetry and that the only productive symmetries to consider are rotations about the beam axis and Lorentz boosts along it. We design a model that has these symmetries embedded into its architecture, called lifted vector neurons. This architecture is synthesised on a field-programmable gate array and satisfies trigger conditions: sub-100 ns inference and minimal resources. The lifted vector neurons model is the first ultrafast symmetry-embedded jet tagger.",
-      "summary_ko": "학습 방법·이론 분야에 속하며 핵심 연구 주제는 일반 머신러닝입니다. 학습·추론 비용을 낮추면서 성능을 유지하거나 높이는 방법을 제안합니다.",
-      "motivation_ko": "새로운 데이터 분포에서도 성능이 유지되고 학습 결과를 재현할 수 있는 일반화가 핵심 과제입니다.",
-      "contribution_ko": "새 모델·학습법 또는 프레임워크를 제안하고 기존 접근법과의 실험 비교를 통해 효과를 검증합니다. 핵심 검증 대상은 일반 머신러닝의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.35926v1",
-      "published_at": "2026-12-21T22:05:15+00:00",
-      "date_label": "2026.12.21",
-      "authors": [
-        "Patrick Odagiu",
-        "Amish Gogia",
-        "Karina-Sanziana Stelea",
-        "Matthias Bonvin",
-        "Maximilian Herde",
-        "Siddhartha Mishra",
-        "Thea K. Aarrestad"
-      ],
-      "keywords": [
-        "Learning & Theory",
-        "General Machine Learning",
-        "cs.LG"
-      ],
-      "primary_topic": "Learning & Theory",
-      "secondary_topic": "General Machine Learning",
-      "primary_topic_ko": "학습 방법·이론",
-      "secondary_topic_ko": "일반 머신러닝",
-      "classification_confidence": 0.38,
-      "matched_terms": [
-        "cs.LG"
-      ],
-      "importance_score": 76,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.35924",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Asterism: 3D Parallel Sparse Attention for Large-Scale Graph Transformers",
-      "summary": "Graph transformers (GTs) have emerged as a promising graph neural network approach to learn from graph data. GTs allow nodes to attend directly to other nodes, and have improved the state of the art in various areas of science from weather forecasting to molecular and materials modeling. However, full-graph GT training on graphs with millions of nodes exceeds the memory capacity and practical runtime limits of a single GPU. Existing distributed GT systems rely on suboptimal parallel strategies and kernels, and they fail to scale to large GPU counts. We present Asterism, a new library for training GTs, which tackles these challenges and scales to graphs with billions of edges and millions of nodes, on over a thousand GPUs. We employ a custom 3D hybrid parallel approach in Asterism to parallelize training. To improve computational efficiency, we develop fused graph attention kernels for graphs that are highly sparse and have highly uneven node degrees. Furthermore, we introduce a performance model to predict the best strategy and configuration at any scale. We evaluate Asterism on Perlmutter, where it runs up to 3.7x faster than the parallel strategies of prior work. Our strong scaling results further demonstrate its parallel efficiency.",
-      "summary_ko": "과학·산업 응용 분야에 속하며 핵심 연구 주제는 기후·지구입니다. 새로운 방법과 실험 결과, 실제 활용 가능성을 중심으로 핵심 내용을 살펴봅니다.",
-      "motivation_ko": "관측이 불완전한 시공간 데이터에서 극한 현상과 장기 변화를 안정적으로 예측해야 합니다.",
-      "contribution_ko": "여러 구성 요소를 연결한 시스템 또는 파이프라인을 구현해 실제 사용과 반복 실험이 가능한 형태로 제시합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
-      "url": "https://arxiv.org/abs/2612.35924v1",
-      "published_at": "2026-12-21T22:04:14+00:00",
-      "date_label": "2026.12.21",
-      "authors": [
-        "Cunyang Wei",
-        "Abhinav Bhatele"
-      ],
-      "keywords": [
-        "Science & Applications",
-        "Climate & Earth",
-        "weather forecasting"
-      ],
-      "primary_topic": "Science & Applications",
-      "secondary_topic": "Climate & Earth",
-      "primary_topic_ko": "과학·산업 응용",
-      "secondary_topic_ko": "기후·지구",
-      "classification_confidence": 0.58,
-      "matched_terms": [
-        "weather forecasting"
-      ],
-      "importance_score": 57,
-      "importance_label": "주목",
-      "importance_reason": "신규 논문 · 최신 자료"
-    },
-    {
-      "external_id": "arxiv:2612.35918",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Peer Check: When a Second Model Beats Self-Assessed Confidence in Binary LLM Classifiers",
-      "summary": "Confidence scores for LLM classifiers usually come from the answering model itself. We ask when an independent second model adds information that self-assessment cannot. Across seven models and six development benchmarks, the answer depends on how close the two models are in accuracy. Peer Check scores an answer by a second model's agreement with it, either averaged 50/50 with the answering model's stated confidence (no weights to fit) or added to a fitted stack of the answering model's own signals. With a peer within two accuracy points, the 50/50 average improves on stated confidence by 0.057 AUROC [0.032, 0.098] on development data; the gain shrinks by about 0.005 per point of accuracy gap, and models repeat their own answers on about 95% of items, so the gain is not a second sample. We ran three pre-registered held-out rounds, each registering the next variant after the previous result. Test 1, using the fixed 50/50 average, confirmed the peer-zone gain over stated confidence (+0.054) but contradicted the hypothesis that it beats the best self-assessment method (-0.024): a simple average is not enough against a model's strongest own signal. Test 2 therefore registered a stack with weights frozen from other datasets; it fell short of significance (+0.019, p=0.14). Test 3 registered fitting that stack on each dataset's own labelled items, and confirmed it: a close peer adds 0.033 AUROC [0.014, 0.052] to the answering model's own stack, against 0.004 for one extra call to the answering model itself, holding with only 100 labelled items (+0.034). Judging the answer brings no detectable benefit over plain agreement. A peer whose errors fall on different items catches errors self-assessment misses, provided a close peer and a small labelled sample are available.",
-      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다.",
-      "contribution_ko": "새 데이터셋 또는 데이터 구성 절차를 제시해 학습과 평가에 사용할 수 있는 재현 가능한 기반을 넓힙니다. 핵심 검증 대상은 언어 모델의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.35918v1",
-      "published_at": "2026-12-21T22:01:20+00:00",
-      "date_label": "2026.12.21",
-      "authors": [
-        "Melvin Smith Sam Bruce",
-        "Vignesh Balaji"
-      ],
-      "keywords": [
-        "Foundation Models",
-        "Language Models",
-        "llm"
-      ],
-      "primary_topic": "Foundation Models",
-      "secondary_topic": "Language Models",
-      "primary_topic_ko": "파운데이션 모델",
-      "secondary_topic_ko": "언어 모델",
-      "classification_confidence": 0.74,
-      "matched_terms": [
-        "llm"
-      ],
-      "importance_score": 92,
-      "importance_label": "핵심",
-      "importance_reason": "급상승 주제 · 신규 논문"
-    },
-    {
-      "external_id": "rss:bair-blog:b525f0f8cc38feb09e11d104",
-      "type": "news",
-      "source": "BAIR Blog",
-      "title": "Hardening Neural Networks for Space",
-      "summary": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, stored in memory, remain susceptible to degradation from a high-energy particle that can flip bits and silently change the model’s performance. We introduce Projection Healing , a runtime defense that detects this damage and repairs both the weights and activations at inference time, without keeping extra copies of the network. On commodity hardware, it gives roughly a 2× increase in survivability. This post is based on the paper A Radiation-Hardened, Fault-Aware Quantized Neural Network That Self-Heals . Where these failures show up. High-radiation settings such as particle accelerators at CERN (left), a nuclear reactor core (center), and the James Webb Space Telescope (right). Instruments and flight software in these settings are already radiation-hardened. A deployed model usually is not. Image generated with Gemini. Our problem: even a single particle can be catastrophic Typical model weights are stored on a GPU’s High Bandwidth Memory (HBM). The part that gives the HBM its “high bandwidth” comes from stacking multiple layers of DRAM dies to cram more lanes to connect the memory to the compute die. For reference, DRAM stacks on an H100 are 12 layers deep. Stacked High Bandwidth Memory. HBM reaches its bandwidth by stacking DRAM dies and connecting them with through-silicon vias. Source: Semiconductor Engineering. This is great news, until a high-energy particle strikes the silicon. Whether it’s from nuclear reactions or cosmic rays in space, these particles interact with our chips and can leave tracks of cascading charge that flips a stored bit as it dumps its kinetic energy into our equipment. Typically, modern memory includes error-correcting codes (ECC), but standard ECC is built for single-bit errors. In a stacked device, one particle can disturb cells both across a die and down through the stack. The result is an annoying cluster of corrupted cells—a multi-bit upset—which ECC struggles to correct. Left untreated, the model then runs on damaged weights, and when there is no label at inference time, performance fails silently. Our solution: Projection Healing To deal with this, we introduce Projection Healing. This gives the network a chance to detect any damage and correct it on the forward pass. The core idea rests on the manifold hypothesis: that real data, and after successful training a model’s latent representations, lie on a low-dimensional surface embedded in a higher-dimensional ambient space. The simple exploit is that random perturbations like bit flips do not live on that surface, so a small (or big!) corruption tends to push a latent vector off the manifold the network expects. Off the manifold. Clean data lives on a lower-dimensional surface. A bit flip pushes a representation into one of the many directions that are not on that surface. Designing an algorithm that is fault-tolerant to these bit flips then reduces to two questions: can we tell when a vector has left the manifold, and can we put it back? Detection First, detection isolates a syndrome , the part of the vector we will remove. Take a weight row or activation $\\mathbf{t}\\in\\mathbb{R}^{1\\times N}$ and a fixed rank-$k$ basis $B$ (we use the DCT-II basis, which can be recomputed at runtime). The first pass rebuilds $\\mathbf{t}$ in that subspace and scores each coordinate by how far it moved, normalized by the peak amplitude of the row: \\[\\mathbf{t}_{\\mathrm{rec}} = \\mathbf{t}BB^{\\mathsf{T}}, \\qquad \\mathbf{s} = \\frac{(\\mathbf{t}-\\mathbf{t}_{\\mathrm{rec}})^{2}}{\\max(|\\mathbf{t}|)^{2}+\\epsilon}. \\tag{1}\\] A vector that already lies in the subspace is unchanged by $BB^{\\mathsf{T}}$, so the syndrome $\\mathbf{s}$ in Equation (1) is zero and we leave it alone. A row is opened for repair only when that peak score is both large and concentrated in a few coordinates, \\[f = \\mathbf{1}\\!\\left(\\max(\\mathbf{s})>\\tau_{\\mathrm{flag}}\\;\\wedge\\;\\max(\\mathbf{s})>2\\,\\mathrm{mean}(\\mathbf{s})+\\epsilon\\right), \\tag{2}\\] and each coordinate then gets a blend weight from a steep logistic, gated by the row flag $f$: \\[\\alpha_i = \\sigma\\!\\left(S(s_i-T)\\right)\\,f. \\tag{3}\\] If $f=0$, Equation (3) sets every $\\alpha_i$ to zero. If the syndrome is large, $\\alpha_i$ near one marks that coordinate as damaged. Detection. Project the vector and subtract, as in Equation (1). A difference of zero means the vector is left alone. A large difference is the syndrome, and Equation (3) marks those coordinates for repair. Correction The blend weights $\\boldsymbol{\\alpha}$ from Equation (3) tell us which coordinates to repair and which to keep. That matters because a particle strike, given a particular memory layout, corrupts some entries of a weight row or activation and not others. Masking the flagged coordinates removes the spike, but a “hole” is still not the same as a point on the manifold. We fill the hole by projecting only the surviving coordinates, \\[\\mathbf{t}_{\\mathrm{clean}} = \\mathbf{t}\\odot(1-\\boldsymbol{\\alpha}), \\qquad \\mathbf{t}_{\\mathrm{rec2}} = \\mathbf{t}_{\\mathrm{clean}}BB^{\\mathsf{T}}. \\tag{4}\\] A single projection is not enough. The operator $BB^{\\mathsf{T}}$ mixes coordinates, so applying it directly to the corrupted vector both sees the fault and keeps a piece of it, smearing the error across entries that were fine. Equation (4) avoids that by building the repair from $\\mathbf{t}_{\\mathrm{clean}}$. We then write the healed row as the healthy coordinates of the original plus the inpainted values only where the gate opened: \\[\\mathbf{t}' = \\underbrace{\\mathbf{t}\\odot(1-\\boldsymbol{\\alpha})}_{\\text{healthy coordinates}} + \\underbrace{\\mathbf{t}_{\\mathrm{rec2}}\\odot\\boldsymbol{\\alpha}}_{\\text{repaired coordinates}}. \\tag{5}\\] Clean entries stay as they were. Damaged entries are replaced by values consistent with the subspace. Correction. Once damaged coordinates are flagged, only those entries are repaired, and the missing values are filled back in from the subspace. Getting the projection So far the outlined method requires us to know what projection matrix to use beforehand. In training we align the weights and activations to a computable projection basis (at inference time) of one’s choosing. We show in our work that the choice of basis isn’t important, but the choice of dimension matters more. This process of alignment in training is part of the growing paradigm of fault-aware training. What we found Putting this all together, Projection Healing gives roughly a 2× increase in survivability relative to an unprotected network on commodity hardware. The method does not replace ECC, shielding, or redundant hardware. It is a check inside the model, and it can sit alongside those defenses. There is still a lot to do. The scrub schedule, how often a repaired value is written back, and how the same idea behaves in larger models are all open. Our work highlights that fault tolerance does not have to stop at the memory controller; instead, it can be designed into the network weights themselves. Citation @article { ma2026radiationhardened , title = {A Radiation-Hardened, Fault-Aware Quantized Neural Network That Self-Heals} , author = {Peter Xiangyuan Ma and Joshua S. Bloom} , year = {2026} , eprint = {2610.27621} , archivePrefix = {arXiv} , primaryClass = {cs.LG} , url = {https://arxiv.org/abs/2610.27621} }",
-      "summary_ko": "BAIR Blog가 공개한 소식으로, 학습 방법·이론 분야의 일반 머신러닝 변화에 초점을 둡니다. 모델의 안전성, 신뢰성 및 예상하지 못한 입력에 대한 대응을 분석합니다.",
-      "motivation_ko": "새로운 데이터 분포에서도 성능이 유지되고 학습 결과를 재현할 수 있는 일반화가 핵심 과제입니다.",
-      "contribution_ko": "여러 구성 요소를 연결한 시스템 또는 파이프라인을 구현해 실제 사용과 반복 실험이 가능한 형태로 제시합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
-      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-      "published_at": "2026-12-21T21:30:00+00:00",
-      "date_label": "2026.12.21",
-      "authors": [],
-      "keywords": [
-        "Learning & Theory",
-        "General Machine Learning",
-        "deep learning",
-        "neural network"
-      ],
-      "primary_topic": "Learning & Theory",
-      "secondary_topic": "General Machine Learning",
-      "primary_topic_ko": "학습 방법·이론",
-      "secondary_topic_ko": "일반 머신러닝",
-      "classification_confidence": 0.792,
-      "matched_terms": [
-        "deep learning",
-        "neural network"
-      ],
-      "importance_score": 76,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 최신 자료"
-    },
-    {
-      "external_id": "rss:nvidia-technical-blog:dcc021ba2ea859257ad73894",
-      "type": "news",
-      "source": "NVIDIA Technical Blog",
-      "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
-      "summary": "Train Nemotron 3.5 Super VL on a browser workflow with NeMo Gym and NeMo RL, then measure where its behavior changes Computer-use agents must understand what is...",
-      "summary_ko": "NVIDIA Technical Blog가 공개한 소식으로, 파운데이션 모델 분야의 에이전트·도구 사용 변화에 초점을 둡니다. 에이전트의 계획, 도구 선택과 실행 과정의 정확성·안정성을 살펴봅니다.",
-      "motivation_ko": "에이전트가 계획을 세우고 외부 도구를 호출하는 과정에서 선택 오류가 연쇄적으로 커지고 장기 작업의 안정성이 떨어질 수 있습니다.",
-      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
-      "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/",
-      "published_at": "2026-12-21T21:03:59+00:00",
-      "date_label": "2026.12.21",
-      "authors": [
-        "Chris Alexiuk"
-      ],
-      "keywords": [
-        "Foundation Models",
-        "Agents & Tool Use",
-        "agentic"
-      ],
-      "primary_topic": "Foundation Models",
-      "secondary_topic": "Agents & Tool Use",
-      "primary_topic_ko": "파운데이션 모델",
-      "secondary_topic_ko": "에이전트·도구 사용",
-      "classification_confidence": 0.58,
-      "matched_terms": [
-        "agentic"
-      ],
-      "importance_score": 69,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 최신 자료"
-    },
-    {
-      "external_id": "rss:bair-blog:3486b989550363b73062f182",
-      "type": "news",
-      "source": "BAIR Blog",
-      "title": "Learning Continually from Inference Compute",
-      "summary": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common source model \\(\\theta_t\\) to create a population of \\(N\\) perturbations and serve users a population of models instead of a single model, (2) each perturbation serves its own users and is scored on the traffic it receives, and (3) the perturbations are periodically merged into a new source model \\(\\theta_{t+1}\\), from which a fresh population is drawn and served in the next serving window. TL;DR A deployed model can continually learn from the inference compute it already uses. We present a new inference paradigm called population serving : instead of serving every user the exact same weights, serve a population of \\(N\\) perturbations of a common model, score each perturbation on the real traffic it receives, and periodically merge the perturbations together to enable learning continually during inference, using only inference compute used to serve the model. Deployed models interact with millions of users every day, generating vast amounts of data and consuming substantial inference compute. Currently, this experience is used to improve models indirectly, where the deployment data is used in the pre-training and post-training of subsequent generations of models, and training environments are created around situations encountered during use. The experience from deployment is reused, but the computation spent generating it is not. We therefore ask: how can we use the ever-increasing amount of inference compute spent during deployment to improve models? An obvious solution is to use the current backpropagation-based training stack during deployment. However, this introduces an immediate problem: backpropagation requires storing activations and computing gradients during inference, making inference more expensive. In the compute-bound world we live in right now, with an ever-increasing demand for AI and not enough compute to support it, learning during deployment cannot come at the cost of making inference more expensive. From a practical point of view, this makes one thing clear to us, that models learning during deployment cannot be achieved through gradient-based learning algorithms at the moment. We therefore turn to gradient-free optimization methods for a solution, and in particular to Evolution Strategies (ES), which has recently been shown to be effective for fine-tuning LLMs ( Qiu et al., 2026 ). ES is attractive because it can learn just from the forward passes a model already performs to answer user requests. This makes learning from deployment compute possible with only a minor modification to how models are served: instead of serving every user the exact same model, we serve a population of perturbations of a common model. This requires a new paradigm for serving models for inference, which we call population serving . Each served perturbation is scored on the traffic it receives and the population is periodically merged to improve models on the fly. Population serving is not a replacement for pre-training or post-training. It is a stage that comes after them, a kind of post-post-training , where population serving keeps improving a model using the compute spent serving it. ES has so far been shown to work when every perturbation is evaluated on the same data, decoded greedily, and scored by a perfect verifier. None of this holds during deployment, where each perturbation sees its own stream of requests, decodes with sampling, and is scored by rewards that can be wrong. The primary question we aim to answer in this blog is therefore⁠— can ES still learn effectively under the conditions encountered during deployment? And to our surprise, we find that it does! Our main findings are as follows: Population serving enables parametric learning during inference. Under deployment conditions, serving populations of a common model followed by periodic merging can enable learning in single-turn, multi-turn agentic, and massively multi-task problem settings. Notably, this shows that ES can learn with a group size of 1, something group-based RL methods like GRPO cannot do. ES learns with imperfect verification. Even with large amounts of reward verdicts flipped at random, the model keeps most of the gain it makes with a perfect judge. More interestingly, fixing verifier errors midway during inference can recover most of the incurred loss in performance. Forgetting can be contained. General-benchmark scores drop in almost every run, by up to 29 points, but anchored weight decay ( Schweighofer et al., 2026 ) removes most of the loss at no cost to learning. 1 Population Serving: Turning Inference into a Training Environment Today, every user who sends a query to a deployed model is served the exact same set of weights. A model answers a billion questions in a day and is, at the end of that day, precisely the model it was at the start. Nothing it saw, nothing it got right, nothing it got wrong, leaves any trace on its parameters. We propose to change this with a single modification to how models are served through population serving , as shown in Figure 1 . It goes as follows: 1 Serve a population of perturbations. Instead of serving each user the exact same model, we serve different perturbations of a common source model. Each perturbation is the source model with a small amount of Gaussian noise added to its weights. 2 Score them on real traffic. Every perturbation accumulates rewards on the queries it encounters, and these rewards are aggregated into a single fitness score for that perturbation. 3 Merge, and serve again. Periodically, the perturbations are combined into a new source model through a reward-weighted update (defined below). The new model can be evaluated for reliability and safety, and a fresh population is drawn from it and served. The fundamental idea behind population serving is grounded in why zeroth-order gradient methods work in the first place. In zeroth-order learning, each perturbation casts a vote in the direction towards which a deployed model should move to optimize a reward function ( Salimans et al., 2017 ). The merge step is a simple linear combination of perturbative noise, weighted by the z-scored rewards for each perturbation as shown below: \\boxed{\\theta_{t+1} = \\theta_t + \\frac{\\alpha}{N} \\sum_{i=1}^{N} Z_{t,i}\\, \\epsilon_{t,i}} (1) Here \\(\\theta_t\\) is the current source model, \\(\\epsilon_{t,i} \\sim \\mathcal{N}(0, I)\\) is the noise that defined the \\(i\\)-th served perturbation (\\(\\theta_{t,i} = \\theta_t + \\sigma\\epsilon_{t,i}\\)), \\(Z_{t,i}\\) is that perturbation's reward z-scored across the population of \\(N\\), and \\(\\alpha\\) is the effective learning rate. If a learning recipe as simple as above can improve models reliably, we believe it would be a complete waste to not do population serving. In the coming sections, we show that models can be improved through ES under the population serving paradigm without perfect verifiers and with minimal forgetting. 2 Learning Under Deployment Conditions: Heterogeneous Data and Sampled Decoding Figure 2. Three data regimes for ES. Fixed sends the same query to every served perturbation in every iteration, as in prior ES work; Fresh sends a new query in every iteration, but still to every served perturbation; Heterogeneous sends each new query to exactly one served perturbation. Only the last matches deployment, where a query is answered exactly once, rather than \\(N \\times T\\) times (Fixed) or \\(N\\) times (Fresh), for \\(N\\) perturbations and \\(T\\) iterations. ES is usually run under conditions that are very different from deployment. Figure 2 shows this through three data regimes: fixed , fresh , and heterogeneous . In the fixed regime, every perturbation is scored on the same queries, and those queries are reused in every iteration, as in the experiments of Qiu et al. (2026) and their follow-ups. In the fresh regime, queries are no longer reused across iterations, but every query is still sent to all perturbations. Using either regime to learn during deployment would mean sending every user query to all \\(N\\) perturbations, so each query would need multiple inference calls, which is impractical. To learn during deployment, each user query can be answered only once, by any one of the served perturbations. We call this the heterogeneous regime: no query is ever repeated, either across perturbations or across iterations. Additionally, responses during ES based fine-tuning are usually decoded greedily, which is also not something that happens during inference. Heterogeneous data streams that will be encountered during inference, along with sampling-based decoding, add data and sampling luck terms to the ES update due to the chance associated with getting an easy or difficult stream of queries for one perturbation, as well as the variance associated with solving them correctly for one perturbation due to sampling while not for others. The update equation under this condition is shown below: \\Delta\\theta_t \\approx \\underbrace{ \\frac{\\alpha\\sigma}{s_t} \\Sigma_{\\epsilon,t} \\overline{\\nabla f}_t }_{\\text{average-gradient signal}} + \\underbrace{ \\frac{\\alpha}{Ns_t} \\sum_{i=1}^{N} \\delta_{t,i} \\left(\\epsilon_{t,i}-\\bar\\epsilon_t\\right) }_{\\text{data luck}} + \\underbrace{ \\frac{\\alpha}{Ns_t} \\sum_{i=1}^{N} \\nu_{t,i} \\left(\\epsilon_{t,i}-\\bar\\epsilon_t\\right) }_{\\text{sampling luck}} + \\zeta_t, (2) The above equation shows that the update \\(\\Delta \\theta_t\\) is approximately equal to the average gradient signal and some additional noise terms due to data and sampling luck. A detailed derivation and explanation of each of the terms in the above equation can be found in the appendix. This raises a direct empirical question⁠— can ES still learn effectively under heterogeneous data streams? Datasets: To avoid confounding the effect of heterogeneous data streams with evaluator errors, we first focus on verifiable settings with perfect evaluators, leaving the effects of imperfect evaluation to the next section. Studying heterogeneous data streams requires a large number of distinct samples, since no sample can be shared across perturbations or repeated across iterations. We therefore use synthetic datasets, allowing us to scale to millions of data samples without introducing evaluator errors. We use two tasks: Countdown ( Qiu et al., 2026 ), where the model is given a few numbers and a target, and must combine the numbers using basic arithmetic operations (\\(+\\), \\(-\\), \\(\\times\\), \\(\\div\\)) into an expression that equals the target, and Agentic Sudoku ( Zheng et al., 2026 ), where the model interacts with an environment over multiple turns to solve a Sudoku puzzle. These tasks allow us to study whether ES can learn under heterogeneous data streams in both single-response generation and multi-turn agentic settings. (a) Countdown, Llama-3.1-8B-Instruct (b) Agentic Sudoku, Qwen3.5-9B Figure 3. Population serving learns under deployment conditions. Held-out score over ES iterations on two tasks of increasing realism: Countdown (single-turn arithmetic) and Agentic Sudoku (a multi-turn environment with a binary reward for a fully solved grid). Each curve is one data regime: Fixed reuses the same batch every iteration, as in prior ES work; Fresh draws a new batch each iteration shared by all perturbations; Hetero gives every perturbation its own batch; and Deployment is the heterogeneous data stream with sampling based decoding⁠—the setting a deployed population actually runs in. Results. We follow the experimental setup of Qiu et al. (2026) , where every update creates 30 perturbations of the weights, and each perturbation is scored on 200 problems. The only thing we change is the source of data streams as described previously. The results can be seen in Figure 3 . We see that every model learns in every setting, including the heterogeneous data streams setting with sampling based decoding. For Countdown, under deployment settings (heterogeneous data streams with sampling), Llama-3.1 climbs from 0.10 to 0.58 on 2,000 held-out problems it never trains on. Giving each perturbation its own data barely hurts, although this changes from model to model (appendix). Therefore, data and sampling luck change the final scores by only a few points for most models (appendix), which is small compared to how much the models learn. It is also the same story with multi-turn agentic Sudoku tasks as shown in Figure 3b . 2.1 Massive Multi-Task Learning with 78 Tasks at Once Figure 4. Massive multi-task learning on BIG-Bench. Held-out score over ES iterations for OLMo-2-7B-Instruct, one model trained on 78 tasks at once, under the two heterogeneous data streams: Hetero gives every perturbation its own batch, and Deployment is the heterogeneous data stream with sampling based decoding. Countdown and Sudoku are clean, verifiable and synthetic tasks. However, real traffic is messier. A deployed model fields requests about everything at once, and different requests call for different ways of judging an answer. So we push ES into a massively multitask setting built from BIG-Bench ( Srivastava et al., 2022 ): a single model trained on 78 tasks simultaneously, spanning ten categories, from logic puzzles, arithmetic and code generation to multilingual question answering and social reasoning. The training pool holds 396,338 examples, and the tasks are far from uniform: the smallest has 205 training examples and the largest 43,735. They are scored in different ways too: 70 tasks by exact match, where an answer is simply right or wrong, and 8 open-ended generation tasks by chrF, which gives partial credit for how closely the output matches the reference. We keep the objective deliberately simple, a perturbation's reward is just the sum of its scores over its 200 examples, with no per-task weighting, so each task counts in proportion to how often it shows up. We specifically focus on the two heterogeneous data streams, with and without sampling, for this experiment. The results can be seen in Figure 4 . We find that ES learns in this massive and messy multi-task setting with non-uniform task distributions evaluated with widely different metrics. The task category-wise numbers for BIG-Bench can be found in the appendix. Unlike GRPO, ES learns with a group size of 1. In deployment, every query gets exactly one rollout. Even if we allow gradient-based learning during deployment, GRPO still cannot learn during deployment without parallel rollouts of the same prompt. Our results in this section are striking because they show that ES learns even with a group size of 1, despite the added data luck and sampling luck terms in every update. 3 Learning With Imperfect Verifiers We expect that learning during inference from deployment traffic will mean learning from rewards that come from reward models, LLM judges, unit tests or user feedback, and each of them can be wrong in different ways. This raises an important research question⁠— how well ES learns with noisy evaluators . Eventually, we also expect judge errors to get spotted, through audits or user complaints, and then patched, which brings an important and practical follow-up⁠— whether the lost performance is recovered once a verifier error is spotted and fixed . Answering both questions is important to assess the practicality of learning during inference. We simulate a few possible judge errors using the Countdown dataset with Qwen2.5-7B-Instruct under the heterogeneous data stream. Modeling judge errors. A Countdown answer earns one of three rewards: 0 if it cannot be read, 0.1 if it is well formatted but wrong, and 1.1 if it is correct ( Qiu et al., 2026 ). We model three ways a judge can fail. First, we have a random-error judge , which gets each verdict wrong with probability \\(p\\), replacing the true reward with one of the other two at random. Second, a reward-biased judge , which is a stingy reward model which always returns a 0 reward regardless of the answer with probability \\(p\\). Third, an input-biased judge , that has a blind spot on every problem whose target lies between 60 and 80, about a fifth of all problems. It consistently swaps the rewards of right and wrong answers. These three errors span the basic ways any label or reward can be corrupted⁠—completely at random, in a direction that depends on the true reward, or an error tied to the data sample respectively. (a) Random-Error and Reward-Biased Judges (b) Input-Biased Judge Figure 5. What judge errors cost. Qwen2.5-7B-Instruct on Countdown. (a) Final dev score for Random-Error and Reward-Biased Judges against the corruption rate \\(p\\) after training for 500 iterations. (b) Input-biased judge, scored on the corrupted targets (60–80) and on all others. ES learns from noisy rewards, as long as there is a learning signal. Figure 5 (a) presents the final scores after training Qwen2.5-7B-Instruct on Countdown with respective judge errors for 500 iterations. We see that ES tolerates a surprising amount of judge error (learning curves for every judge are shown in Figure 11 in appendix). With half of all verdicts wrong (\\(p = 0.5\\)) for the random-error judge (note that completely random signals happen at \\(p = 2/3\\) for this setting), the model still climbs from 0.36 to 0.58, keeping 72% of the gain it makes with a perfect judge (0.665). The performance for the untrained model is shown by a dotted horizontal line. The reward-biased judge is even easier to live with: zeroing 80% of all rewards still leaves 80% of the gain (0.60). Figure 5 (b) shows the results for the input-biased judge. Even though this judge is wrong on only a fifth of the problems, we see that the performance drops on all problems: by 0.058 on the problems where the judge is wrong and by 0.065 on the rest. This shows that judge errors on one part of the data also hurt the other parts. (a) Random-Error, \\(p = 80\\%\\) (b) Random-Error, \\(p = 50\\%\\) (c) Reward-Biased, \\(p = 80\\%\\) Figure 6. Recovering from judge errors. Fixing the judge at iteration 150 (solid), compared with keeping the noisy judge (dashed) and a clean judge throughout (gray). In (c), the dashed run is an independent draw of the same judge. Fixing the judge recovers most of the loss. In practice, we expect the judge errors to eventually get spotted and then patched. An important question for continually learning systems is if the loss of performance is recoverable once the judge errors are spotted. To find out, we train with a noisy judge for 150 iterations and then switch to the clean one, with no rollback to an earlier checkpoint (Figure 6 ). The hardest case is the 80% random-error judge, which prefers wrong answers and has dragged the model from 0.36 down to 0.14 by the time it is fixed. Over the next 150 iterations the model climbs back to 0.58, close to the 0.65 of a run that had a clean judge all along, while a run that keeps the faulty judge ends at 0.05. The milder judges recover too, ending at 0.60 (50% random errors) and 0.62 (80% zeroed rewards), within about 0.04 and 0.02 of the clean run. This shows that ES does not need a perfect verifier, only one that leans the right way on average, and most of the harm from a bad verifier is undone once it is fixed. 4 Forgetting and How to Prevent It Forgetting has been a longstanding question in continual learning literature. Learning from live traffic only helps if the model does not lose what it already knew along the way. To check, we run every trained model through a fixed battery of general benchmarks: GSM8K for math word problems, MMLU for broad knowledge (a 2,000-question subset) and IFEval for instruction following. We then compare the scores against the model we started from. Forgetting is real. Figure 7 shows the forgetting numbers for all model-task pairs presented in this work, where out of the 27 benchmark scores, we see forgetting in 26 of them. OLMo-2 and Qwen2.5-7B lose at most 4 points, Llama-3.1 and Gemma-3 lose up to 10 points on Countdown. Qwen3.5-4B, after 500 iterations of Sudoku, loses 19 points on GSM8K and 29 on IFEval. This phenomenon has also been observed in prior work ( Abdi et al., 2026 ). (a) All Runs (b) Without vs. With AWD Figure 7. Forgetting and how to prevent it. (a) Forgetting across all heterogeneous data stream runs with sampling. (b) AWD on one model per task after 300 iterations: average change from the base model across GSM8K, MMLU and IFEval (top) and dev score (bottom). Anchored weight decay to the rescue. We use anchored weight decay (AWD) ( Schweighofer et al., 2026 ) to mitigate forgetting during learning with ES. AWD keeps a copy of the starting weights and, after every ES update, pulls the current weights 0.5% of the way back toward them. The update itself is unchanged, and AWD needs no extra rollouts, data or reward calls. We test it on one model per task: Gemma-3-4B on Countdown, Qwen3.5-4B on Sudoku and Llama-3.1-8B on BIG-Bench. Each pair trains for 300 iterations on the same hardware, once with AWD and once without. We see that AWD removes most of the forgetting , as shown in Figure 7b (and Figure 12 in appendix). After 300 iterations, the average loss across the three benchmarks shrinks from 6.5 to 1.1 points on Countdown, from 9.1 to 2.1 on Sudoku and from 10.7 to 2.5 on BIG-Bench, and no single benchmark ends more than 3.5 points below the base model. This does not come at the cost of learning, as shown in Figure 7b for every task. The dev score is unchanged on Countdown (0.648 without AWD, 0.654 with it) and slightly lower on Sudoku (0.567 without AWD, 0.533 with it), and neither difference is statistically significant at iteration 300. On BIG-Bench, AWD is actually better: on the trained tasks (0.476 without AWD, 0.493 with it) and on 70 tasks the model never trains on (0.651 without AWD, 0.689 with it, at iteration 300). Therefore, we see that AWD mitigates forgetting to a large extent. 5 Conclusion We show that continually learning entirely from inference compute is a possibility even today, and this learning can happen potentially for free if we are able to modify our inference process only slightly: instead of serving the exact same model weights to all users, we serve a population of perturbations of a common model that eventually get merged using zeroth-order gradient methods. We call this paradigm population serving . When enabled, population serving will allow us to make use of the increasing amount of inference compute available in the world to improve our existing models. Moreover, this improvement happens in the real world, which is the ultimate environment in which a model can be trained. This way, every inference query also directly participates in improving the current version of the model. All this can happen without making inference more expensive, only if we are willing to serve a population of models instead of the exact same copy. 6 Limitations, Challenges and Future Work This blog presents a first proof-of-concept study for the paradigm of population serving , where we enable gradient-free learning during inference by serving perturbations of the same base model. However, a lot more needs to be done. Below, we list down some limitations of our work that may serve as inspiration for future work in this domain. Population quality and behavior: Serving perturbations of the same model needs guarantees on these populations being similar in capability to a single post-trained model. Our early results show this to be true. Watch out for future work on this. Learning under real use: While we try to tackle this problem with large synthetic and multi-task datasets, the population serving setting needs to be evaluated in real user queries with reward heuristics. Modeling judge errors: Learning during inference would require learning from different reward heuristics, each of which would be fallible in their own unique ways. Future work should explore errors with reward-heuristics with focus on stabilizing learning during inference. Maintaining safety and alignment: Continually learning models pose new kinds of safety and alignment challenges. Immediate directions include adding safety classifiers as part of the fitness score assignment for each perturbation as well as internal auditing of merged models before re-serving after every learning iteration. Infrastructure challenges: Serving perturbations of the same model may add additional infrastructure challenges which need to be solved, including challenges around quantized serving, prefix caching and effective routing and reward attribution. References 6 Immanuel Abdi, Akshat Gupta, Micah Mok, Alex Lu, Nicholas Lee, and Gopala Anumanchipalli. Evolutionary Strategies at Scale lead to Catastrophic Forgetting. Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers), pages 194–204, San Diego, California, United States. Association for Computational Linguistics , 2026. doi.org/10.18653/v1/2026.acl-short.18 Xin Qiu, Yulu Gan, Conor F. Hayes, Qiyao Liang, Yinggan Xu, Roberto Dailey, Elliot Meyerson, Babak Hodjat, and Risto Miikkulainen. Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning. Proceedings of the 43rd International Conference on Machine Learning , 2026. arXiv:2509.24372. arxiv.org/abs/2509.24372 Tim Salimans, Jonathan Ho, Xi Chen, Szymon Sidor, and Ilya Sutskever. Evolution Strategies as a Scalable Alternative to Reinforcement Learning. 2017. arXiv:1703.03864. arxiv.org/abs/1703.03864 Kajetan Schweighofer, Conor F. Hayes, Roberto Dailey, Risto Miikkulainen, and Xin Qiu. Overcoming Forgetting in LLM Fine-Tuning with Evolution Strategies. arXiv preprint arXiv:2605.30148, 2026. arxiv.org/abs/2605.30148 Aarohi Srivastava, Abhinav Rastogi, Abhishek Rao, Abu Awal Md Shoeb, Abubakar Abid, Adam Fisch, Adam R. Brown, Adam Santoro, Aditya Gupta, Adrià Garriga-Alonso, and others. Beyond the imitation game: Quantifying and extrapolating the capabilities of language models. arXiv preprint arXiv:2206.04615, 2022. arxiv.org/abs/2206.04615 Zhi Zheng, Rongsheng Chen, Yunpeng Ba, Zhenkun Wang, Yee Whye Teh, and Wee Sun Lee. Agentic ESOpt: Fine-Tuning Long-Horizon LLM Agents with Minimal GPU Requirements. arXiv preprint arXiv:2608.17310, 2026. arxiv.org/abs/2608.17310 Appendix A Detailed Derivation of ES under Data Streams In this appendix, we provide the full first-order derivations for the fixed, fresh, and heterogeneous data regimes introduced in the main text. Throughout, perturbations are sampled independently as \\(\\epsilon_{t,i}\\sim\\mathcal{N}(0,I)\\) and resampled at every iteration. We retain terms up to first order in the perturbation scale \\(\\sigma\\), writing higher-order terms as \\(\\mathcal{O}(\\sigma^2)\\). A.1 Fixed-Data Regime In the fixed-data regime, every perturbation is evaluated on the same batch \\(B\\) at every iteration. Under greedy decoding, the reward of perturbation \\(i\\) at iteration \\(t\\) is R_{t,i} = f_B(\\theta_t+\\sigma\\epsilon_{t,i}). (3) Taking a first-order Taylor expansion around \\(\\theta_t\\), R_{t,i} = f_B(\\theta_t) + \\sigma\\epsilon_{t,i}^{\\top}\\nabla f_B(\\theta_t) + \\mathcal{O}(\\sigma^2). (4) Averaging over the population gives \\begin{aligned} \\bar R_t &= \\frac{1}{N}\\sum_{i=1}^{N}R_{t,i} \\\\ &\\approx \\frac{1}{N}\\sum_{i=1}^{N} \\left[ f_B(\\theta_t) + \\sigma\\epsilon_{t,i}^{\\top}\\nabla f_B(\\theta_t) \\right] \\\\ &= f_B(\\theta_t) + \\sigma \\left( \\frac{1}{N}\\sum_{i=1}^{N}\\epsilon_{t,i} \\right)^{\\top} \\nabla f_B(\\theta_t) \\\\ &= f_B(\\theta_t) + \\sigma\\bar\\epsilon_t^{\\top}\\nabla f_B(\\theta_t), \\end{aligned} (5) where \\bar\\epsilon_t \\equiv \\frac{1}{N}\\sum_{i=1}^{N}\\epsilon_{t,i}. (6) Subtracting the population mean therefore gives R_{t,i}-\\bar R_t \\approx \\sigma (\\epsilon_{t,i}-\\bar\\epsilon_t)^{\\top} \\nabla f_B(\\theta_t). (7) Substituting this into the ES update gives \\begin{aligned} \\Delta\\theta_t &\\equiv \\theta_{t+1}-\\theta_t \\\\ &\\approx \\frac{\\alpha\\sigma}{Ns_t} \\sum_{i=1}^{N} \\epsilon_{t,i} (\\epsilon_{t,i}-\\bar\\epsilon_t)^{\\top} \\nabla f_B(\\theta_t). \\end{aligned} (8) The sum can be rewritten as \\begin{aligned} \\sum_{i=1}^{N} \\epsilon_{t,i} (\\epsilon_{t,i}-\\bar\\epsilon_t)^\\top &= \\sum_{i=1}^{N} \\left[ (\\epsilon_{t,i}-\\bar\\epsilon_t)+\\bar\\epsilon_t \\right] (\\epsilon_{t,i}-\\bar\\epsilon_t)^\\top \\\\ &= \\sum_{i=1}^{N} (\\epsilon_{t,i}-\\bar\\epsilon_t) (\\epsilon_{t,i}-\\bar\\epsilon_t)^\\top, \\end{aligned} (9) because \\(\\sum_i(\\epsilon_{t,i}-\\bar\\epsilon_t)=0\\). Defining the empirical perturbation covariance \\Sigma_{\\epsilon,t} \\equiv \\frac{1}{N} \\sum_{i=1}^{N} (\\epsilon_{t,i}-\\bar\\epsilon_t) (\\epsilon_{t,i}-\\bar\\epsilon_t)^\\top, (10) the one-step update becomes \\boxed{ \\Delta\\theta_t \\approx \\frac{\\alpha\\sigma}{s_t} \\Sigma_{\\epsilon,t} \\nabla f_B(\\theta_t). } (11) For i.i.d. isotropic Gaussian perturbations, \\mathbb{E}[\\Sigma_{\\epsilon,t}] = \\left(1-\\frac{1}{N}\\right)I, (12) and \\(\\Sigma_{\\epsilon,t}\\rightarrow I\\) as the population size grows. For finite \\(N\\), however, the empirical covariance differs from the identity; in particular, when \\(N\\ll d\\), it has rank at most \\(N-1\\). Thus, even in the fixed-data regime, an individual ES update is a finite-population estimate of the gradient direction. Reward normalization also determines the magnitude of the update. Under the same first-order approximation, \\begin{aligned} s_t^2 &= \\frac{1}{N}\\sum_{i=1}^{N} (R_{t,i}-\\bar R_t)^2 \\\\ &\\approx \\sigma^2 \\nabla f_B(\\theta_t)^\\top \\Sigma_{\\epsilon,t} \\nabla f_B(\\theta_t). \\end{aligned} (13) Consequently, \\Delta\\theta_t \\approx \\alpha \\frac{ \\Sigma_{\\epsilon,t}\\nabla f_B(\\theta_t) }{ \\sqrt{ \\nabla f_B(\\theta_t)^\\top \\Sigma_{\\epsilon,t} \\nabla f_B(\\theta_t) } }. (14) As \\(N\\rightarrow\\infty\\) and \\(\\Sigma_{\\epsilon,t}\\rightarrow I\\), \\Delta\\theta_t \\longrightarrow \\alpha \\frac{ \\nabla f_B(\\theta_t) }{ \\|\\nabla f_B(\\theta_t)\\| }. (15) Thus, under the first-order approximation, z-score-normalized fixed-data ES approaches normalized gradient ascent as the population grows. Across \\(T\\) iterations, the cumulative parameter change is \\boxed{ \\theta_T-\\theta_0 \\approx \\sum_{t=0}^{T-1} \\frac{\\alpha\\sigma}{s_t} \\Sigma_{\\epsilon,t} \\nabla f_B(\\theta_t). } (16) Although the same batch \\(B\\) is reused at every iteration, the gradient cannot be taken outside the summation because it is evaluated at the evolving parameters \\(\\theta_t\\). A.2 Fresh-Data Regime In the fresh-data regime, all perturbations share the same batch within an iteration, but a new batch is used at every iteration: B_{t,i}=B_t \\qquad \\forall i. (17) For greedy decoding, perturbation \\(i\\) receives reward R_{t,i} = f_{B_t}(\\theta_t+\\sigma\\epsilon_{t,i}) \\approx f_{B_t}(\\theta_t) + \\sigma\\epsilon_{t,i}^{\\top} \\nabla f_{B_t}(\\theta_t) + \\mathcal{O}(\\sigma^2). (18) Because the same \\(B_t\\) is shared by all perturbations within iteration \\(t\\), the population mean has exactly the same structure as in the fixed regime, \\bar R_t \\approx f_{B_t}(\\theta_t) + \\sigma\\bar\\epsilon_t^\\top \\nabla f_{B_t}(\\theta_t), (19) so that R_{t,i}-\\bar R_t \\approx \\sigma (\\epsilon_{t,i}-\\bar\\epsilon_t)^\\top \\nabla f_{B_t}(\\theta_t). (20) The one-step update is therefore \\boxed{ \\Delta\\theta_t \\approx \\frac{\\alpha\\sigma}{s_t} \\Sigma_{\\epsilon,t} \\nabla f_{B_t}(\\theta_t). } (21) Thus, the fixed and fresh regimes are identical in form within a single iteration. The distinction appears across iterations: fixed-data ES repeatedly optimizes the same empirical reward function \\(f_B\\), whereas fresh-data ES follows the gradients of newly sampled batches. Summing over \\(T\\) iterations, \\boxed{ \\theta_T-\\theta_0 \\approx \\sum_{t=0}^{T-1} \\frac{\\alpha\\sigma}{s_t} \\Sigma_{\\epsilon,t} \\nabla f_{B_t}(\\theta_t). } (22) If \\(B_t\\) is independently sampled from a deployment distribution \\(\\mathcal{D}\\), define F(\\theta) \\equiv \\mathbb{E}_{B\\sim\\mathcal{D}} \\left[f_B(\\theta)\\right]. (23) Under the usual regularity conditions, \\mathbb{E}_{B_t} \\left[ \\nabla f_{B_t}(\\theta) \\right] = \\nabla F(\\theta). (24) Fresh-data ES is therefore analogous to minibatch stochastic gradient ascent: each iteration uses a fresh stochastic estimate of the population reward gradient, but the direction is estimated through ES perturbations rather than backpropagation and is additionally affected by reward normalization. This distinction makes the fresh regime a useful control. Moving from fixed to fresh removes data reuse across iterations while preserving shared evaluation within each population. Moving from fresh to heterogeneous evaluation additionally removes shared data across perturbations. If stochastic rather than greedy decoding is used in the fresh regime, sampling variation introduces an additional sampling-noise term, but there is still no data-luck term within an iteration because all perturbations share the same batch. A.3 Heterogeneous-Data Regime In the heterogeneous regime, each perturbation receives its own batch \\(B_{t,i}\\). We additionally allow stochastic decoding. Let \\(f_{B_{t,i}}(\\theta)\\) denote the expected reward on batch \\(B_{t,i}\\), and let \\(\\eta_{t,i}\\) denote the deviation of the realized reward from this expectation due to stochastic generation. By construction, \\mathbb{E} \\left[ \\eta_{t,i} \\mid B_{t,i},\\epsilon_{t,i},\\theta_t \\right] = 0. (25) Setting \\(\\eta_{t,i}=0\\) recovers the heterogeneous-data regime with greedy decoding. The realized reward is R_{t,i} = f_{B_{t,i}}(\\theta_t+\\sigma\\epsilon_{t,i}) + \\eta_{t,i}. (26) A first-order Taylor expansion gives R_{t,i} \\approx f_{B_{t,i}}(\\theta_t) + \\eta_{t,i} + \\sigma\\epsilon_{t,i}^{\\top} \\nabla f_{B_{t,i}}(\\theta_t) + \\mathcal{O}(\\sigma^2). (27) The population mean is \\bar R_t \\approx \\frac{1}{N}\\sum_{j=1}^{N} f_{B_{t,j}}(\\theta_t) + \\bar\\eta_t + \\frac{\\sigma}{N} \\sum_{j=1}^{N} \\epsilon_{t,j}^{\\top} \\nabla f_{B_{t,j}}(\\theta_t), (28) where \\bar\\eta_t \\equiv \\frac{1}{N}\\sum_{j=1}^{N}\\eta_{t,j}. (29) Unlike in the fixed and fresh regimes, neither the unperturbed reward nor its gradient is shared across the entire population. Subtracting the population mean gives \\begin{aligned} R_{t,i}-\\bar R_t \\approx\\;& \\underbrace{ f_{B_{t,i}}(\\theta_t) - \\frac{1}{N}\\sum_{j=1}^{N} f_{B_{t,j}}(\\theta_t) }_{\\delta_{t,i}} + \\underbrace{ \\eta_{t,i}-\\bar\\eta_t }_{\\nu_{t,i}} \\\\ &+ \\sigma \\left[ \\epsilon_{t,i}^{\\top} \\nabla f_{B_{t,i}}(\\theta_t) - \\frac{1}{N}\\sum_{j=1}^{N} \\epsilon_{t,j}^{\\top} \\nabla f_{B_{t,j}}(\\theta_t) \\right]. \\end{aligned} (30) We define \\delta_{t,i} \\equiv f_{B_{t,i}}(\\theta_t) - \\frac{1}{N}\\sum_{j=1}^{N} f_{B_{t,j}}(\\theta_t) (31) as the data luck of perturbation \\(i\\). It captures whether that perturbation happens to receive a batch on which the current unperturbed model performs better or worse than on the batches received by the rest of the population. Similarly, \\nu_{t,i} \\equiv \\eta_{t,i}-\\bar\\eta_t (32) is its sampling luck , capturing whether stochastic generation happens to produce a more or less favorable realized reward than the population average. Both quantities are centered: \\sum_{i=1}^{N}\\delta_{t,i} = \\sum_{i=1}^{N}\\nu_{t,i} = 0. (33) This centering explains why the corresponding update depends on perturbation directions relative to the population mean. More generally, for any centered scalar weights \\(w_{t,i}\\) satisfying \\(\\sum_i w_{t,i}=0\\), \\sum_{i=1}^{N} w_{t,i}\\epsilon_{t,i} = \\sum_{i=1}^{N} w_{t,i} (\\epsilon_{t,i}-\\bar\\epsilon_t). (34) Thus, ES associates relative reward advantages with relative perturbation directions. We next separate the perturbation-dependent reward term into an average-gradient signal and a residual. Define \\overline{\\nabla f}_t \\equiv \\frac{1}{N} \\sum_{i=1}^{N} \\nabla f_{B_{t,i}}(\\theta_t). (35) Each batch-specific gradient can then be decomposed as \\nabla f_{B_{t,i}}(\\theta_t) = \\overline{\\nabla f}_t + \\left[ \\nabla f_{B_{t,i}}(\\theta_t) - \\overline{\\nabla f}_t \\right]. (36) Using this decomposition, the gradient-dependent portion of the ES update becomes \\begin{aligned} & \\frac{\\alpha\\sigma}{Ns_t} \\sum_{i=1}^{N} (\\epsilon_{t,i}-\\bar\\epsilon_t) \\epsilon_{t,i}^{\\top} \\nabla f_{B_{t,i}}(\\theta_t) \\\\ &= \\frac{\\alpha\\sigma}{s_t} \\Sigma_{\\epsilon,t} \\overline{\\nabla f}_t + \\frac{\\alpha\\sigma}{Ns_t} \\sum_{i=1}^{N} (\\epsilon_{t,i}-\\bar\\epsilon_t) \\epsilon_{t,i}^{\\top} \\left[ \\nabla f_{B_{t,i}}(\\theta_t) - \\overline{\\nabla f}_t \\right]. \\end{aligned} (37) We denote the second term by \\zeta_t \\equiv \\frac{\\alpha\\sigma}{Ns_t} \\sum_{i=1}^{N} (\\epsilon_{t,i}-\\bar\\epsilon_t) \\epsilon_{t,i}^{\\top} \\left[ \\nabla f_{B_{t,i}}(\\theta_t) - \\overline{\\nabla f}_t \\right]. (38) This residual captures the finite-population effect of the fact that heterogeneous batches can have different local reward gradients. Combining the terms gives the one-step heterogeneous update, \\boxed{ \\Delta\\theta_t \\approx \\frac{\\alpha\\sigma}{s_t} \\Sigma_{\\epsilon,t} \\overline{\\nabla f}_t + \\frac{\\alpha}{Ns_t} \\sum_{i=1}^{N} (\\delta_{t,i}+\\nu_{t,i}) (\\epsilon_{t,i}-\\bar\\epsilon_t) + \\zeta_t. } (39) The first term is the useful average-gradient signal. The second captures accidental correlations between data or sampling luck and the perturbation directions sampled in a finite population. The final term captures variation in the local gradients of the heterogeneous batches. Under independent assignment of batches to perturbations, the numerator of the data-luck term has zero expectation over the sampled perturbations. Because \\(\\eta_{t,i}\\) is defined as a conditionally mean-zero sampling deviation, the numerator of the sampling-luck term is likewise zero in expectation. Conditional on the batches, the numerator of the residual in Eq. 38 also has zero expectation over i.i.d. isotropic perturbations, since the batch-gradient deviations sum to zero. These observations explain why heterogeneous evaluation need not introduce a systematic parameter-space direction: the additional terms arise from finite-population correlations between reward variation and random perturbation directions. However, Eq. 39 uses z-score-normalized rewards, and \\(s_t\\) is itself a random quantity computed from the same rewards. The zero-mean statements above therefore apply directly to the corresponding unnormalized numerators; exact unbiasedness of the fully normalized estimator does not follow without additional assumptions. When \\(s_t\\) is treated as a common scalar or concentrates around its population value, the same directional interpretation applies. Heterogeneity can also affect the update through the reward normalization itself. Define a_{t,i} \\equiv \\epsilon_{t,i}^{\\top} \\nabla f_{B_{t,i}}(\\theta_t), \\qquad \\bar a_t \\equiv \\frac{1}{N}\\sum_{i=1}^{N}a_{t,i}. (40) From Eq. 30 , R_{t,i}-\\bar R_t \\approx \\delta_{t,i} + \\nu_{t,i} + \\sigma(a_{t,i}-\\bar a_t), (41) and hence s_t^2 \\approx \\frac{1}{N} \\sum_{i=1}^{N} \\left[ \\delta_{t,i} + \\nu_{t,i} + \\sigma(a_{t,i}-\\bar a_t) \\right]^2. (42) Thus, data and sampling variation can affect heterogeneous ES in two ways. First, they can create accidental finite-population directions through Eq. 39 . Second, they contribute directly to the reward variation used for normalization. When these nuisance components are approximately uncorrelated with the useful perturbation-dependent signal, they increase the reward variance and therefore dilute the relative contribution of the gradient signal after normalization. Finally, summing the one-step update over \\(T\\) iterations gives \\boxed{ \\begin{aligned} \\theta_T-\\theta_0 \\approx\\;& \\sum_{t=0}^{T-1} \\frac{\\alpha\\sigma}{s_t} \\Sigma_{\\epsilon,t} \\overline{\\nabla f}_t \\\\ &+ \\sum_{t=0}^{T-1} \\frac{\\alpha}{Ns_t} \\sum_{i=1}^{N} (\\delta_{t,i}+\\nu_{t,i}) (\\epsilon_{t,i}-\\bar\\epsilon_t) \\\\ &+ \\sum_{t=0}^{T-1}\\zeta_t. \\end{aligned} } (43) The perturbations are independently resampled at each iteration. Consequently, even if a particular serving arm were systematically assigned easier or harder data, that arm would generally correspond to a different parameter-space direction at the next iteration. Persistent arm-level reward differences therefore do not by themselves imply a persistent directional bias; such a bias requires reward variation to become systematically correlated with perturbation direction. The cumulative expressions make the distinction between the three regimes explicit. Fixed-data ES repeatedly follows the reward gradient of the same empirical batch; fresh-data ES follows a sequence of shared minibatch gradients; and heterogeneous-data ES retains an average-gradient signal while introducing additional finite-population variation from differences in the data and sampled generations encountered by individual perturbations. The experiments in the main text test whether this remaining signal is sufficiently strong for learning under the relatively small populations used in practice. B Additional Results B.1 All Models under the Four Data Regimes Figures 8 and 9 show the learning curves for every model we trained on Countdown and Agentic Sudoku under all four data regimes; the main text shows one model per task. Giving each perturbation its own data (Hetero) costs little relative to the shared-data regimes for every model, and on OLMo-2 it is the best of the four. Sampled decoding (Hetero+Sample) costs most on OLMo-2 on Countdown and about five points on both Sudoku models. (a) Qwen2.5-7B-Instruct (b) Llama-3.1-8B-Instruct (c) Gemma-3-4B-it (d) OLMo-2-7B-Instruct Figure 8. Countdown under the four data regimes, all four models. Held-out (dev) score over 300 ES iterations with 30 perturbations and 200 problems per perturbation per iteration; numbers at the right edge are the final scores. (a) Qwen3.5-4B (b) Qwen3.5-9B Figure 9. Agentic Sudoku under the four data regimes, both models. The model fills the 15 blank cells of a \\(9\\times9\\) grid, placing one digit per turn, and earns a reward of 1 only if the final grid is a valid solution with every given digit intact. Dev is the fraction of 1,000 held-out puzzles solved, over 500 ES iterations. B.2 BIG-Bench: All Models and Per-Category Gains Figure 10 shows the BIG-Bench learning curves for all three models under the two deployment-like regimes, and Table 1 breaks the Hetero+Sample gains down by task category. The gains are broad rather than concentrated: every category improves for Llama-3.1 and Qwen2.5, and nine of ten for OLMo-2. (a) Qwen2.5-7B-Instruct (b) Llama-3.1-8B-Instruct (c) OLMo-2-7B-Instruct Figure 10. BIG-Bench: a single model trained on 78 BIG-Bench tasks at once. Dev is the mean reward (exact match or chrF, depending on the task) with greedy decoding on 7,261 held-out examples from the same 78 tasks, over 500 ES iterations. Llama-3.1 uses a step size of \\(2\\times10^{-4}\\), the other two models \\(5\\times10^{-4}\\). Numbers at the right edge are the mean of each run's last six evaluations. Category Tasks Qwen2.5-7B Llama-3.1-8B OLMo-2-7B Logic 18 +0.9 +3.8 +5.3 Social 11 +1.4 +2.1 +5.6 Multilingual 11 +0.6 +5.5 +1.0 Linguistics 9 +5.5 +9.6 +7.9 Math 8 +7.0 +6.1 +5.1 Commonsense 6 +2.7 +5.5 +10.0 Code 6 +2.1 +11.9 +4.9 Factual 4 +5.4 +5.0 +25.6 Other 3 +4.4 +4.5 +20.1 Reading 2 +0.5 +18.6 −1.4 All 78 +2.7 +5.9 +6.9 Start → end 0.505 → 0.532 0.446 → 0.505 0.316 → 0.385 Table 1. Improvement on the 78 trained BIG-Bench tasks by category under Hetero+Sample: change in dev score (points) from the first evaluation to the mean of the last six evaluations, over 500 ES iterations. Dev is the mean reward (exact match or chrF, depending on the task) on held-out examples of the trained tasks. B.3 Learning Curves for Every Judge Figure 11 shows the full learning curves behind the final scores reported in the main text for the random-error, reward-biased, and input-biased judges. (a) Random-Error and Reward-Biased Judges (b) Input-Biased Judge Figure 11. Learning curves behind Figure 5 : (a) every random-error and reward-biased judge; (b) the input-biased judge on targets 60–80 (solid) and on all other targets (dashed). B.4 Anchored Weight Decay: Full Curves Figure 12 shows, for each of the three model–task pairs, the dev score, the average change from the base model on the general benchmarks, and the weight drift, with and without AWD. (a) Countdown, Gemma-3-4B (b) Sudoku, Qwen3.5-4B (c) BIG-Bench, Llama-3.1-8B Figure 12. Learning with and without AWD. Left to right: dev score; average change from the base model across GSM8K, MMLU and IFEval, measured every 50 iterations; and weight drift \\(\\|\\theta-\\theta_0\\|/\\|\\theta_0\\|\\). Citation Please cite this post as: Akshat Gupta, Marquita Ellis, Gopala Anumanchipalli and Leshem Choshen. “Learning Continually from Inference Compute.” Blog post, November 2026. https://akshat57.github.io/blog/population-serving/ @misc{gupta2026population, title = {Learning Continually from Inference Compute}, author = {Gupta, Akshat and Ellis, Marquita and Anumanchipalli, Gopala and Choshen, Leshem}, year = {2026}, month = nov, howpublished = {\\url{https://akshat57.github.io/blog/population-serving/}}, note = {Blog post} }",
-      "summary_ko": "BAIR Blog가 공개한 소식으로, 파운데이션 모델 분야의 언어 모델 변화에 초점을 둡니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다. 실제 환경으로 옮겼을 때 발생하는 성능 저하를 줄이는 것이 핵심 동기입니다.",
-      "contribution_ko": "새 데이터셋 또는 데이터 구성 절차를 제시해 학습과 평가에 사용할 수 있는 재현 가능한 기반을 넓힙니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
-      "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
-      "published_at": "2026-12-21T20:54:00+00:00",
-      "date_label": "2026.12.21",
-      "authors": [],
-      "keywords": [
-        "Foundation Models",
-        "Language Models",
-        "language model",
-        "llm"
-      ],
-      "primary_topic": "Foundation Models",
-      "secondary_topic": "Language Models",
-      "primary_topic_ko": "파운데이션 모델",
-      "secondary_topic_ko": "언어 모델",
-      "classification_confidence": 0.674,
-      "matched_terms": [
-        "language model",
-        "llm"
-      ],
-      "importance_score": 88,
-      "importance_label": "핵심",
-      "importance_reason": "급상승 주제 · 최신 자료"
-    },
-    {
-      "external_id": "rss:hugging-face:67626c11204e8ab4f9dea6b1",
-      "type": "news",
-      "source": "Hugging Face",
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "summary": "",
-      "summary_ko": "Hugging Face가 공개한 소식으로, 미분류 분야의 분류 검토 필요 변화에 초점을 둡니다. 새로운 방법과 실험 결과, 실제 활용 가능성을 중심으로 핵심 내용을 살펴봅니다.",
-      "motivation_ko": "새 연구 결과나 시스템이 기존 접근법의 어떤 한계를 해결하며 실제 적용에 어떤 변화를 만드는지 확인할 필요가 있습니다.",
-      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 핵심 검증 대상은 제안된 접근법의 성능과 실제 적용 가능성입니다.",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "published_at": "2026-12-21T18:12:39+00:00",
-      "date_label": "2026.12.21",
-      "authors": [],
-      "keywords": [
-        "Unclassified",
-        "Needs Review"
-      ],
-      "primary_topic": "Unclassified",
-      "secondary_topic": "Needs Review",
-      "primary_topic_ko": "미분류",
-      "secondary_topic_ko": "분류 검토 필요",
-      "classification_confidence": 0.18,
-      "matched_terms": [],
-      "importance_score": 45,
-      "importance_label": "일반",
-      "importance_reason": "최신 자료"
-    },
-    {
-      "external_id": "rss:nvidia-technical-blog:eb7dd28832f40f4cd92492b5",
-      "type": "news",
-      "source": "NVIDIA Technical Blog",
-      "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
-      "summary": "Turn a camera into an assistant that understands your workspace, give a robot a conversational interface, or build a video monitor that detects events and...",
-      "summary_ko": "NVIDIA Technical Blog가 공개한 소식으로, 파운데이션 모델 분야의 에이전트·도구 사용 변화에 초점을 둡니다. 환경을 인식하고 행동을 계획·제어하는 로봇 지능의 성능을 다룹니다.",
-      "motivation_ko": "에이전트가 계획을 세우고 외부 도구를 호출하는 과정에서 선택 오류가 연쇄적으로 커지고 장기 작업의 안정성이 떨어질 수 있습니다.",
-      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 핵심 검증 대상은 에이전트·도구 사용의 성능과 실제 적용 가능성입니다.",
-      "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
-      "published_at": "2026-12-21T18:00:31+00:00",
-      "date_label": "2026.12.21",
-      "authors": [
-        "Aditya Sahu"
-      ],
-      "keywords": [
-        "Foundation Models",
-        "Agents & Tool Use",
-        "agentic",
-        "ai agent"
-      ],
-      "primary_topic": "Foundation Models",
-      "secondary_topic": "Agents & Tool Use",
-      "primary_topic_ko": "파운데이션 모델",
-      "secondary_topic_ko": "에이전트·도구 사용",
-      "classification_confidence": 0.674,
-      "matched_terms": [
-        "agentic",
-        "ai agent"
-      ],
-      "importance_score": 70,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 최신 자료"
-    },
-    {
-      "external_id": "rss:hugging-face:52890464b930b8e67fe19c59",
-      "type": "news",
-      "source": "Hugging Face",
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "summary": "",
-      "summary_ko": "Hugging Face가 공개한 소식으로, 파운데이션 모델 분야의 에이전트·도구 사용 변화에 초점을 둡니다. 에이전트의 계획, 도구 선택과 실행 과정의 정확성·안정성을 살펴봅니다.",
-      "motivation_ko": "에이전트가 계획을 세우고 외부 도구를 호출하는 과정에서 선택 오류가 연쇄적으로 커지고 장기 작업의 안정성이 떨어질 수 있습니다.",
-      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 핵심 검증 대상은 에이전트·도구 사용의 성능과 실제 적용 가능성입니다.",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "published_at": "2026-12-21T17:08:49+00:00",
-      "date_label": "2026.12.21",
-      "authors": [],
-      "keywords": [
-        "Foundation Models",
-        "Agents & Tool Use",
-        "agentic"
-      ],
-      "primary_topic": "Foundation Models",
-      "secondary_topic": "Agents & Tool Use",
-      "primary_topic_ko": "파운데이션 모델",
-      "secondary_topic_ko": "에이전트·도구 사용",
-      "classification_confidence": 0.74,
-      "matched_terms": [
-        "agentic"
-      ],
-      "importance_score": 66,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 최신 자료"
-    },
-    {
-      "external_id": "rss:openai-news:9935b53850acd7226995d226",
-      "type": "news",
-      "source": "OpenAI News",
-      "title": "Introducing OpenAI Voyager",
-      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "summary_ko": "OpenAI News가 공개한 소식으로, 미분류 분야의 분류 검토 필요 변화에 초점을 둡니다. 새로운 방법과 실험 결과, 실제 활용 가능성을 중심으로 핵심 내용을 살펴봅니다.",
-      "motivation_ko": "새 연구 결과나 시스템이 기존 접근법의 어떤 한계를 해결하며 실제 적용에 어떤 변화를 만드는지 확인할 필요가 있습니다.",
-      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 핵심 검증 대상은 제안된 접근법의 성능과 실제 적용 가능성입니다.",
-      "url": "https://openai.com/index/voyager",
-      "published_at": "2026-12-21T14:00:00+00:00",
-      "date_label": "2026.12.21",
-      "authors": [],
-      "keywords": [
-        "Unclassified",
-        "Needs Review"
-      ],
-      "primary_topic": "Unclassified",
-      "secondary_topic": "Needs Review",
-      "primary_topic_ko": "미분류",
-      "secondary_topic_ko": "분류 검토 필요",
-      "classification_confidence": 0.18,
-      "matched_terms": [],
-      "importance_score": 49,
-      "importance_label": "일반",
-      "importance_reason": "최신 자료 · 주요 연구 채널"
-    },
-    {
-      "external_id": "rss:openai-news:446ffdd3202a17c57ae8693b",
-      "type": "news",
-      "source": "OpenAI News",
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-      "summary_ko": "OpenAI News가 공개한 소식으로, 미분류 분야의 분류 검토 필요 변화에 초점을 둡니다. 새로운 방법과 실험 결과, 실제 활용 가능성을 중심으로 핵심 내용을 살펴봅니다.",
-      "motivation_ko": "새 연구 결과나 시스템이 기존 접근법의 어떤 한계를 해결하며 실제 적용에 어떤 변화를 만드는지 확인할 필요가 있습니다.",
-      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 핵심 검증 대상은 제안된 접근법의 성능과 실제 적용 가능성입니다.",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "published_at": "2026-12-21T06:00:00+00:00",
-      "date_label": "2026.12.21",
-      "authors": [],
-      "keywords": [
-        "Unclassified",
-        "Needs Review"
-      ],
-      "primary_topic": "Unclassified",
-      "secondary_topic": "Needs Review",
-      "primary_topic_ko": "미분류",
-      "secondary_topic_ko": "분류 검토 필요",
-      "classification_confidence": 0.18,
-      "matched_terms": [],
-      "importance_score": 49,
-      "importance_label": "일반",
-      "importance_reason": "최신 자료 · 주요 연구 채널"
-    },
-    {
-      "external_id": "rss:openai-news:7686e777aa8296aa1571d7e9",
-      "type": "news",
-      "source": "OpenAI News",
-      "title": "The next generation of game development",
-      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-      "summary_ko": "OpenAI News가 공개한 소식으로, 미분류 분야의 분류 검토 필요 변화에 초점을 둡니다. 새로운 방법과 실험 결과, 실제 활용 가능성을 중심으로 핵심 내용을 살펴봅니다.",
-      "motivation_ko": "새 연구 결과나 시스템이 기존 접근법의 어떤 한계를 해결하며 실제 적용에 어떤 변화를 만드는지 확인할 필요가 있습니다.",
-      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 핵심 검증 대상은 제안된 접근법의 성능과 실제 적용 가능성입니다.",
-      "url": "https://openai.com/index/next-generation-game-development",
-      "published_at": "2026-12-21T05:44:00+00:00",
-      "date_label": "2026.12.21",
-      "authors": [],
-      "keywords": [
-        "Unclassified",
-        "Needs Review"
-      ],
-      "primary_topic": "Unclassified",
-      "secondary_topic": "Needs Review",
-      "primary_topic_ko": "미분류",
-      "secondary_topic_ko": "분류 검토 필요",
-      "classification_confidence": 0.18,
-      "matched_terms": [],
-      "importance_score": 49,
-      "importance_label": "일반",
-      "importance_reason": "최신 자료 · 주요 연구 채널"
-    },
-    {
-      "external_id": "rss:openai-news:8d12fe1fc95325c9ac779a82",
-      "type": "news",
-      "source": "OpenAI News",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "summary_ko": "OpenAI News가 공개한 소식으로, 미분류 분야의 분류 검토 필요 변화에 초점을 둡니다. 새로운 방법과 실험 결과, 실제 활용 가능성을 중심으로 핵심 내용을 살펴봅니다.",
-      "motivation_ko": "새 연구 결과나 시스템이 기존 접근법의 어떤 한계를 해결하며 실제 적용에 어떤 변화를 만드는지 확인할 필요가 있습니다.",
-      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 핵심 검증 대상은 제안된 접근법의 성능과 실제 적용 가능성입니다.",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "published_at": "2026-12-21T00:00:00+00:00",
-      "date_label": "2026.12.21",
-      "authors": [],
-      "keywords": [
-        "Unclassified",
-        "Needs Review"
-      ],
-      "primary_topic": "Unclassified",
-      "secondary_topic": "Needs Review",
-      "primary_topic_ko": "미분류",
-      "secondary_topic_ko": "분류 검토 필요",
-      "classification_confidence": 0.18,
-      "matched_terms": [],
-      "importance_score": 46,
-      "importance_label": "일반",
-      "importance_reason": "주요 연구 채널"
-    },
-    {
-      "external_id": "rss:openai-news:7bcfd617ed679f324479c874",
-      "type": "news",
-      "source": "OpenAI News",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "summary_ko": "OpenAI News가 공개한 소식으로, 미분류 분야의 분류 검토 필요 변화에 초점을 둡니다. 새로운 방법과 실험 결과, 실제 활용 가능성을 중심으로 핵심 내용을 살펴봅니다.",
-      "motivation_ko": "새 연구 결과나 시스템이 기존 접근법의 어떤 한계를 해결하며 실제 적용에 어떤 변화를 만드는지 확인할 필요가 있습니다.",
-      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 핵심 검증 대상은 제안된 접근법의 성능과 실제 적용 가능성입니다.",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "published_at": "2026-12-21T00:00:00+00:00",
-      "date_label": "2026.12.21",
-      "authors": [],
-      "keywords": [
-        "Unclassified",
-        "Needs Review"
-      ],
-      "primary_topic": "Unclassified",
-      "secondary_topic": "Needs Review",
-      "primary_topic_ko": "미분류",
-      "secondary_topic_ko": "분류 검토 필요",
-      "classification_confidence": 0.18,
-      "matched_terms": [],
-      "importance_score": 46,
-      "importance_label": "일반",
-      "importance_reason": "주요 연구 채널"
-    },
-    {
-      "external_id": "arxiv:2612.31368",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "A Graded Delegation Architecture for Agentic Commerce",
-      "summary": "Consumer agentic commerce places an autonomous agent between a person and an irreversible payment. Deployments that differ widely in financial exposure are described with one word, although the difference that matters lies in what the surrounding system will let the model commit. We derive an architecture for graded delegation. A deployment is located by three observable axes: decision authority, execution autonomy, and exception authority. The axes order deployments only partially, so two configurations that delegate more control on different axes remain incomparable; six canonical profiles mark recognizable points in that space. We develop three results over this model. First, a policy layer can be built that binds the human principal as well as the agent: widening is allowed only on a governance channel with a deliberate delay and an out-of-band authenticator, which bounds what an adversary obtains by deceiving the principal for less than that delay. Second, a delegation level can be stated as a conjunction of predicates over an issued token and a decision record, so that an auditor decides a level claim by issuing requests, reading logs, and injecting a deviation, against an operator that runs the code it publishes. Third, exception authority bounds the remedies admissible after an irreversible commitment independently of the bound on ordinary action; no single autonomy parameter orders the two. The design is derived one constraint at a time, each stated with the requirement it satisfies and the quality attribute it degrades. A testbed implementing the design certifies level claims, injects outages and deviations, measures the cost of enforcement, and compares four agent arms under live models.",
-      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 에이전트·도구 사용입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "에이전트가 계획을 세우고 외부 도구를 호출하는 과정에서 선택 오류가 연쇄적으로 커지고 장기 작업의 안정성이 떨어질 수 있습니다. 실제 환경으로 옮겼을 때 발생하는 성능 저하를 줄이는 것이 핵심 동기입니다.",
-      "contribution_ko": "이론적 분석과 검증 가능한 조건을 제시해 방법이 작동하는 범위와 한계를 설명합니다. 핵심 검증 대상은 에이전트·도구 사용의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.31368v1",
-      "published_at": "2026-12-20T11:42:11+00:00",
-      "date_label": "2026.12.20",
-      "authors": [
-        "Chi-Jen Wu",
-        "Yun-Chien Lin",
-        "Ying-Hsin Lu",
-        "Yi-Hsuan Wang"
-      ],
-      "keywords": [
-        "Foundation Models",
-        "Agents & Tool Use",
-        "agentic"
-      ],
-      "primary_topic": "Foundation Models",
-      "secondary_topic": "Agents & Tool Use",
-      "primary_topic_ko": "파운데이션 모델",
-      "secondary_topic_ko": "에이전트·도구 사용",
-      "classification_confidence": 0.74,
-      "matched_terms": [
-        "agentic"
-      ],
-      "importance_score": 71,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.32531",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "How Software Will Get So Reliable With Proof",
-      "summary": "This paper shows how prevalent program proof and testing complement one another to dramatically enhance software. Our theoretical foundations are couched in the terminology of soundness and completeness, with direct counterparts in bug detection precision and recall. Prevalent proof also opens exciting new opportunities for software engineering. We give initial results for genetic improvement, deep parameter optimisation and slicing to illustrate the transformative effects of formal proof on these software engineering techniques. Specifically, for the FastLZ compression utility, we were able to construct a proved space of 584 billion parameter settings using provable deep parameter optimisation, within which we obtained proved settings that yield 4.2% additional compression. Proof-preserving pre-post conditioned slicing deleted 39% of the code, all of which turned out to be semantically bound to performance characteristics rather than functionality. However, despite the considerable power of formal proof, we also show how testing is needed more than ever to overcome its remaining limitations. We highlight four semantic gaps that proof cannot reach but testing can. As a consequence, bugs may remain in production despite the presence of a certified formal proof, thereby necessitating further testing. We conclude with open problems for the research community setting out the exciting new research agenda of verification and testing for this rapidly emerging era of prevalent proof.",
-      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 에이전트·도구 사용입니다. 학습·추론 비용을 낮추면서 성능을 유지하거나 높이는 방법을 제안합니다.",
-      "motivation_ko": "에이전트가 계획을 세우고 외부 도구를 호출하는 과정에서 선택 오류가 연쇄적으로 커지고 장기 작업의 안정성이 떨어질 수 있습니다.",
-      "contribution_ko": "이론적 분석과 검증 가능한 조건을 제시해 방법이 작동하는 범위와 한계를 설명합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
-      "url": "https://arxiv.org/abs/2612.32531v1",
-      "published_at": "2026-12-19T19:42:46+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Mark Harman",
-        "Sacha-Élie Ayoun",
-        "Maya Bechler-Speicher",
-        "Pascal Kesseli",
-        "Ákos Hajdu",
-        "David Pichardie",
-        "Azalea Raad",
-        "Robert Rusch",
-        "Opale Sjöstedt",
-        "Martin Trojer",
-        "Zheng Zhao",
-        "Peter O'Hearn"
-      ],
-      "keywords": [
-        "Foundation Models",
-        "Agents & Tool Use",
-        "cs.AI"
-      ],
-      "primary_topic": "Foundation Models",
-      "secondary_topic": "Agents & Tool Use",
-      "primary_topic_ko": "파운데이션 모델",
-      "secondary_topic_ko": "에이전트·도구 사용",
-      "classification_confidence": 0.38,
-      "matched_terms": [
-        "cs.AI"
-      ],
-      "importance_score": 68,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.32529",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "PATH-GRPO: Placement-Aware Teacher Hinting for Data-Scarce Multi-Turn Agents",
-      "summary": "Training a language-model agent with reinforcement learning (RL) is hard when training tasks are few and most attempts fail. With so few tasks, a supervised warm start before RL has little to learn from. Group-relative methods such as GRPO learn from reward differences within a group of attempts, so a group in which every attempt fails gives no learning signal. Most existing hint methods for such groups study single-turn reasoning, where the hint can only go in the prompt. In a multi-turn agent, a hint can enter at any turn, so where it enters becomes a design choice. We introduce PATH-GRPO (Placement-Aware Teacher Hinting with GRPO). When every attempt fails, a teacher chooses a restart turn, reads the reference solution, and writes an insight that explains how to find the answer. The policy retries from that turn, and we remove the insight before the update (stripping), so that the update sees the same inputs as evaluation, where the policy gets no help. With only 90 AppWorld tasks and 45 TravelPlanner queries, PATH-GRPO improves over GRPO at both 4B and 9B, on AppWorld Test-Challenge scenario goal completion (+13.2 and +9.2 points) and TravelPlanner leaderboard test success (+29.1 and +4.5). Our extensive ablations show that placement matters: on the main metrics, placing the insight at a teacher-chosen restart turn scores higher than placing it in the prompt or at a random turn. For these turn-level retries, both stripping the insight and letting the insight-generator teacher read the reference solution also yield higher scores on these metrics.",
-      "summary_ko": "AI 시스템·평가 분야에 속하며 핵심 연구 주제는 평가·벤치마크입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "기존 지표가 실제 사용 능력과 실패 유형을 충분히 반영하지 못해 모델 간 공정한 비교가 어렵습니다.",
-      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 핵심 검증 대상은 평가·벤치마크의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.32529v1",
-      "published_at": "2026-12-19T19:39:28+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Shubhashis Roy Dipta",
-        "Xiaohu Xie",
-        "Daniel Bis",
-        "Lichao Wang",
-        "Benjamin Z. Yao"
-      ],
-      "keywords": [
-        "AI Systems & Evaluation",
-        "Evaluation & Benchmarks",
-        "evaluation",
-        "leaderboard"
-      ],
-      "primary_topic": "AI Systems & Evaluation",
-      "secondary_topic": "Evaluation & Benchmarks",
-      "primary_topic_ko": "AI 시스템·평가",
-      "secondary_topic_ko": "평가·벤치마크",
-      "classification_confidence": 0.674,
-      "matched_terms": [
-        "evaluation",
-        "leaderboard"
-      ],
-      "importance_score": 75,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.32523",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Evaluating the Resilience of Quantized DNN Models under Microscaling Data Formats",
-      "summary": "Microscaling (MX) data format is an emerging quantized precision representation in deep neural networks (DNNs) through block-wise shared scaling and low-bit element representations. While demonstrated to reduce memory and computation cost of DNNs, there is little study on the impact of soft errors on MX-quantized models. In this paper, we present MXEI, a soft error evaluation framework that enables systematic fault injection and resilience analysis for DNN models quantized with MX data formats. Using MXEI, we conduct large-scale bit flip fault injection experiments across six MX formats and twenty-one models spanning image classification, semantic segmentation, object detection, natural language understanding, and large language model workloads. Our results show that soft error resilience is strongly dependent on the numerical format. While MXFP8 can exhibit substantial degradation under increasing bit error rates, MXFP6 and MXINT8 consistently provide significantly stronger resilience than conventional FP16, BF16, and FP8 formats while maintaining competitive error-free performance. We further observe that numerical format has a stronger impact on resilience than model scale for the evaluated LLMs, and that component-level sensitivity becomes pronounced under vulnerable formats such as MXFP8. These findings demonstrate that numerical format selection is an important design dimension for jointly improving efficiency and reliability in quantized AI systems.",
-      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다.",
-      "contribution_ko": "여러 구성 요소를 연결한 시스템 또는 파이프라인을 구현해 실제 사용과 반복 실험이 가능한 형태로 제시합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
-      "url": "https://arxiv.org/abs/2612.32523v1",
-      "published_at": "2026-12-19T19:19:17+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Jinghao Wen",
-        "Ruixuan Wang",
-        "Xianglong Yu",
-        "Xun Jiao"
-      ],
-      "keywords": [
-        "Foundation Models",
-        "Language Models",
-        "language model",
-        "large language model"
-      ],
-      "primary_topic": "Foundation Models",
-      "secondary_topic": "Language Models",
-      "primary_topic_ko": "파운데이션 모델",
-      "secondary_topic_ko": "언어 모델",
-      "classification_confidence": 0.74,
-      "matched_terms": [
-        "language model",
-        "large language model",
-        "llm"
-      ],
-      "importance_score": 89,
-      "importance_label": "핵심",
-      "importance_reason": "급상승 주제 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.32521",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Don't Judge a Box by Its IoU: Truncation Breaks Segment Anything",
-      "summary": "Promptable segmentation models such as the Segment Anything Model (SAM) turn a prompt, often a bounding box, into an object mask. In practice the box comes from a human annotator, a detector or a vision-language model (VLM), and it is rarely perfect. Many methods therefore build on SAM to make it robust to such boxes. However, they often measure box error by its overlap (IoU) with the ground-truth box. This number can be the same for a box that adds background and one that cuts off part of the object. Here, we show that, at equal box IoU, the final mask depends on this difference, and that truncation is the most damaging error. Yet real prompters truncate far less often: on natural images they truncate at most 30% of their boxes, whereas the standard box perturbation used to evaluate methods such as Stable-SAM truncates 85%. Synthetic evaluation therefore overstates the gains of robust methods and can change their ranking. We instead fit a box generator on real boxes. Its boxes rank methods closer to human boxes than the standard perturbation does, and we use them to train a small head on a frozen SAM that adjusts the embedding of each box. Trained only on COCO and applied to SAM 2.1, it raises the mask IoU of truncating human boxes from 60.9 to 70.5 and of all human boxes from 76.8 to 80.1, above Stable-SAM even when it is retrained on our boxes, and with fewer good masks damaged.",
-      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 멀티모달 파운데이션 모델입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "텍스트·이미지·음성 간 표현을 정확히 정렬하고 서로 다른 입력을 근거 있게 결합하는 일이 여전히 어렵습니다.",
-      "contribution_ko": "이론적 분석과 검증 가능한 조건을 제시해 방법이 작동하는 범위와 한계를 설명합니다. 특히 안전성·강건성·신뢰성 측면의 실패를 줄이는 데 기여합니다.",
-      "url": "https://arxiv.org/abs/2612.32521v1",
-      "published_at": "2026-12-19T19:17:36+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Simon Ravé",
-        "Pejman Rasti",
-        "David Rousseau"
-      ],
-      "keywords": [
-        "Foundation Models",
-        "Multimodal Foundation Models",
-        "vision-language",
-        "vlm"
-      ],
-      "primary_topic": "Foundation Models",
-      "secondary_topic": "Multimodal Foundation Models",
-      "primary_topic_ko": "파운데이션 모델",
-      "secondary_topic_ko": "멀티모달 파운데이션 모델",
-      "classification_confidence": 0.674,
-      "matched_terms": [
-        "vision-language",
-        "vlm"
-      ],
-      "importance_score": 67,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.32519",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Money, Deficits and Inflation in Argentina: Evidence from Bayesian Networks",
-      "summary": "Inflation remains one of the main macroeconomic problems in many emerging economies. Argentina is a paradigmatic case, with persistently high inflation over the past two decades and an unresolved debate on its causes. Two views dominate this debate: one regards inflation as an essentially monetary phenomenon, while the other places its origin in fiscal deficits and their monetary financing. This paper proposes a new framework to contrast competing theories of inflation using Bayesian networks. Each theory is represented as a directed acyclic graph that encodes the relationships it postulates and is confronted with the structure learned from the data, without imposing a functional form or a causal ordering a priori. To adapt this framework to macroeconomic time series, we develop extensions for inference under serial dependence and for lagged variables, and introduce a directional arc strength measure that assesses how stable the orientation of each link is. We apply the framework to monthly data over 2003-2024. The data support the fiscal monetization channel and a role for real money balances through inflation expectations, whereas the direct money-inflation link is directionally fragile and external channels act as consequences rather than drivers of inflation. Once lags are included, inertia emerges as the most robust feature of price dynamics. These results suggest that ending the monetary financing of deficits is necessary but not sufficient for disinflation, which also requires anchoring expectations and breaking inflation inertia.",
-      "summary_ko": "학습 방법·이론 분야에 속하며 핵심 연구 주제는 인과·확률 모델입니다. 모델의 안전성, 신뢰성 및 예상하지 못한 입력에 대한 대응을 분석합니다.",
-      "motivation_ko": "상관관계만으로는 개입 효과와 불확실성을 설명하기 어려워 인과적 추론이 필요합니다.",
-      "contribution_ko": "새 모델·학습법 또는 프레임워크를 제안하고 기존 접근법과의 실험 비교를 통해 효과를 검증합니다. 특히 안전성·강건성·신뢰성 측면의 실패를 줄이는 데 기여합니다.",
-      "url": "https://arxiv.org/abs/2612.32519v1",
-      "published_at": "2026-12-19T19:15:39+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Daniela Agostina Gonzalez",
-        "Rodrigo García Arancibia",
-        "Ricardo Luis Descalzi"
-      ],
-      "keywords": [
-        "Learning & Theory",
-        "Causal & Probabilistic",
-        "bayesian"
-      ],
-      "primary_topic": "Learning & Theory",
-      "secondary_topic": "Causal & Probabilistic",
-      "primary_topic_ko": "학습 방법·이론",
-      "secondary_topic_ko": "인과·확률 모델",
-      "classification_confidence": 0.74,
-      "matched_terms": [
-        "bayesian"
-      ],
       "importance_score": 55,
-      "importance_label": "주목",
-      "importance_reason": "신규 논문 · 주요 연구 채널"
-    },
-    {
-      "external_id": "arxiv:2612.32518",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Robustness After Specialization: Installing Adversarial Robustness in Speech Foundation Model Descendants",
-      "summary": "Speech foundation models are often specialized into task-specific descendants before adversarial robustness becomes a deployment requirement. We study post-hoc robustness installation: can robustness learned once at a foundation backbone be installed into an already fine-tuned descendant without downstream labels, the original fine-tuning pipeline, per-descendant adversarial training, or additional inference-time computation? From unlabeled source audio, we learn a task-agnostic backbone update $Δ_{\\mathrm{rob}}$. It reduces adversarial representation drift while explicitly minimizing clean-representation changes. For each descendant, we add the same update at a fixed, untuned scale. We then freeze the patched encoder and realign its linear readout on clean unlabeled audio. We evaluate three backbones on five speech tasks, producing 15 descendants through full encoder fine-tuning. With one shared update per backbone, seven-attack robust accuracy improves by 48.7 percentage points on average across the 12 classification descendants. The worst-task clean-accuracy loss is 7.3 percentage points. The method recovers 79.5% of the task-specific classification AT gain. Evaluation attacks the exact installed model, including with adaptive white-box attacks. Our analysis measures transferred representation stability and relates the remaining adversarial drift to downstream decision margins via an attack-relative sufficient criterion.",
-      "summary_ko": "신뢰할 수 있는 AI 분야에 속하며 핵심 연구 주제는 강건성·보안입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "적대적 입력과 분포 변화, 프롬프트 주입 상황에서 성능과 보안이 급격히 저하될 수 있습니다. 실제 환경으로 옮겼을 때 발생하는 성능 저하를 줄이는 것이 핵심 동기입니다.",
-      "contribution_ko": "여러 구성 요소를 연결한 시스템 또는 파이프라인을 구현해 실제 사용과 반복 실험이 가능한 형태로 제시합니다. 특히 안전성·강건성·신뢰성 측면의 실패를 줄이는 데 기여합니다.",
-      "url": "https://arxiv.org/abs/2612.32518v1",
-      "published_at": "2026-12-19T19:14:14+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Aref Mousavi",
-        "Raoof Zare Moayedi",
-        "Amirparsa Safari",
-        "Kiarash Kiani Feriz",
-        "Shahab Sherafat",
-        "Mohammad Sabokrou",
-        "Mohammad Hossein Rohban"
-      ],
-      "keywords": [
-        "Trustworthy AI",
-        "Robustness & Security",
-        "adversarial",
-        "robustness"
-      ],
-      "primary_topic": "Trustworthy AI",
-      "secondary_topic": "Robustness & Security",
-      "primary_topic_ko": "신뢰할 수 있는 AI",
-      "secondary_topic_ko": "강건성·보안",
-      "classification_confidence": 0.869,
-      "matched_terms": [
-        "adversarial",
-        "robustness"
-      ],
-      "importance_score": 57,
-      "importance_label": "주목",
-      "importance_reason": "신규 논문 · 주요 연구 채널"
-    },
-    {
-      "external_id": "arxiv:2612.32516",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "PPlug with Behavioral Vectors: Time-Aware Individual Simulation Beyond Static Personas",
-      "summary": "Predicting how people respond to a product, offer, or message is attempted with persona prompting, silicon sampling, synthetic populations, interview twins, fine-tuned LLMs, ensembles, and persona embeddings such as PPlug. We unify these paradigms by what the simulator holds about each person at request time and establish four information-theoretic limits: static descriptors pay excess log-loss of at least I(Y; H_t | X, Z) and cannot separate behaviorally distinct segments with matching profiles; plurality voting over independent draws from a uniquely moded distribution asymptotically imposes a fidelity floor bounded below by the minimum mean absolute deviation; time-agnostic pooling and content-only attention degrade under drift while recursive filters stay bounded at constant cost; and recursive posteriors close the gap, reducing to exponential statistics in conjugate cases. We introduce PPlug with behavioral vectors (PPlug-BV), pairing PPlug's frozen LM and modular separation with a multi-scale, time-aware behavioral vector. Across three real-world logs (coupon campaigns, a 200,039-customer SMS study, and short video), PPlug-BV+ beats frozen, persona, PPlug-variant, and in-context simulators across every domain (10 of 12 comparisons separated on all 5 splits), and plain PPlug-BV leads all four on average. While evaluated simulators match aggregate rates within 2 points, top-tenth coupon redemption reaches 49.9% for PPlug-BV+ vs 31.1% for persona prompting and 30.0% for our PPlug baseline (within-campaign/stimulus AUC 0.813, 0.780, 0.695 vs 0.654, 0.577, 0.519). On 500-row coupon and 1,500-row video splits vs five Dec 2026 frontier models, tested personas add no gain; with matched prior summaries, flagships trail PPlug-BV+ by 0.040-0.052 nats on coupons (Astra W-AUC 0.833 vs 0.824), and 32-event models trail by 0.006-0.014 on video (Astra, Opus 5.5 separated).",
-      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 새로운 방법과 실험 결과, 실제 활용 가능성을 중심으로 핵심 내용을 살펴봅니다.",
-      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다. 실제 환경으로 옮겼을 때 발생하는 성능 저하를 줄이는 것이 핵심 동기입니다.",
-      "contribution_ko": "이론적 분석과 검증 가능한 조건을 제시해 방법이 작동하는 범위와 한계를 설명합니다. 핵심 검증 대상은 언어 모델의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.32516v1",
-      "published_at": "2026-12-19T19:09:42+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Sai Dhruv",
-        "Ankit Das"
-      ],
-      "keywords": [
-        "Foundation Models",
-        "Language Models",
-        "llm"
-      ],
-      "primary_topic": "Foundation Models",
-      "secondary_topic": "Language Models",
-      "primary_topic_ko": "파운데이션 모델",
-      "secondary_topic_ko": "언어 모델",
-      "classification_confidence": 0.58,
-      "matched_terms": [
-        "llm"
-      ],
-      "importance_score": 88,
-      "importance_label": "핵심",
-      "importance_reason": "급상승 주제 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.32512",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Interactive effects of seasonal-demand characteristics on manufacturing systems",
-      "summary": "In this paper, we identify different characteristics of seasonal demands and analyze their impact on manufacturing systems. In particular, we consider a single-stage production facility that has flexibility to adjust its production rates or inventory target levels. Using Markov decision process formulation, we analyze a model that minimizes the total cost under infinite horizon discounted and average cost criteria. Through extensive numerical studies, we reveal several insights related to the individual and joint impact of seasonal demand characteristics that are of practical interests to manufacturers.",
-      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 에이전트·도구 사용입니다. 새로운 방법과 실험 결과, 실제 활용 가능성을 중심으로 핵심 내용을 살펴봅니다.",
-      "motivation_ko": "에이전트가 계획을 세우고 외부 도구를 호출하는 과정에서 선택 오류가 연쇄적으로 커지고 장기 작업의 안정성이 떨어질 수 있습니다.",
-      "contribution_ko": "여러 구성 요소를 연결한 시스템 또는 파이프라인을 구현해 실제 사용과 반복 실험이 가능한 형태로 제시합니다. 핵심 검증 대상은 에이전트·도구 사용의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.32512v1",
-      "published_at": "2026-12-19T19:07:13+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Sanket Bhat",
-        "Ananth Krishnamurthy"
-      ],
-      "keywords": [
-        "Foundation Models",
-        "Agents & Tool Use",
-        "cs.AI"
-      ],
-      "primary_topic": "Foundation Models",
-      "secondary_topic": "Agents & Tool Use",
-      "primary_topic_ko": "파운데이션 모델",
-      "secondary_topic_ko": "에이전트·도구 사용",
-      "classification_confidence": 0.38,
-      "matched_terms": [
-        "cs.AI"
-      ],
-      "importance_score": 68,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.32508",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "RACER2: Proving AI Kernels Equivalent Across Hardware Vendors",
-      "summary": "AI kernels are increasingly written for diverse accelerators, such as AMD GPUs and AWS Trainium, and increasingly by AI agents. Both trends make kernel bugs more likely and harder to catch. The standard check, differential testing, compares a kernel's outputs with those of a reference kernel within a tolerance. Across hardware, this tolerance must absorb benign numeric differences; as a result, it hides small bugs, misses inputs that no one sampled, and cannot tell a bug from a rounding difference. This paper presents Racer2, which replaces differential testing with symbolic equivalence checking across hardware. Racer2 builds on two insights: today's LLMs use a small set of operators, and kernels for very different chips agree at the level of mathematical expressions. Racer2 runs each kernel with a symbolic executor for its chip (PTX, AMDGPU LLVM IR, or Trainium's NISA MLIR), and all executors build one shared expression graph that is exact, canonical, and hash-consed. Data-dependent decisions are resolved concolically, and each output equality is decided by a split prover that divides the work between Z3 and SymPy. Racer2 has found 13 new bugs in AMD's official GPU kernel repositories and AWS's official Trainium NKI-library.",
-      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다.",
-      "contribution_ko": "실험과 분석을 통해 기존 접근법의 동작 특성을 설명하고 개선 가능성을 뒷받침하는 근거를 제공합니다. 핵심 검증 대상은 언어 모델의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.32508v1",
-      "published_at": "2026-12-19T19:04:15+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Tuan Truong Vu",
-        "Zhen Zhang",
-        "Haoze Wu",
-        "Jun Wu",
-        "Cheng Tan"
-      ],
-      "keywords": [
-        "Foundation Models",
-        "Language Models",
-        "llm"
-      ],
-      "primary_topic": "Foundation Models",
-      "secondary_topic": "Language Models",
-      "primary_topic_ko": "파운데이션 모델",
-      "secondary_topic_ko": "언어 모델",
-      "classification_confidence": 0.58,
-      "matched_terms": [
-        "llm"
-      ],
-      "importance_score": 88,
-      "importance_label": "핵심",
-      "importance_reason": "급상승 주제 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.32505",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "KQS: Kernel Quantile-Coordinate Scenario Laws for Long-Horizon Forecasting",
-      "summary": "Lead-wise quantiles describe plausible values at each future time without specifying which values occur together. We developed Kernel-Quantile Scenarios (KQS) to learn 64 weighted paths through a frozen forecaster's quantile field while preserving its median exactly. At 720 steps, KQS gained 0.869 Energy skill points over a matched Gaussian decoder using the same quantile map, a 0.862% mean within-dataset loss reduction. The Energy difference against the full-quantile numerical decoder remained unresolved. To isolate temporal ordering, we held the lead-wise values and masses fixed. KQS then improved Energy by 3.580 points and Variogram by 5.469 over persistent ranks. On a shared carrier grid, KQS also improved Variogram over learned Gaussian ordering on all eight datasets in the primary panel, while the Energy difference was unresolved. Together, these experiments showed that fitted values and temporal ordering each contribute to compact joint forecasts and provided a basis for testing forecasts of long-horizon path events.",
-      "summary_ko": "학습 방법·이론 분야에 속하며 핵심 연구 주제는 일반 머신러닝입니다. 학습·평가용 데이터의 구성과 품질, 활용 방법을 핵심적으로 살펴봅니다.",
-      "motivation_ko": "새로운 데이터 분포에서도 성능이 유지되고 학습 결과를 재현할 수 있는 일반화가 핵심 과제입니다.",
-      "contribution_ko": "새 데이터셋 또는 데이터 구성 절차를 제시해 학습과 평가에 사용할 수 있는 재현 가능한 기반을 넓힙니다. 핵심 검증 대상은 일반 머신러닝의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.32505v1",
-      "published_at": "2026-12-19T18:57:54+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Anurup Naskar",
-        "Pritthijit Nath",
-        "Paramita Koley",
-        "Niloy Ganguly"
-      ],
-      "keywords": [
-        "Learning & Theory",
-        "General Machine Learning",
-        "cs.LG"
-      ],
-      "primary_topic": "Learning & Theory",
-      "secondary_topic": "General Machine Learning",
-      "primary_topic_ko": "학습 방법·이론",
-      "secondary_topic_ko": "일반 머신러닝",
-      "classification_confidence": 0.38,
-      "matched_terms": [
-        "cs.LG"
-      ],
-      "importance_score": 73,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.32502",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Caladan: Multimodal 3D World Generation",
-      "summary": "Realistic 3D world simulation is essential for scalable, closed-loop robot learning. We present Caladan, a multimodal 3D world generator which unifies 3D generation and native sensor rendering in unbounded environments. Caladan generates a coarse scene representation composed of geometry and sensor attributes via latent-free flow matching, then lifts this into 3D Gaussians in a single feed-forward pass, trained adversarially in the union of all sensor domains. The resulting representation supports photorealistic camera and LiDAR rendering with view-dependent intensity and ray-drop. Caladan performs controllable generation of unbounded indoor and outdoor environments across multiple data modalities. By jointly generating scene structure and sensor appearance, Caladan addresses fundamental limitations of existing approaches that recover appearance through inverse rendering, generate observations exclusively in sensor space, or decouple 3D geometry generation from sensor rendering. Experiments on real-world indoor and outdoor datasets show that Caladan outperforms conditional scene generators and dedicated LiDAR generators across image and LiDAR metrics, matches multi-camera video models in realism with higher geometric consistency, and generates scenes up to an order of magnitude faster.",
-      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 멀티모달 파운데이션 모델입니다. 학습·평가용 데이터의 구성과 품질, 활용 방법을 핵심적으로 살펴봅니다.",
-      "motivation_ko": "텍스트·이미지·음성 간 표현을 정확히 정렬하고 서로 다른 입력을 근거 있게 결합하는 일이 여전히 어렵습니다. 실제 환경으로 옮겼을 때 발생하는 성능 저하를 줄이는 것이 핵심 동기입니다.",
-      "contribution_ko": "새 데이터셋 또는 데이터 구성 절차를 제시해 학습과 평가에 사용할 수 있는 재현 가능한 기반을 넓힙니다. 특히 안전성·강건성·신뢰성 측면의 실패를 줄이는 데 기여합니다.",
-      "url": "https://arxiv.org/abs/2612.32502v1",
-      "published_at": "2026-12-19T18:55:11+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Amogh Joshi",
-        "Julian Ost",
-        "Felix Heide"
-      ],
-      "keywords": [
-        "Foundation Models",
-        "Multimodal Foundation Models",
-        "multimodal"
-      ],
-      "primary_topic": "Foundation Models",
-      "secondary_topic": "Multimodal Foundation Models",
-      "primary_topic_ko": "파운데이션 모델",
-      "secondary_topic_ko": "멀티모달 파운데이션 모델",
-      "classification_confidence": 0.74,
-      "matched_terms": [
-        "multimodal"
-      ],
-      "importance_score": 67,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.32501",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Learning Mean-field Games of Optimal Stopping via Entropy Regularization",
-      "summary": "Many problems in economics, finance, and operations research involve deciding when to stop a stochastic process, under limited model knowledge and competition from other agents. We study continuous-time mean-field games of optimal stopping algorithmically, using the entropy regularization. First, the regularization yields Lipschitz continuity of the best-response map and its contractivity when the interaction is weak relative to the temperature. Second, we develop actor-critic and direct boundary methods for learning equilibria from observed paths and rewards. The latter, a new approach to free-boundary learning, minimizes the residual of an integral condition, with gradients computed via Malliavin calculus. Third, we establish convergence rates: in the contractive case, best-response iteration and the fictitious play converge exponentially and polynomially, respectively; in the Lasry-Lions monotone regime, fictitious play achieves $O(n^{-1})$ exploitability and $O(n^{-1/2})$ strategy error. These rates quantify how best-response errors affect equilibrium learning. Numerically, direct boundary learning reduces exploitability faster than actor-critic.",
-      "summary_ko": "학습 방법·이론 분야에 속하며 핵심 연구 주제는 일반 머신러닝입니다. 에이전트의 계획, 도구 선택과 실행 과정의 정확성·안정성을 살펴봅니다.",
-      "motivation_ko": "새로운 데이터 분포에서도 성능이 유지되고 학습 결과를 재현할 수 있는 일반화가 핵심 과제입니다.",
-      "contribution_ko": "이론적 분석과 검증 가능한 조건을 제시해 방법이 작동하는 범위와 한계를 설명합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
-      "url": "https://arxiv.org/abs/2612.32501v1",
-      "published_at": "2026-12-19T18:52:30+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Jodi Dianetti",
-        "Roxana Dumitrescu",
-        "Giorgio Ferrari",
-        "Renyuan Xu"
-      ],
-      "keywords": [
-        "Learning & Theory",
-        "General Machine Learning",
-        "cs.LG"
-      ],
-      "primary_topic": "Learning & Theory",
-      "secondary_topic": "General Machine Learning",
-      "primary_topic_ko": "학습 방법·이론",
-      "secondary_topic_ko": "일반 머신러닝",
-      "classification_confidence": 0.38,
-      "matched_terms": [
-        "cs.LG"
-      ],
-      "importance_score": 73,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.32499",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Spend Bits Where the Renderer Looks: Observability-Guided Rate-Distortion Optimization for Dynamic Gaussian Splatting Compression",
-      "summary": "Compressing a trained dynamic Gaussian representation requires understanding both how parameter perturbations affect rendered images and when a primitive's contribution can be transferred to a persistent substitute. We introduce ORDO-GS (Observability-guided Rate-Distortion Optimization), a post-training compression framework informed by render-space observability, a diagnostic measure of the expected sensitivity of rendered images to parameter perturbations. Our analysis identifies a pronounced storage-observability mismatch: positions occupy little storage but require high precision to preserve rendering quality, whereas appearance dominates storage and can be compressed more aggressively. ORDO-GS combines render-aware structural reduction with subsequent attribute-specific compression. Structural reduction combines reconstruction-aware importance with trajectory compatibility to determine which primitives to retain and which contributions to transfer. Persistent co-location motivates complementary prune-only and unified delete-merge reduction branches, selected by a lightweight no-fine-tuning probe. For attribute compression, we derive a position-precision prior from a local render-distortion model and adopt channel-specific compact representations for temporal and appearance attributes. At matched primitive counts, ORDO-GS outperforms OMG4 by 0.30 dB while reducing storage by 12.6% on N3DV, and by 0.80 dB with 2.9% less storage on SelfCap. ORDO-GS also transfers to Ex4DGS and shared-deformation representations, including 4DGS and Swift4D, with consistent rate-distortion improvements. Project page: https://sim233.github.io/ORDO-GS/.",
-      "summary_ko": "비전·생성 미디어 분야에 속하며 핵심 연구 주제는 3D·공간 지능입니다. 학습·추론 비용을 낮추면서 성능을 유지하거나 높이는 방법을 제안합니다.",
-      "motivation_ko": "제한된 관측만으로 3차원 구조와 공간 관계를 복원할 때 기하학적 오류와 일반화 문제가 발생합니다.",
-      "contribution_ko": "새 모델·학습법 또는 프레임워크를 제안하고 기존 접근법과의 실험 비교를 통해 효과를 검증합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
-      "url": "https://arxiv.org/abs/2612.32499v1",
-      "published_at": "2026-12-19T18:48:54+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Simo Zhu",
-        "Hengyu Zhou",
-        "Hao Pan",
-        "Weikai Chen",
-        "Hui Zhang",
-        "Bin Wang"
-      ],
-      "keywords": [
-        "Vision & Generative Media",
-        "3D & Spatial",
-        "gaussian splatting"
-      ],
-      "primary_topic": "Vision & Generative Media",
-      "secondary_topic": "3D & Spatial",
-      "primary_topic_ko": "비전·생성 미디어",
-      "secondary_topic_ko": "3D·공간 지능",
-      "classification_confidence": 0.74,
-      "matched_terms": [
-        "gaussian splatting"
-      ],
-      "importance_score": 55,
-      "importance_label": "주목",
-      "importance_reason": "신규 논문 · 주요 연구 채널"
-    },
-    {
-      "external_id": "arxiv:2612.32498",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Aligning Parallel Literary Texts: Construction and Evaluation of a Marathi--English Corpus",
-      "summary": "Independently digitized literary texts can differ in numbering and segmentation, making verse identifiers unreliable keys for parallel corpus construction. We present a Marathi--English resource with 8,824 human-resolved verse-to-passage links, occurrence-specific target identifiers, and explicit coverage labels. We evaluate how numbering, query representation, and alignment procedure affect correspondence recovery. With shared Qwen embeddings, global dynamic programming (DP) and restricted Vecalign reach 97.98% and 98.18% exact-link recall, compared with 23.65% for verse-number matching. With LaBSE, DP and restricted Bertalign reach 98.33% and 97.96%, respectively. Modern Marathi explanations improve Qwen-based alignment, while translating them provides no demonstrated additional benefit for DP. A fixed-hypothesis reference-substitution analysis finds large score changes with a weak heuristic, but differences below 0.09 chrF points with DP and Vecalign on a common subset. The resource comprises correspondence metadata, text-free vector benchmarks, and software for reproducing alignment experiments.",
-      "summary_ko": "AI 시스템·평가 분야에 속하며 핵심 연구 주제는 평가·벤치마크입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "기존 지표가 실제 사용 능력과 실패 유형을 충분히 반영하지 못해 모델 간 공정한 비교가 어렵습니다.",
-      "contribution_ko": "새 데이터셋 또는 데이터 구성 절차를 제시해 학습과 평가에 사용할 수 있는 재현 가능한 기반을 넓힙니다. 특히 안전성·강건성·신뢰성 측면의 실패를 줄이는 데 기여합니다.",
-      "url": "https://arxiv.org/abs/2612.32498v1",
-      "published_at": "2026-12-19T18:47:04+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Hrishikesh Terdalkar",
-        "Vinda Terdalkar",
-        "Rajesh Terdalkar"
-      ],
-      "keywords": [
-        "AI Systems & Evaluation",
-        "Evaluation & Benchmarks",
-        "benchmark",
-        "evaluation"
-      ],
-      "primary_topic": "AI Systems & Evaluation",
-      "secondary_topic": "Evaluation & Benchmarks",
-      "primary_topic_ko": "AI 시스템·평가",
-      "secondary_topic_ko": "평가·벤치마크",
-      "classification_confidence": 0.792,
-      "matched_terms": [
-        "benchmark",
-        "evaluation"
-      ],
-      "importance_score": 76,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.32497",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Infinite from finite: Recursive basis networks",
-      "summary": "Depth is a fundamental axis of neural scaling, yet deep neural networks typically obtain deeper computation by stacking more parameterized layers, tightly coupling functional depth to parameter depth. In this paper, we explore a new route to neural scaling, where functional depth grows through synthesis from a finite parameter reservoir. We propose \\textbf{Recursive Basis Networks (RBNs)}, which achieve \\textit{dynamic functional synthesis} by recursively recomposing a shared basis dictionary through input-conditioned states. This enables RBNs to synthesize heterogeneous functional transformations without layer-specific parameters, turning depth into a runtime-controllable dimension while keeping the transformation parameter budget fixed. Therefore, RBNs transform parameter accumulation into functional composition, yielding a large compositional space from finite primitives. Across diverse approximation and representation-learning settings, RBNs demonstrate the effectiveness of dynamic functional synthesis, with strong expressivity, parameter efficiency, and flexible depth scaling. These results establish it as a general principle for deriving expandable functional complexity from finite parameterization. Our code will be released on our \\href{https://github.com/YutingHe-list/pyRBN}{website}.",
-      "summary_ko": "학습 방법·이론 분야에 속하며 핵심 연구 주제는 일반 머신러닝입니다. 환경을 인식하고 행동을 계획·제어하는 로봇 지능의 성능을 다룹니다.",
-      "motivation_ko": "새로운 데이터 분포에서도 성능이 유지되고 학습 결과를 재현할 수 있는 일반화가 핵심 과제입니다.",
-      "contribution_ko": "새 모델·학습법 또는 프레임워크를 제안하고 기존 접근법과의 실험 비교를 통해 효과를 검증합니다. 핵심 검증 대상은 일반 머신러닝의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.32497v1",
-      "published_at": "2026-12-19T18:45:43+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Yuting He",
-        "Shuo Li"
-      ],
-      "keywords": [
-        "Learning & Theory",
-        "General Machine Learning",
-        "neural network"
-      ],
-      "primary_topic": "Learning & Theory",
-      "secondary_topic": "General Machine Learning",
-      "primary_topic_ko": "학습 방법·이론",
-      "secondary_topic_ko": "일반 머신러닝",
-      "classification_confidence": 0.58,
-      "matched_terms": [
-        "neural network"
-      ],
-      "importance_score": 75,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.32494",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Knowing the Patient Before Treating: ICU Foundation Models Built on Medical History",
-      "summary": "Clinical care begins with history taking, yet existing ICU foundation models treat bedside prediction as anonymous signal processing and show how unstable a patient is rather than who is in the bed. We introduce the UCI Health ICU Foundation Model (UCI ICU FM), a complete end-to-end ICU foundation model trained on unbroken emergency-to-ICU records from 18,886 adults. Built on the UCI Health Critical Care dataset, UCI ICU FM structures pre-admission history from clinical text and coded data without treating missingness as negation and models continuous physiology and treatments to establish proactive prescribing, selective restraint, and early foresight. When bedside monitors stay silent, proactive prescribing catches needed treatments ahead of ordering even without the defining diagnosis, infers hospital care directly from chronic illness without home drug lists or priors, cuts ICU false alarms, and flags post-medication complications. Rather than imposing blanket bans, selective restraint suppresses high-risk contraindications, holds back hazardous first-line drugs during substitute therapy while preserving appropriate prescribing where clinicians routinely co-prescribe, and separates chronic baselines from acute crises at abnormal labs. Before vital signs fail, early foresight flags early vasopressor need, cardiac arrest, and death at arrival even from incomplete history or pre-arrival EHR records. Over the first 24 hours from arrival, patient history also prevents persistent drug misses and contraindicated prompts that neither continuous monitoring nor incomplete-history retraining can fix. Built on this single-center cohort, UCI ICU FM shows strong generalization and works well across 208 external hospitals even without fine-tuning. Without knowing who the patient is, no ICU foundation model can deliver safe critical care.",
-      "summary_ko": "과학·산업 응용 분야에 속하며 핵심 연구 주제는 생명과학·헬스케어입니다. 학습·평가용 데이터의 구성과 품질, 활용 방법을 핵심적으로 살펴봅니다.",
-      "motivation_ko": "임상·생물 데이터의 희소성 및 기관 간 차이 때문에 높은 정확도와 안전한 일반화가 요구됩니다.",
-      "contribution_ko": "새 데이터셋 또는 데이터 구성 절차를 제시해 학습과 평가에 사용할 수 있는 재현 가능한 기반을 넓힙니다. 특히 새로운 데이터와 환경으로의 일반화 성능을 검증하는 데 초점을 둡니다.",
-      "url": "https://arxiv.org/abs/2612.32494v1",
-      "published_at": "2026-12-19T18:42:59+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Guangyi Zhang",
-        "Jana Lipkova",
-        "Theodore Pak",
-        "Amir Rahmani"
-      ],
-      "keywords": [
-        "Science & Applications",
-        "Biology & Healthcare",
-        "clinical"
-      ],
-      "primary_topic": "Science & Applications",
-      "secondary_topic": "Biology & Healthcare",
-      "primary_topic_ko": "과학·산업 응용",
-      "secondary_topic_ko": "생명과학·헬스케어",
-      "classification_confidence": 0.58,
-      "matched_terms": [
-        "clinical"
-      ],
-      "importance_score": 54,
-      "importance_label": "주목",
-      "importance_reason": "신규 논문 · 주요 연구 채널"
-    },
-    {
-      "external_id": "arxiv:2612.32490",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Do Compress, Feel Uncompressed: Aggressive Communication Compression via Double Momentum",
-      "summary": "Gradient compression is the standard remedy for the communication bottleneck of distributed training, but it comes at a price that never fades. An unbiased compressor with variance parameter $ω$ inflates the leading term of compressed SGD by a factor of $\\sqrt{1+ω}$, so every bit saved per round is paid back in additional rounds. We show that this price is a consequence of what is being compressed. The noise of an unbiased compressor is proportional to the norm of its input. A stochastic gradient has a norm of order $σ$ even at the optimum, whereas the estimator of $μ^2$-SGD, a double-momentum method that couples Anytime averaging with STORM, has an error that decays as $1/t$ and a norm that vanishes at the optimum. We propose Compressed $μ^2$-SGD, in which every worker compresses its own $μ^2$-SGD estimator and sends a single compressed vector per round, without error feedback or control variates. For smooth convex problems with $M$ workers and $N=MT$ samples, we prove that $ω$ enters only lower-order terms. The method keeps the optimal $O(1/\\sqrt{N})$ rate with compression as aggressive as $ω=Θ(\\sqrt{N})$ and as many as $M=Θ(\\sqrt{N})$ workers. For heterogeneous data, where the local estimators no longer vanish at the optimum, we introduce anchored compression. Workers compress only the change of their estimator since a periodic full-precision anchor, and the leading term becomes free of both $ω$ and the heterogeneity. Experiments on MNIST, CIFAR-10 and Tiny ImageNet demonstrate the benefit of our approach.",
-      "summary_ko": "AI 시스템·평가 분야에 속하며 핵심 연구 주제는 인프라·하드웨어입니다. 환경을 인식하고 행동을 계획·제어하는 로봇 지능의 성능을 다룹니다.",
-      "motivation_ko": "대규모 학습과 서빙에서 통신·메모리 병목이 비용과 처리량을 제한합니다.",
-      "contribution_ko": "새 모델·학습법 또는 프레임워크를 제안하고 기존 접근법과의 실험 비교를 통해 효과를 검증합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
-      "url": "https://arxiv.org/abs/2612.32490v1",
-      "published_at": "2026-12-19T18:39:56+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Roey Iosub",
-        "Kfir Y. Levy"
-      ],
-      "keywords": [
-        "AI Systems & Evaluation",
-        "Infrastructure & Hardware",
-        "distributed training"
-      ],
-      "primary_topic": "AI Systems & Evaluation",
-      "secondary_topic": "Infrastructure & Hardware",
-      "primary_topic_ko": "AI 시스템·평가",
-      "secondary_topic_ko": "인프라·하드웨어",
-      "classification_confidence": 0.58,
-      "matched_terms": [
-        "distributed training"
-      ],
-      "importance_score": 54,
-      "importance_label": "주목",
-      "importance_reason": "신규 논문 · 주요 연구 채널"
-    },
-    {
-      "external_id": "arxiv:2612.32483",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Modeling Temporal and Semantic Contradictions in Bangla YouTube Clickbait",
-      "summary": "Clickbait detection is well studied for text headlines and, more recently, for static thumbnail article pairs. Yet no earlier work asks whether a video's own progression over time gives away a lie, and no one has directly weighed a visual timeline signal against a speech based one for a low resource language. We close this gap with two matched architecture systems for Bangla YouTube clickbait detection. VTCF pairs a title encoder (BanglaBERT) with a Vision Transformer that reads three frames sampled over time, hook, context, and delivery, fusing them through cross modal attention and training in part on a new Temporal Divergence Score (TDS) that captures how much the hook and delivery frames differ. SemanticVTCF, on the other hand, compares the title against an LLM generated summary of the full spoken transcript, guided by an analogous Semantic Divergence Score (SDS). The results make a clear case for looking at video, not just text: VTCF reaches F1=0.9963 on our held out test set, matching a vision only version and comfortably beating a text only baseline (F1=0.9851). The gap widens on a small, deliberately hard subset of videos where the text only model is confidently wrong: VTCF recovers 100% of the cases it can evaluate, while SemanticVTCF manages only 64%. A manual read of the failures traces this gap to one root cause: LLM summarization flattens speech into a neutral register, washing out exactly the production style cues, banners, B roll editing, and channel branding, that visual modeling picks up on directly. This paper presents a comprehensive verification pass, including leakage screening, an isolated title only control, and manual inspection of model inputs. The code is available at: https://github.com/KraKEn-bit/Multi-Modal-Clickbait-Analysis.",
-      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다.",
-      "contribution_ko": "여러 구성 요소를 연결한 시스템 또는 파이프라인을 구현해 실제 사용과 반복 실험이 가능한 형태로 제시합니다. 핵심 검증 대상은 언어 모델의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.32483v1",
-      "published_at": "2026-12-19T18:26:39+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Rafsan Kabir Taaseen",
-        "Mueej Al Basit",
-        "Mahfuz Kamal Sohan",
-        "Mehedi Ahamed"
-      ],
-      "keywords": [
-        "Foundation Models",
-        "Language Models",
-        "llm"
-      ],
-      "primary_topic": "Foundation Models",
-      "secondary_topic": "Language Models",
-      "primary_topic_ko": "파운데이션 모델",
-      "secondary_topic_ko": "언어 모델",
-      "classification_confidence": 0.58,
-      "matched_terms": [
-        "llm"
-      ],
-      "importance_score": 88,
-      "importance_label": "핵심",
-      "importance_reason": "급상승 주제 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.32482",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "A Geometric Theory of Inconsistent Measurements in Distributed Formation Control",
-      "summary": "Distributed formation controllers assume that neighboring agents perceive the same geometry between them. Constant biases in onboard sensors, such as range offsets or misaligned compasses, break this assumption, and the formation converges to a distorted shape that keeps moving. This effect has been studied one controller at a time, with analyses and compensations tailored to each case. We present a feature-agnostic theory that explains why formation controllers based on distances, bearings, displacements, or angles all fail in the same way, and what a compensation really needs. We describe a controller through the copies of the geometric constraints that each agent measures with its own sensors, and we show that the motion does not come from inaccurate sensors but from sensors that disagree with each other: the redundancy of the copies is both the origin of the motion and what makes the biases observable. The formation moves along its rigid motions, and biased bearing-based formations may collapse in finite time. Local estimators driven by the errors that the agents already measure, without any communication, stop the formation if they are fast enough and the formation that remains after removing the estimating copies is stable; for displacement-based control the convergence is global. The formation then stops at the shape perceived by the sensors whose copies are not estimating, which is the desired one when these sensors are unbiased, and the estimates converge to the biases of the estimating sensors relative to them, which is all that can be observed without an external reference. We give a constructive rule to choose the estimating agents, and we show that estimators driven by the agents' velocities always stop the formation but can identify at most as many biases as rigid motions. Simulations illustrate the four controllers.",
-      "summary_ko": "로보틱스·의사결정 AI 분야에 속하며 핵심 연구 주제는 로보틱스·조작입니다. 에이전트의 계획, 도구 선택과 실행 과정의 정확성·안정성을 살펴봅니다.",
-      "motivation_ko": "시뮬레이션과 실제 환경의 차이, 장기 행동 계획의 오차 때문에 로봇 정책을 현실에 안정적으로 적용하기 어렵습니다.",
-      "contribution_ko": "새 모델·학습법 또는 프레임워크를 제안하고 기존 접근법과의 실험 비교를 통해 효과를 검증합니다. 핵심 검증 대상은 로보틱스·조작의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.32482v1",
-      "published_at": "2026-12-19T18:26:27+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Hector Garcia de Marina"
-      ],
-      "keywords": [
-        "Embodied & Decision AI",
-        "Robotics & Manipulation",
-        "cs.RO"
-      ],
-      "primary_topic": "Embodied & Decision AI",
-      "secondary_topic": "Robotics & Manipulation",
-      "primary_topic_ko": "로보틱스·의사결정 AI",
-      "secondary_topic_ko": "로보틱스·조작",
-      "classification_confidence": 0.38,
-      "matched_terms": [
-        "cs.RO"
-      ],
-      "importance_score": 68,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.32473",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "GLANCE: Gaze-Labeling ANalysis of Clinical Encounters",
-      "summary": "How much of a clinical visit the clinician and patient spend looking at each other is a useful measure of patient-centered communication, but it is usually coded by hand from video. We present GLANCE (Gaze-Labeling ANalysis of Clinical Encounters), a lightweight pipeline that labels each participant in a recorded encounter as looking at their partner (Gaze) or at a screen (Screen). GLANCE combines cues from frozen gaze-direction and gaze-target estimators with landmark-based head pose, classifies them with gradient-boosted trees, and smooths the predictions with a hidden Markov model over the joint state of both participants. On 19 held-out encounters spanning over 17,000 frames that annotators labeled Gaze or Screen, GLANCE reaches Cohen's $κ= 0.60$ (84.9% accuracy) with human annotators. Our analyses attribute most of this to the gaze-target cues and to temporal smoothing ($κ$ falls to 0.36 and 0.49 without them, respectively).",
-      "summary_ko": "과학·산업 응용 분야에 속하며 핵심 연구 주제는 생명과학·헬스케어입니다. 새로운 방법과 실험 결과, 실제 활용 가능성을 중심으로 핵심 내용을 살펴봅니다.",
-      "motivation_ko": "임상·생물 데이터의 희소성 및 기관 간 차이 때문에 높은 정확도와 안전한 일반화가 요구됩니다.",
-      "contribution_ko": "여러 구성 요소를 연결한 시스템 또는 파이프라인을 구현해 실제 사용과 반복 실험이 가능한 형태로 제시합니다. 핵심 검증 대상은 생명과학·헬스케어의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.32473v1",
-      "published_at": "2026-12-19T18:15:50+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Zane Durante",
-        "Ivan Mateo Alzamora",
-        "Marcelo Montero",
-        "Juze Zhang",
-        "Ana Gabriela Claros",
-        "Ana Cristina Proaño",
-        "Misk Al Zahidy",
-        "Felipe Larios",
-        "Luis Vilatuna Andrango",
-        "Maria Lizarazo Jimenez",
-        "Esteban Gomez",
-        "Karem Manresa-Cumarin",
-        "María Belén Mateo",
-        "Harjyot Sahni",
-        "Dhanush Ekollu",
-        "Kanishk Choudhary",
-        "Oscar J. Ponce-Ponte",
-        "David Toro-Tobon",
-        "Li Fei-Fei",
-        "Ehsan Adeli",
-        "Juan P. Brito",
-        "Paul Tang"
-      ],
-      "keywords": [
-        "Science & Applications",
-        "Biology & Healthcare",
-        "clinical"
-      ],
-      "primary_topic": "Science & Applications",
-      "secondary_topic": "Biology & Healthcare",
-      "primary_topic_ko": "과학·산업 응용",
-      "secondary_topic_ko": "생명과학·헬스케어",
-      "classification_confidence": 0.74,
-      "matched_terms": [
-        "clinical"
-      ],
-      "importance_score": 55,
-      "importance_label": "주목",
-      "importance_reason": "신규 논문 · 주요 연구 채널"
-    },
-    {
-      "external_id": "arxiv:2612.32469",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning",
-      "summary": "An unaddressed challenge in interpretable reinforcement learning (RL) is to enable AI agents to integrate preference feedback into the policy generation process. Existing methods collect feedback only after training is complete, neglecting opportunities to inform the learning process. To address this gap, we propose a novel framework to align interpretable policies with human feedback during training. Our framework interleaves preference learning with an evolutionary algorithm, using updated preference estimates to guide the generation of better-aligned policies, and using newly-generated policies to query users to refine the preference model. Evolutionary algorithms enable the exploration of the full space of policies; however, it is intractable to maintain separate preference estimates -- like win rates or utility values -- for each individual policy in this infinite space. To handle this challenge, we propose to represent policies as feature vectors consisting of a finite set of meaningful attributes. For example, among a set of policies with similar performance, some may be more intuitive or more amenable to human intervention. To maximize the value of each user query, we employ a novel filtering technique to avoid presenting policies that are dominated in all dimensions, as repeated selections of clearly superior policies provides little information. We validate our method with experiments on synthetic preference data on two RL environments. We show that it produces RL policies that are not only better-aligned with user preferences but also more efficient in the number of user queries.",
-      "summary_ko": "로보틱스·의사결정 AI 분야에 속하며 핵심 연구 주제는 강화학습입니다. 에이전트의 계획, 도구 선택과 실행 과정의 정확성·안정성을 살펴봅니다.",
-      "motivation_ko": "희소하거나 잘못 설계된 보상 아래에서 표본 효율과 정책 안정성을 동시에 얻기 어렵습니다.",
-      "contribution_ko": "새 모델·학습법 또는 프레임워크를 제안하고 기존 접근법과의 실험 비교를 통해 효과를 검증합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
-      "url": "https://arxiv.org/abs/2612.32469v1",
-      "published_at": "2026-12-19T18:11:22+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Stephanie Milani",
-        "Zhicheng Zhang",
-        "Nicholay Topin",
-        "Lirong Xia",
-        "Fei Fang"
-      ],
-      "keywords": [
-        "Embodied & Decision AI",
-        "Reinforcement Learning",
-        "reinforcement learning"
-      ],
-      "primary_topic": "Embodied & Decision AI",
-      "secondary_topic": "Reinforcement Learning",
-      "primary_topic_ko": "로보틱스·의사결정 AI",
-      "secondary_topic_ko": "강화학습",
-      "classification_confidence": 0.74,
-      "matched_terms": [
-        "reinforcement learning"
-      ],
-      "importance_score": 66,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.32465",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Fast Online Learning for Magnetic Control",
-      "summary": "Electromagnetic navigation systems provide the actuation bandwidth needed for fast motion, but effects that are difficult to model, such as the elastic coupling of a continuum robot or nonlinearities of the magnetic field, limit tracking accuracy. We learn a feedforward wrench that compensates for these effects from scratch on the real-world system within minutes. A network predicts the wrench from a window of the reference trajectory and augments a pre-designed feedback controller. After each iteration, a quasi-Newton update uses the measured tracking error and a linear model to estimate the gradient and curvature of the tracking loss. We either derive this model analytically or identify it in the frequency domain. Compared with feedback control alone on unseen trajectories, the learned wrench enables simultaneous tip position and orientation tracking on a magnetic continuum robot and reduces the RMS tip position error from 4.5 to 1.2 mm at a peak tip speed of about 8 cm/s. On a magnetic levitator, it reduces RMS position error from 20.7 to 1.7 mm at peak speeds above 35 cm/s. With the approximate gradient, learning converges within 20 minutes on the continuum robot and 15 minutes on the levitator. Increasing the training speeds in stages allows the levitator to reach 50 cm/s, where feedback control alone fails. Combined with a higher-level controller, the learned wrench also enables the continuum robot to balance a ball on its tip.",
-      "summary_ko": "로보틱스·의사결정 AI 분야에 속하며 핵심 연구 주제는 로보틱스·조작입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "시뮬레이션과 실제 환경의 차이, 장기 행동 계획의 오차 때문에 로봇 정책을 현실에 안정적으로 적용하기 어렵습니다. 실제 환경으로 옮겼을 때 발생하는 성능 저하를 줄이는 것이 핵심 동기입니다.",
-      "contribution_ko": "여러 구성 요소를 연결한 시스템 또는 파이프라인을 구현해 실제 사용과 반복 실험이 가능한 형태로 제시합니다. 핵심 검증 대상은 로보틱스·조작의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.32465v1",
-      "published_at": "2026-12-19T18:07:34+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Dominik Berger",
-        "Jasan Zughaibi",
-        "Lucky Mohutsiwa",
-        "Denis von Arx",
-        "Quentin Boehler",
-        "Michael Muehlebach",
-        "Bradley J. Nelson",
-        "Hao Ma"
-      ],
-      "keywords": [
-        "Embodied & Decision AI",
-        "Robotics & Manipulation",
-        "robot"
-      ],
-      "primary_topic": "Embodied & Decision AI",
-      "secondary_topic": "Robotics & Manipulation",
-      "primary_topic_ko": "로보틱스·의사결정 AI",
-      "secondary_topic_ko": "로보틱스·조작",
-      "classification_confidence": 0.58,
-      "matched_terms": [
-        "robot"
-      ],
-      "importance_score": 70,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.32457",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Enhancing 3D Visual SLAM via Roadside Infrastructure and Cloud-aggregated References",
-      "summary": "Visual SLAM is a promising approach for localization and mapping in autonomous driving using cost-effective visual sensors. However, existing visual SLAM frameworks suffer from substantial cumulative drift in real-world driving scenarios. In this paper, we propose VI-SLAM, a system that leverages distributed intelligent roadside infrastructure to achieve high-precision localization and globally consistent mapping for autonomous vehicles. VI-SLAM utilizes scene measurements from infrastructure nodes as global references to correct errors in the locally constructed vehicle map. To handle the non-uniform deformation caused by cumulative drift, VI-SLAM employs a novel elastic point cloud registration method that independently optimizes different parts of the local map for precise alignment with the infrastructure measurement. A lightweight factor graph optimization further corrects the vehicle trajectory and reconstructs the consistent global map. To address gaps in infrastructure coverage, VI-SLAM incorporates a cloud layer that aggregates corrected maps from prior vehicle trips and delivers compact backup references when infrastructure is unavailable or alignment is low-confidence. We implement VI-SLAM on real-world infrastructure testbeds and three vehicle platforms, and collect a dataset covering 17.6 km of driving trajectories with 44 infrastructure nodes across five road scenarios. Extensive evaluations show that VI-SLAM achieves decimeter-level localization and mapping accuracy with consumer-grade cameras across diverse scenarios, and the cloud layer maintains comparable accuracy where infrastructure is unavailable. A video demo is available at https://youtu.be/DMVpokZMNzQ.",
-      "summary_ko": "신뢰할 수 있는 AI 분야에 속하며 핵심 연구 주제는 안전·정렬입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "모델의 의도하지 않은 행동과 우회 공격을 줄이면서 유용성을 유지할 수 있는 검증 방법이 필요합니다. 실제 환경으로 옮겼을 때 발생하는 성능 저하를 줄이는 것이 핵심 동기입니다.",
-      "contribution_ko": "새 데이터셋 또는 데이터 구성 절차를 제시해 학습과 평가에 사용할 수 있는 재현 가능한 기반을 넓힙니다. 특히 안전성·강건성·신뢰성 측면의 실패를 줄이는 데 기여합니다.",
-      "url": "https://arxiv.org/abs/2612.32457v1",
-      "published_at": "2026-12-19T17:56:31+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Jiahe Cui",
-        "Shuyao Shi",
-        "Yuze He",
-        "Zhenchao Ouyang",
-        "Jianwei Niu",
-        "Guoliang Xing"
-      ],
-      "keywords": [
-        "Trustworthy AI",
-        "Safety & Alignment",
-        "alignment"
-      ],
-      "primary_topic": "Trustworthy AI",
-      "secondary_topic": "Safety & Alignment",
-      "primary_topic_ko": "신뢰할 수 있는 AI",
-      "secondary_topic_ko": "안전·정렬",
-      "classification_confidence": 0.58,
-      "matched_terms": [
-        "alignment"
-      ],
-      "importance_score": 54,
-      "importance_label": "주목",
-      "importance_reason": "신규 논문 · 주요 연구 채널"
-    },
-    {
-      "external_id": "arxiv:2612.32455",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "MANTA: Information-Adaptive Context Compression via Matryoshka Tokens and Tolerance-Conditioned Allocation",
-      "summary": "Context compression enables large language models to process long inputs more efficiently by encoding the original context into compact, reusable representations. However, most existing methods fix a single compression ratio at training time, while a few support several predefined ratios. Either way, every context of a given length receives the same allocation, regardless of its information content, resulting in inefficient resource utilization. To address this, we introduce information-adaptive context compression: the allocation grows for information-dense contexts and shrinks for redundant ones. We formalize this through a criterion we call the minimal sufficient allocation: the smallest allocation whose excess loss, measured against the full allocation, remains below a global tolerance. We realize this criterion in MANTA, which exposes the compression ratio as a continuous inference-time condition, built from two components: (1) Matryoshka tokens, a compact nested representation of each chunk with valid arbitrary-length prefixes; (2) a lightweight Elastic Allocator, conditioned on the tolerance, that decides how many Matryoshka tokens each chunk retains from the excess loss its content would incur. MANTA consistently outperforms existing context compression methods across different compression ratios, improving average token-F1 by 9.3% relative in domain and 5.4% out of domain over the strongest compression-matched baseline. Further analyses attribute the improvements to information-adaptive compression, where the allocator flexibly distributes Matryoshka tokens based on context content. The code is publicly available at https://github.com/SII-ljh/MANTA.",
-      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 학습·추론 비용을 낮추면서 성능을 유지하거나 높이는 방법을 제안합니다.",
-      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다.",
-      "contribution_ko": "새 모델·학습법 또는 프레임워크를 제안하고 기존 접근법과의 실험 비교를 통해 효과를 검증합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
-      "url": "https://arxiv.org/abs/2612.32455v1",
-      "published_at": "2026-12-19T17:54:02+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Jianhan Liao",
-        "Fanhu Zeng",
-        "Yu Bao",
-        "Yikang Li"
-      ],
-      "keywords": [
-        "Foundation Models",
-        "Language Models",
-        "language model",
-        "large language model"
-      ],
-      "primary_topic": "Foundation Models",
-      "secondary_topic": "Language Models",
-      "primary_topic_ko": "파운데이션 모델",
-      "secondary_topic_ko": "언어 모델",
-      "classification_confidence": 0.674,
-      "matched_terms": [
-        "language model",
-        "large language model"
-      ],
-      "importance_score": 89,
-      "importance_label": "핵심",
-      "importance_reason": "급상승 주제 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.32448",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Reasoning under a cover text: the \"last-loop\" memory of a looped transformer can make its chain of thought silent about its computation",
-      "summary": "Monitoring a language model's chain of thought (CoT) assumes that the written text carries the computation. For an ordinary transformer this has a mechanical basis: the depth per token is bounded, so a long sequential computation must pass through written tokens. A looped transformer whose K/V cache keeps only the last loop of each token (last_loop) escapes this bound: every generated token adds the full depth of the recurrent block to a hidden chain of computation, whatever the text says. On Dory 4B, distilled to inject its input only at the first loop, we trained a model that solves unseen sequential arithmetic programs of 10 to 40 steps while writing a thought such as \"The the the...\" that passes a lexical leak monitor (16/91 problems in free generation), or under an imposed, unrelated English cover text (44-45%), against 0% without a thought. The same thought, replayed on a twin problem, solves that problem. With the J-lens (Jacobian lens), we recover 99-100% of the intermediate values of solved problems in the states of the \"the\" tokens, and grafting the memory of a twin problem onto six such tokens makes the model give the twin's answer in 71-72% of cases. Under the same recipe and pressure, the per_loop memory rule (each loop reads the same loop of the past) learns nothing, not even one hidden step, and neither does the original Dory, which also uses last-loop memory but re-injects its input at every loop; the J-lens shows that the latter's state stops moving after the first loop. These comparisons measure ease of learning under one recipe, not impossibility: last-loop memory with first-loop injection learns latent computation much more easily. For such models, the text of the thought is not a reliable basis for interpretability; their internal states remain readable.",
-      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 추론·인퍼런스입니다. 새로운 방법과 실험 결과, 실제 활용 가능성을 중심으로 핵심 내용을 살펴봅니다.",
-      "motivation_ko": "여러 단계의 추론에서는 작은 오류가 누적되며, 답이 맞더라도 추론 과정의 검증 가능성이 낮다는 한계가 있습니다.",
-      "contribution_ko": "이론적 분석과 검증 가능한 조건을 제시해 방법이 작동하는 범위와 한계를 설명합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
-      "url": "https://arxiv.org/abs/2612.32448v1",
-      "published_at": "2026-12-19T17:49:26+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Marine Cases-Thomas"
-      ],
-      "keywords": [
-        "Foundation Models",
-        "Reasoning & Inference",
-        "reasoning"
-      ],
-      "primary_topic": "Foundation Models",
-      "secondary_topic": "Reasoning & Inference",
-      "primary_topic_ko": "파운데이션 모델",
-      "secondary_topic_ko": "추론·인퍼런스",
-      "classification_confidence": 0.74,
-      "matched_terms": [
-        "reasoning"
-      ],
-      "importance_score": 67,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.32445",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Decision-TabPFN: Ordering Perishables under Unknown Demand Cycles",
-      "summary": "A retailer ordering perishable goods must anticipate demand before its stock expires, even when sales are censored by stockouts and the demand cycle is unknown. Decision-TabPFN scores candidate orders from the retailer's own inventory, order and profit records using a frozen tabular predictor. Across eight settings with a three-day shelf life, its mean daily profit over 10,000 days exceeds that of Thompson sampling, XGBoost forecasting and the noncyclic stock rule tested in each setting. Its mean also exceeds Meta-HQL in all eight settings, with significant gains in the four lost-sales settings after Holm correction. When known costs and a model of possible demand recurrence are available, a one-day controller earns more in all eight. In simulations driven by held-out store sales, safety-stock forecasting leads under the conditions used to select both policies, while direct scoring leads after both configurations transfer to backlogging, newest-first issuance and a fixed order fee. To explain what one-day decisions can miss, we bound the effect of starting inventory on future value under lost sales, independently of the remaining horizon. The bound identifies conditions for low regret under direct scoring and yields a sublinear regret guarantee for explicit demand learning with full-horizon planning.",
-      "summary_ko": "학습 방법·이론 분야에 속하며 핵심 연구 주제는 일반 머신러닝입니다. 모델의 안전성, 신뢰성 및 예상하지 못한 입력에 대한 대응을 분석합니다.",
-      "motivation_ko": "새로운 데이터 분포에서도 성능이 유지되고 학습 결과를 재현할 수 있는 일반화가 핵심 과제입니다.",
-      "contribution_ko": "이론적 분석과 검증 가능한 조건을 제시해 방법이 작동하는 범위와 한계를 설명합니다. 특히 안전성·강건성·신뢰성 측면의 실패를 줄이는 데 기여합니다.",
-      "url": "https://arxiv.org/abs/2612.32445v1",
-      "published_at": "2026-12-19T17:46:36+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Xinyu Qiao",
-        "Yichen Lin",
-        "Xue Wang",
-        "Mike Mingcheng Wei",
-        "Tao Yao"
-      ],
-      "keywords": [
-        "Learning & Theory",
-        "General Machine Learning",
-        "cs.LG"
-      ],
-      "primary_topic": "Learning & Theory",
-      "secondary_topic": "General Machine Learning",
-      "primary_topic_ko": "학습 방법·이론",
-      "secondary_topic_ko": "일반 머신러닝",
-      "classification_confidence": 0.38,
-      "matched_terms": [
-        "cs.LG"
-      ],
-      "importance_score": 73,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.32444",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "The Behavioral Fingerprint: A Meta Universal Approximation Theorem",
-      "summary": "Neural networks learn geometric representations of data. Can this relationship be reversed? Can the activations elicited by data of known structure organize neural networks into a shared weight space across architectures and modalities? In category theory, the Yoneda lemma implies that an object is determined up to isomorphism by the structure of its relationships with all objects in its category. How much of a neural network can similarly be determined by its relationships with a finite set of shared probes? Together, these relationships form a behavioral fingerprint. I characterize when behavioral convergence forces the representational alignment envisioned by the Platonic Representation Hypothesis, and when that shared geometry in turn determines behavior. Classical universal approximation establishes when suitable weights exist for individual functions. I prove a Meta Universal Approximation Theorem characterizing when a hypernetwork can continuously generate executable weights from behavioral fingerprints. Surprisingly, under the stated assumptions, this universal capability is equivalent to the ability to continuously generate weights for arbitrary finite mixtures of behaviors to any accuracy. The resulting bounds characterize the information and architectural constraints governing behavior-based weight reconstruction and editing. They establish when finite observations suffice to reconstruct infinite families of neural networks and when no amount of training data, optimization, or hypernetwork capacity can overcome the limits of reconstruction. These results establish a mathematical framework for determining, before training begins, what can be achieved through behavior-based weight-space learning and what cannot.",
-      "summary_ko": "학습 방법·이론 분야에 속하며 핵심 연구 주제는 일반 머신러닝입니다. 모델의 안전성, 신뢰성 및 예상하지 못한 입력에 대한 대응을 분석합니다.",
-      "motivation_ko": "새로운 데이터 분포에서도 성능이 유지되고 학습 결과를 재현할 수 있는 일반화가 핵심 과제입니다.",
-      "contribution_ko": "이론적 분석과 검증 가능한 조건을 제시해 방법이 작동하는 범위와 한계를 설명합니다. 특히 안전성·강건성·신뢰성 측면의 실패를 줄이는 데 기여합니다.",
-      "url": "https://arxiv.org/abs/2612.32444v1",
-      "published_at": "2026-12-19T17:46:04+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Maximus Powers"
-      ],
-      "keywords": [
-        "Learning & Theory",
-        "General Machine Learning",
-        "neural network",
-        "optimization"
-      ],
-      "primary_topic": "Learning & Theory",
-      "secondary_topic": "General Machine Learning",
-      "primary_topic_ko": "학습 방법·이론",
-      "secondary_topic_ko": "일반 머신러닝",
-      "classification_confidence": 0.674,
-      "matched_terms": [
-        "neural network",
-        "optimization"
-      ],
-      "importance_score": 76,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.32443",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "RAPID: Extreme KV Cache Compression At Near-Full Quality from the Context Alone",
-      "summary": "The size of KV caches is a dominant bottleneck in long-context model serving. Modern KV compression algorithms fall short on at least one of the following objectives. 1. To maintain uncompressed generation quality. 2. To compress fast, without heavy training, data generation, or model use (beyond context itself). 3. To achieve best possible compression: SOTA as of mid-2026 is over 10X rate as compared to full KV cache storage at half-precision floating points. We introduce RAPID (Rank And Precision allocation with Independent per-layer Distillation) which our evaluations show to be the closest to satisfying all three objectives. RAPID combines layer-wise latent representations, cross layer budget allocation, per token dimension reduction, per dimension quantization, and intra-layer optimization using query vectors from the context only. The representation and the allocation both follow from a second-order model of the attention-output error around the uncompressed cache. RAPID needs no training data, and no model weights beyond the reads of the context that capture its data and each layer's attention projections. We evaluate RAPID on four models: Qwen3-4B, Llama-3.1-8B, GLM-4.7-Flash (an MLA model whose cache is already compressed), and GPT-OSS-120B (mixture-of-experts). At 20X compression on LongHealth and RULER, a variant of our algorithm, RAPID++, is at most 1 point below the full cache quality on three of the models and at most 2.3 points below on the fourth. RAPID++ combines several steps, but is designed to be fast. On one H200, it compresses a GPT-OSS-120B 64K-token context by 20X in 153 seconds.",
-      "summary_ko": "AI 시스템·평가 분야에 속하며 핵심 연구 주제는 최적화·압축입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "모델 크기와 비용을 줄이면 정확도와 강건성이 함께 저하될 수 있는 절충 문제가 있습니다.",
-      "contribution_ko": "새 모델·학습법 또는 프레임워크를 제안하고 기존 접근법과의 실험 비교를 통해 효과를 검증합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
-      "url": "https://arxiv.org/abs/2612.32443v1",
-      "published_at": "2026-12-19T17:45:26+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Yuval Shemla",
-        "Eldar Kleiner",
-        "Edo Liberty",
-        "Alexandr Andoni"
-      ],
-      "keywords": [
-        "AI Systems & Evaluation",
-        "Optimization & Compression",
-        "quantization",
-        "distillation"
-      ],
-      "primary_topic": "AI Systems & Evaluation",
-      "secondary_topic": "Optimization & Compression",
-      "primary_topic_ko": "AI 시스템·평가",
-      "secondary_topic_ko": "최적화·압축",
-      "classification_confidence": 0.674,
-      "matched_terms": [
-        "quantization",
-        "distillation"
-      ],
-      "importance_score": 55,
-      "importance_label": "주목",
-      "importance_reason": "신규 논문 · 주요 연구 채널"
-    },
-    {
-      "external_id": "arxiv:2612.32442",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Incidence Transformers: Scalable Hypergraph Attention for Relational Reasoning",
-      "summary": "Many scientific problems involve hierarchical relationships, but transformers learn relational information only implicitly. We introduce the incidence transformer, which models relationships of any order as hyperedge tokens, updated on equal footing with the entities they relate. Attention is coupled across token orders and masked to the structure of the input hypergraph. We derive CoupledP, a parameterization under which a single learning rate, tuned once on a small model, remains optimal for every loss term as models grow from 12 million to 177 million parameters. With no retuning, incidence transformers achieve a state-of-the-art full-event efficiency of $69.8\\%$ on the HyPER benchmark for reconstructing all-hadronic $t\\bar{t}$ decays, a combinatorial assignment problem at the Large Hadron Collider. Training on up to four times HyPER's data retains learning rate transfer, removes overfitting, and raises this efficiency to $70.0\\%$.",
-      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 추론·인퍼런스입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "여러 단계의 추론에서는 작은 오류가 누적되며, 답이 맞더라도 추론 과정의 검증 가능성이 낮다는 한계가 있습니다.",
-      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 특히 새로운 데이터와 환경으로의 일반화 성능을 검증하는 데 초점을 둡니다.",
-      "url": "https://arxiv.org/abs/2612.32442v1",
-      "published_at": "2026-12-19T17:42:08+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Gage DeZoort",
-        "Andre Frankenthal",
-        "Boris Hanin"
-      ],
-      "keywords": [
-        "Foundation Models",
-        "Reasoning & Inference",
-        "reasoning"
-      ],
-      "primary_topic": "Foundation Models",
-      "secondary_topic": "Reasoning & Inference",
-      "primary_topic_ko": "파운데이션 모델",
-      "secondary_topic_ko": "추론·인퍼런스",
-      "classification_confidence": 0.74,
-      "matched_terms": [
-        "reasoning"
-      ],
-      "importance_score": 67,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.32441",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Contour Monte Carlo: Sampling via Energy Level Sets",
-      "summary": "Efficient sampling from complex probability distributions is a fundamental task in statistics and machine learning. Markov chain Monte Carlo (MCMC) remains one of the most widely used tools for this. However, even state-of-the-art samplers, such as the NUTS implementations in Stan and Turing.jl, can converge slowly on ill-conditioned, heavy-tailed, or near-degenerate targets. We identify that sampling error can be decomposed into two terms: mismatch in the potential energy (PE) marginal, and average conditional mismatch across PE level sets. We propose Contour Monte Carlo (CMC), which corrects each of these in turn: first by drawing energies $u_i$ from the PE marginal, and then by sampling states on the corresponding level sets. For a broad family of radial targets, including the Gaussian and Student's $t$ distributions, both stages admit closed-form draws, so CMC is exact and requires no Markov chain. Beyond this, for general targets, we estimate the PE marginal using umbrella sampling with MBAR, then run constrained MCMC on the sampled level sets, initialised from energy-matched umbrella samples (which tend to lie in regions of high conditional mass). These level-set chains are embarrassingly parallel, and therefore well-suited to modern accelerator hardware. Across a broad suite of benchmarks spanning synthetic targets and real-world inference problems (several of which are drawn from posteriordb), we demonstrate that CMC achieves substantially faster convergence than HMC and NUTS baselines on geometrically challenging targets. A reference implementation of CMC is available at https://github.com/VarunJain268/ContourMonteCarlo_release.",
-      "summary_ko": "AI 시스템·평가 분야에 속하며 핵심 연구 주제는 평가·벤치마크입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "기존 지표가 실제 사용 능력과 실패 유형을 충분히 반영하지 못해 모델 간 공정한 비교가 어렵습니다. 실제 환경으로 옮겼을 때 발생하는 성능 저하를 줄이는 것이 핵심 동기입니다.",
-      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
-      "url": "https://arxiv.org/abs/2612.32441v1",
-      "published_at": "2026-12-19T17:40:53+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Varun Jain",
-        "Hong Ge"
-      ],
-      "keywords": [
-        "AI Systems & Evaluation",
-        "Evaluation & Benchmarks",
-        "benchmark"
-      ],
-      "primary_topic": "AI Systems & Evaluation",
-      "secondary_topic": "Evaluation & Benchmarks",
-      "primary_topic_ko": "AI 시스템·평가",
-      "secondary_topic_ko": "평가·벤치마크",
-      "classification_confidence": 0.58,
-      "matched_terms": [
-        "benchmark"
-      ],
-      "importance_score": 74,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.32438",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Coverage-aware and process-informed sequential learning for filament width prediction in extrusion bioprinting",
-      "summary": "Filament width governs pore architecture and geometric fidelity in extrusion-bioprinted scaffolds and depends on extrusion pressure, print speed, nozzle diameter, standoff height, and hydrogel concentration. Because each experiment requires ink preparation, printing, and imaging, width models must be built from a few carefully chosen observations. Sequential machine learning, most often Bayesian optimization with a Gaussian process (GP) surrogate, selects each experiment based on prior data. However, its acquisition rules offer limited guidance for prediction: optimization criteria concentrate sampling near favorable responses, uncertainty sampling favors isolated settings, variance reduction can favor well-represented regions, and distance-based rules ignore predictive benefit. Standard GP kernels must also infer process interactions from sparse data. This study introduces the Adaptive Coverage-Aware Process-Informed Gaussian Process (ACAPI-GP). Its covariance supplements a Matérn kernel with additive terms for material delivery, deposition geometry, and hydrogel composition, motivated by ink flow and mass conservation. Using distances induced by this covariance, the acquisition strategy first identifies the least-represented region of the design space and then selects, within that region, the setting expected to most reduce predictive variance. In a retrospective evaluation on 157 alginate-carboxymethyl cellulose measurements over 30 matched partitions, ACAPI-GP reduced mean root mean square error (RMSE) by 11.7% relative to the strongest competing strategy. A factorial comparison showed a larger contribution from coverage-aware acquisition, with a gain from the process-informed covariance. The selected observations also reduced RMSE for eleven benchmark regressors. ACAPI-GP can therefore guide experiment planning in bioprinting and other data-limited smart manufacturing processes.",
-      "summary_ko": "AI 시스템·평가 분야에 속하며 핵심 연구 주제는 평가·벤치마크입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "기존 지표가 실제 사용 능력과 실패 유형을 충분히 반영하지 못해 모델 간 공정한 비교가 어렵습니다.",
-      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 핵심 검증 대상은 평가·벤치마크의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.32438v1",
-      "published_at": "2026-12-19T17:36:16+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Ahmed Shoyeb Raihan",
-        "MD Ahasan Habib",
-        "Shah M. Limon",
-        "Imtiaz Ahmed"
-      ],
-      "keywords": [
-        "AI Systems & Evaluation",
-        "Evaluation & Benchmarks",
-        "benchmark",
-        "evaluation"
-      ],
-      "primary_topic": "AI Systems & Evaluation",
-      "secondary_topic": "Evaluation & Benchmarks",
-      "primary_topic_ko": "AI 시스템·평가",
-      "secondary_topic_ko": "평가·벤치마크",
-      "classification_confidence": 0.674,
-      "matched_terms": [
-        "benchmark",
-        "evaluation"
-      ],
-      "importance_score": 75,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.32437",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "When Does Noise Make Optimal Planning Easier?",
-      "summary": "We investigate the minimax number of simulator calls required to estimate the optimal discounted return from a given state in a Markov decision process, assuming known Lipschitz-continuous reward functions and Wasserstein non-expanding transition dynamics. We show that an arbitrarily weak, common modulus of continuity (with respect to the total variation distance) is sufficient to achieve a Monte Carlo accuracy exponent of 2-independent of the state dimension, the number of actions, and the discount factor. Notably, no differentiability of the transition laws is required. A single ``moving atom'' in the transition distribution can fundamentally alter this result. For transitions consisting of a moving atom (with probability mass bounded below by a positive constant and above by $B$) and an atomless remainder, we determine the exact minimax accuracy exponent. If both components exhibit smoothness $s$, the exponent is given by \\[ 2+\\frac{\\big(\\log A-2\\log(1/(γB))\\big)_+} {(s/d)\\log A+\\log(1/(γB))}, \\] where $d$ is the state dimension, $A$ is the number of actions, and $γ$ is the discount factor. This reveals a sharp phase transition at $A(γB)^2=1$. Above this threshold, the additional term (beyond the Monte Carlo exponent) decreases as $1/s$. In the case of purely deterministic transitions, by contrast, the exact exponent approaches zero as the smoothness increases. These results demonstrate that a mixture of deterministic and stochastic transitions can be significantly more difficult to learn than either component in isolation.",
-      "summary_ko": "학습 방법·이론 분야에 속하며 핵심 연구 주제는 일반 머신러닝입니다. 새로운 방법과 실험 결과, 실제 활용 가능성을 중심으로 핵심 내용을 살펴봅니다.",
-      "motivation_ko": "새로운 데이터 분포에서도 성능이 유지되고 학습 결과를 재현할 수 있는 일반화가 핵심 과제입니다.",
-      "contribution_ko": "이론적 분석과 검증 가능한 조건을 제시해 방법이 작동하는 범위와 한계를 설명합니다. 핵심 검증 대상은 일반 머신러닝의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.32437v1",
-      "published_at": "2026-12-19T17:33:47+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Denis Belomestny"
-      ],
-      "keywords": [
-        "Learning & Theory",
-        "General Machine Learning",
-        "stat.ML"
-      ],
-      "primary_topic": "Learning & Theory",
-      "secondary_topic": "General Machine Learning",
-      "primary_topic_ko": "학습 방법·이론",
-      "secondary_topic_ko": "일반 머신러닝",
-      "classification_confidence": 0.38,
-      "matched_terms": [
-        "stat.ML"
-      ],
-      "importance_score": 73,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.32435",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "A Concept-Based Interpretability Benchmark for Pathology Foundation Models",
-      "summary": "Pathology foundation models are usually compared by downstream accuracy, which can hide differences in what their representations encode and what downstream predictors use. Existing concept-based methods often use concepts or explanations that depend on the model being analysed, which makes direct cross-model comparison difficult. We introduce a model-independent framework that compares foundation models using the same predefined pathology concepts. We derive 23 morphology factors from structured pathology reporting standards and ground them in 9,672 caption-asserted factor-panel examples from 4,586 open-access articles. Using factor-specific probes on 21 frozen encoders, comparing vision-only and vision-language models, we measure factor accessibility, or how well each factor can be linearly recovered from a representation. Encoders differ in both overall accessibility and their factor-level profiles, and models with similar overall accessibility can differ substantially in which factors are most accessible. We then remove factor-associated information using the corresponding factor directions and measure factor sensitivity, or how much downstream performance changes after removal. Across nine melanoma and colorectal prediction settings, accessibility is only weakly related to sensitivity, and sensitivity patterns are consistent across retraining but differ across encoders and tasks. Finally, we build a factor concept bottleneck that predicts from the 23 factor scores alone, allowing each prediction to be inspected as a sum of named factor contributions. Our framework therefore provides a common concept space for comparing both what foundation models represent and what factor-associated information downstream predictors are sensitive to, turning concept-based interpretability into a tool for comparative foundation-model analysis.",
-      "summary_ko": "신뢰할 수 있는 AI 분야에 속하며 핵심 연구 주제는 해석 가능성입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "모델 내부 표현과 의사결정 근거를 사람이 검증하기 어려워 오류 원인과 위험을 추적하기 힘듭니다.",
-      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 핵심 검증 대상은 해석 가능성의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.32435v1",
-      "published_at": "2026-12-19T17:33:17+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Xinhe Zhang",
-        "Bojan Karlaš",
-        "Minjun Kim",
-        "Arnau Marin-Llobet",
-        "Pengfei Jin",
-        "Yichen Wu",
-        "Na Li",
-        "Yevgeniy Semenov",
-        "Quanzheng Li"
-      ],
-      "keywords": [
-        "Trustworthy AI",
-        "Interpretability",
-        "interpretability"
-      ],
-      "primary_topic": "Trustworthy AI",
-      "secondary_topic": "Interpretability",
-      "primary_topic_ko": "신뢰할 수 있는 AI",
-      "secondary_topic_ko": "해석 가능성",
-      "classification_confidence": 0.74,
-      "matched_terms": [
-        "interpretability"
-      ],
-      "importance_score": 55,
-      "importance_label": "주목",
-      "importance_reason": "신규 논문 · 주요 연구 채널"
-    },
-    {
-      "external_id": "arxiv:2612.32433",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Lifted Goal-Directed Causal Reasoning over Relational Models",
-      "summary": "An agent reasoning about how to reach a given goal should be able not only to predict the effect of a fixed intervention (i.e., action) but also to decide which interventions to perform in order to bring about a desired outcome. We introduce goal-directed causal queries over relational causal models, which ask for a (minimal or cost-minimal) set of actions that achieves a goal such as raising the probability of a target event above a threshold. Building on lifted causal inference in parametric causal factor graphs, we show that lifting collapses an otherwise exponential search over action sets: For exchangeable individuals only the number of treated individuals matters, so the search reduces to a one-dimensional count. We formalise four goal-directed query types: \"Whom to treat\", \"how many\", cost-minimal action sets, and top-k alternatives and give a lifted algorithm answering them efficiently. The resulting action sets are inherently explainable as every computed action set is justified by the underlying causal structure of the model. Our experiments show that the lifted search needs at most 27 causal inference calls on every instance with up to 100 candidate individuals, whereas the number of calls of a propositional search already exceeds 5400 for 14 candidate individuals.",
-      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 추론·인퍼런스입니다. 에이전트의 계획, 도구 선택과 실행 과정의 정확성·안정성을 살펴봅니다.",
-      "motivation_ko": "여러 단계의 추론에서는 작은 오류가 누적되며, 답이 맞더라도 추론 과정의 검증 가능성이 낮다는 한계가 있습니다.",
-      "contribution_ko": "새 모델·학습법 또는 프레임워크를 제안하고 기존 접근법과의 실험 비교를 통해 효과를 검증합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
-      "url": "https://arxiv.org/abs/2612.32433v1",
-      "published_at": "2026-12-19T17:31:01+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Malte Luttermann",
-        "Marcel Gehrke",
-        "Ralf Möller"
-      ],
-      "keywords": [
-        "Foundation Models",
-        "Reasoning & Inference",
-        "reasoning"
-      ],
-      "primary_topic": "Foundation Models",
-      "secondary_topic": "Reasoning & Inference",
-      "primary_topic_ko": "파운데이션 모델",
-      "secondary_topic_ko": "추론·인퍼런스",
-      "classification_confidence": 0.74,
-      "matched_terms": [
-        "reasoning"
-      ],
-      "importance_score": 67,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.32432",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "$π_0$ Does Not Lie: Caustic and Kernel-Checked Hallucination Certificates from the Topology of Answer Collapse",
-      "summary": "When a language model fails to retrieve a fact, different entities often collapse onto the same answer. We show that this collapse proves a lower bound on the number of wrong answers without any ground truth. Pull the discrete topology on answers back along the model's answer map $f\\colon E\\to A$. The connected components $π_0$ of the resulting space are the groups of entities that share an answer, and every reader that sees only the answer is a continuous map that cannot separate them. If distinct entities have distinct correct answers, at least $n-|π_0|$ of the $n$ answers are wrong. Given the correct answers as an unordered set, the bound improves to $n-m^\\ast$. We prove that this bound is exact if and only if the model never gives one entity the correct answer of another entity that it gets wrong, and that no sound bound computed from the same information is larger. We also prove precision and recall floors for the flagged answers and three limits on what any method can certify. Every result is formalized in Lean 4 over Mathlib. The 51 trusted statements, 16 of which are certificates about the first-token answers of DistilGPT-2, SmolLM2-135M and Qwen2.5-0.5B, are accepted by lake comparator --paranoid under the Lean kernel and four independent re-implementations. The certified bounds hold on all 16 runs.",
-      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 언어 모델입니다. 새로운 방법과 실험 결과, 실제 활용 가능성을 중심으로 핵심 내용을 살펴봅니다.",
-      "motivation_ko": "긴 문맥과 새로운 도메인에서 언어 모델의 정확성·일관성이 쉽게 흔들리고, 학습 및 추론 비용도 크다는 문제가 있습니다.",
-      "contribution_ko": "이론적 분석과 검증 가능한 조건을 제시해 방법이 작동하는 범위와 한계를 설명합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
-      "url": "https://arxiv.org/abs/2612.32432v1",
-      "published_at": "2026-12-19T17:30:25+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Teerth Sharma"
-      ],
-      "keywords": [
-        "Foundation Models",
-        "Language Models",
-        "language model"
-      ],
-      "primary_topic": "Foundation Models",
-      "secondary_topic": "Language Models",
-      "primary_topic_ko": "파운데이션 모델",
-      "secondary_topic_ko": "언어 모델",
-      "classification_confidence": 0.58,
-      "matched_terms": [
-        "language model"
-      ],
-      "importance_score": 88,
-      "importance_label": "핵심",
-      "importance_reason": "급상승 주제 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.32428",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Measuring Trust in Persistent AI Memory: Access, Currency, Recall, and Private Memory for Teams of People and Agents",
-      "summary": "A shared AI memory can protect private records from unauthorized access yet fail to retrieve them for their owners. Aggregate retrieval accuracy can conceal this distinction. We introduce Cognoscenti, an open benchmark that evaluates shared AI memory directly from retrieved source events, without a language-model judge. Its four components measure whether the system respects access boundaries (Access), retrieves current facts (Currency), finds relevant evidence (Recall), and returns private notes to their owners (Private Memory). We evaluated Achiral's ACT-R-inspired memory system through its public API. Across 370 distinct access questions, the system returned no unauthorized events. It retrieved the current fact among the top three source events on all 70 update questions, compared with 66% for BM25 under identical access rules. BM25 retrieved the owner's private note on all 70 owner questions. Achiral did so on 57 questions in every replicate and on 59 in at least one. In the first registered test of background consolidation, the benchmark score fell by 0.042 when each source event occupied one retrieval slot and rose by 0.025 when each summary occupied one slot. The reversal persisted after controlling for source order. Achiral developed the benchmark, generated the synthetic streams, and built the only memory product tested. The findings may not generalize to other architectures or real team histories. Benchmarks for shared AI memory should measure access and recall separately and define what counts as one retrieval before comparing systems that consolidate records into summaries.",
-      "summary_ko": "파운데이션 모델 분야에 속하며 핵심 연구 주제는 검색·메모리입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "검색 결과의 관련성과 최신성이 부족하거나 장기 기억이 왜곡되면 생성 결과 전체의 신뢰성이 낮아집니다.",
-      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
-      "url": "https://arxiv.org/abs/2612.32428v1",
-      "published_at": "2026-12-19T17:26:34+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Marvin Danig"
-      ],
-      "keywords": [
-        "Foundation Models",
-        "Retrieval & Memory",
-        "memory system"
-      ],
-      "primary_topic": "Foundation Models",
-      "secondary_topic": "Retrieval & Memory",
-      "primary_topic_ko": "파운데이션 모델",
-      "secondary_topic_ko": "검색·메모리",
-      "classification_confidence": 0.58,
-      "matched_terms": [
-        "memory system"
-      ],
-      "importance_score": 54,
-      "importance_label": "주목",
-      "importance_reason": "신규 논문 · 주요 연구 채널"
-    },
-    {
-      "external_id": "arxiv:2612.32426",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "VoronoiFlow: Diverse yet Realistic Human Motion Prediction via Multi-Hypothesis Flow Matching",
-      "summary": "Stochastic Human Motion Prediction (SHMP) forecasts a diverse set of realistic motions from a single past motion. Current diffusion methods generate diverse motions at the cost of severe bone stretching and jitter, while flow matching yields realistic motions but suffers from low diversity. We present VoronoiFlow, a latent flow matching approach that advances the Pareto frontier, reducing stretching by up to 40% while increasing diversity, by relaxing the flow matching objective across multiple winning hypotheses. We show that this relaxation partitions the noise space into contiguous regions, including rare modes, with each mapped by learned flow onto the Voronoi cell of a future mode. Changing only the training objective, our method works on pretrained latent spaces without hyperparameter tuning, improving diversity and realism while cutting training time by up to 64%. VoronoiFlow achieves the best diversity-realism trade-off on AMASS, Human3.6M, zero-shot 3DPW, and our new long-horizon benchmark on Ego-Exo4D, and enables few-step inference with up to 93% fewer function evaluations than flow matching without retraining.",
-      "summary_ko": "비전·생성 미디어 분야에 속하며 핵심 연구 주제는 이미지 생성입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "생성 품질뿐 아니라 프롬프트 충실도, 세부 제어와 반복 생성의 일관성을 동시에 확보해야 합니다.",
-      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 핵심 검증 대상은 이미지 생성의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.32426v1",
-      "published_at": "2026-12-19T17:25:53+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Cecilia Curreli",
-        "Connor Lee",
-        "Ali Osman Ulusoy"
-      ],
-      "keywords": [
-        "Vision & Generative Media",
-        "Image Generation",
-        "flow matching"
-      ],
-      "primary_topic": "Vision & Generative Media",
-      "secondary_topic": "Image Generation",
-      "primary_topic_ko": "비전·생성 미디어",
-      "secondary_topic_ko": "이미지 생성",
-      "classification_confidence": 0.74,
-      "matched_terms": [
-        "flow matching"
-      ],
-      "importance_score": 55,
-      "importance_label": "주목",
-      "importance_reason": "신규 논문 · 주요 연구 채널"
-    },
-    {
-      "external_id": "arxiv:2612.32424",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "VibeArena: Self-Evolving Executable Worlds for Embodied Agents",
-      "summary": "We present VibeArena, which builds executable 3D worlds in code and improves construction knowledge and agent harness policies using construction and execution experience. The challenge is to reuse successful builds and repairs while preserving relations between object mechanisms and spatial context. Therefore, VibeArena links scene layout, object geometry, articulation, physical properties, and tasks in a shared world program that coordinates multiple agents. Hierarchical intermediate representations carry interaction constraints into code-based object generation, while execution feedback directs targeted revisions to structures that determine task feasibility. Validated builds provide templates, accepted repairs provide conditional rules, and their histories refine inspection and repair scheduling. Self-evolution consolidates construction experience into reusable templates, conditional rules, and scheduling policies, with rules and policies validated across scenes and refined or retired as evidence accumulates. Experiments demonstrate leading performance in object and scene generation quality, physical stability, and downstream tasks, with visual examples of diverse scenes and detailed articulated assets. VibeArena uses lessons from building and testing worlds to improve how it constructs later worlds.",
-      "summary_ko": "로보틱스·의사결정 AI 분야에 속하며 핵심 연구 주제는 로보틱스·조작입니다. 에이전트의 계획, 도구 선택과 실행 과정의 정확성·안정성을 살펴봅니다.",
-      "motivation_ko": "시뮬레이션과 실제 환경의 차이, 장기 행동 계획의 오차 때문에 로봇 정책을 현실에 안정적으로 적용하기 어렵습니다.",
-      "contribution_ko": "새 모델·학습법 또는 프레임워크를 제안하고 기존 접근법과의 실험 비교를 통해 효과를 검증합니다. 핵심 검증 대상은 로보틱스·조작의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.32424v1",
-      "published_at": "2026-12-19T17:23:07+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Dongli Wu",
-        "Hongye Hou",
-        "Yi Rong",
-        "Tongyan Hua",
-        "Jing OU",
-        "Zhuoxiao Li",
-        "Shuai Zhang",
-        "Fangneng Zhan",
-        "Wufan Zhao"
-      ],
-      "keywords": [
-        "Embodied & Decision AI",
-        "Robotics & Manipulation",
-        "embodied"
-      ],
-      "primary_topic": "Embodied & Decision AI",
-      "secondary_topic": "Robotics & Manipulation",
-      "primary_topic_ko": "로보틱스·의사결정 AI",
-      "secondary_topic_ko": "로보틱스·조작",
-      "classification_confidence": 0.74,
-      "matched_terms": [
-        "embodied"
-      ],
-      "importance_score": 71,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.32418",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Equivalent Geometry Does Not Imply Equivalent Distillation Targets",
-      "summary": "Two distillation targets can preserve identical relational geometry yet train the same student to markedly different outcomes. We trace this discrepancy to two distinct decisions in cross-dimensional embedding distillation: \\emph{representation reduction} determines what teacher information survives at the student's width, whereas \\emph{coordinate resolution} selects which orthogonal rotation of that reduced target supervises the student. Existing objectives leave coordinate resolution unresolved: relational losses are rotation-invariant by design, while learned projectors fail to recover an effective frame during training and can absorb supervision instead of moving the student toward the teacher. Using \\textbf{ORBIT-KD} to resolve the frame in closed form via one corpus-level orthogonal Procrustes rotation with no extra parameters, we show that merely rotating one PCA target---without changing any pairwise similarity---improves a 22M student's nine-task average by $2.25$ points, whereas a closer least-squares target distorts teacher geometry and falls $4.43$ points behind. Extensive experiments show that this coordinate-resolved supervision outperforms the strongest baseline in every setting by up to $1.60$ points while training $1.7$--$3.2\\times$ faster end to end than the leading projector-based baseline. Code can be found at https://github.com/Savoxism/ORBIT-KD-Code",
-      "summary_ko": "AI 시스템·평가 분야에 속하며 핵심 연구 주제는 최적화·압축입니다. 새로운 방법과 실험 결과, 실제 활용 가능성을 중심으로 핵심 내용을 살펴봅니다.",
-      "motivation_ko": "모델 크기와 비용을 줄이면 정확도와 강건성이 함께 저하될 수 있는 절충 문제가 있습니다.",
-      "contribution_ko": "새 데이터셋 또는 데이터 구성 절차를 제시해 학습과 평가에 사용할 수 있는 재현 가능한 기반을 넓힙니다. 핵심 검증 대상은 최적화·압축의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.32418v1",
-      "published_at": "2026-12-19T17:19:24+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Dung Nguyen Quang",
-        "An Nguyen Phu",
-        "Duong Do Tung",
-        "Hung Ho Xuan",
-        "Ha Luu Manh",
-        "Toan Nguyen Manh"
-      ],
-      "keywords": [
-        "AI Systems & Evaluation",
-        "Optimization & Compression",
-        "distillation"
-      ],
-      "primary_topic": "AI Systems & Evaluation",
-      "secondary_topic": "Optimization & Compression",
-      "primary_topic_ko": "AI 시스템·평가",
-      "secondary_topic_ko": "최적화·압축",
-      "classification_confidence": 0.74,
-      "matched_terms": [
-        "distillation"
-      ],
-      "importance_score": 55,
-      "importance_label": "주목",
-      "importance_reason": "신규 논문 · 주요 연구 채널"
-    },
-    {
-      "external_id": "arxiv:2612.32416",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "DuplexCUA-Bench: Benchmarking Full-Duplex Voice Agents for Computer Use",
-      "summary": "Recent advances in full-duplex speech models and computer-use agents have opened up new possibilities for continuous human-agent interaction. Through speech, users can guide, correct, or redirect agents while they perform computer tasks. However, existing benchmarks provide limited insight into how reliably agents adapt their ongoing actions to user speech. We introduce DuplexCUA-Bench, a bilingual benchmark for evaluating full-duplex voice agents across 15 Web and 14 native macOS applications. The 14 item types fall into six groups (baseline, disfluent opening, goal change, same goal, side talk or background, and stop). The benchmark comprises 421 Web items per language (English and Chinese) and 274 English macOS items, each with recorded and synthesized speech. We control the timing of speech playback, align speech events with element-level GUI actions, and verify the resulting application states programmatically. This framework lets us assess task success, action adjustment, responsiveness, interaction selectivity, and autonomy. Our evaluation of nine systems reveals a substantial gap between conversational responsiveness and action control. On English Web tasks, GPT-Realtime 2.1 and GPT-Live 1.1 (Astra) stopped speaking nearly equally quickly when interrupted (median delays of 0.61 s and 0.63 s), yet honored 86.7% and 13.3% of stop requests, respectively. When users spoke to someone else, GPT-Realtime 2.1 completed 5.0% (1/20) of the tasks it had passed without interruption, compared with 52.6% (10/19) for Gemini 4 Live. Because Skydive replies only in text and does not expose tool calls, we evaluated it separately on 589 of the 695 English tasks in the main evaluation. It passed 462 tasks (78.4%), with pass rates of 74.1% on the Web and 85.0% on macOS. These results show why speech and action should be evaluated together.",
-      "summary_ko": "AI 시스템·평가 분야에 속하며 핵심 연구 주제는 평가·벤치마크입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "기존 지표가 실제 사용 능력과 실패 유형을 충분히 반영하지 못해 모델 간 공정한 비교가 어렵습니다.",
-      "contribution_ko": "새 벤치마크와 평가 기준을 제안해 기존 방법의 강점·실패 유형을 동일한 조건에서 비교하도록 합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
-      "url": "https://arxiv.org/abs/2612.32416v1",
-      "published_at": "2026-12-19T17:17:49+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Jingduo Pan",
-        "Kaidi Yang",
-        "Junfang Wang",
-        "Xinxin Song",
-        "Yinan Shi",
-        "Xiangyu Wang",
-        "Yawei Jueluo",
-        "Yuxiao Cheng",
-        "Zhao Yang"
-      ],
-      "keywords": [
-        "AI Systems & Evaluation",
-        "Evaluation & Benchmarks",
-        "benchmark",
-        "evaluation"
-      ],
-      "primary_topic": "AI Systems & Evaluation",
-      "secondary_topic": "Evaluation & Benchmarks",
-      "primary_topic_ko": "AI 시스템·평가",
-      "secondary_topic_ko": "평가·벤치마크",
-      "classification_confidence": 0.792,
-      "matched_terms": [
-        "benchmark",
-        "evaluation"
-      ],
-      "importance_score": 76,
-      "importance_label": "높음",
-      "importance_reason": "주제 모멘텀 · 신규 논문"
-    },
-    {
-      "external_id": "arxiv:2612.32414",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Face2Doc: Identity-Preserving Conversion of Unconstrained Face Images into Document-Style Portraits",
-      "summary": "Many face biometric systems, from border and immigration inspection to differential morphing attack detection (D-MAD), assume document-style facial images compliant with ISO/IEC 39794-5, which tools such as Open Source Face Image Quality (OFIQ) help assess automatically. Since most in-the-wild photographs are non-compliant, these systems are often developed on small-scale controlled datasets and degrade on unconstrained inputs with variations in pose, expression, or illumination. Rather than adapting these systems to unconstrained data, we present Face2Doc, which converts in-the-wild images into identity-preserving, compliant document-style portraits, a process we term documentization. The model is trained progressively on controlled portraits, their synthetic degradations, and real-world images with curated synthetic targets. Compared to the evaluated baselines, which trade identity preservation against OFIQ-assessed quality, our method achieves both, with the highest identity similarity and only marginally increased verification error rates. When applied to D-MAD, documentization can improve detection, particularly for strongly non-compliant live captures.",
-      "summary_ko": "비전·생성 미디어 분야에 속하며 핵심 연구 주제는 인지·인식입니다. 모델과 방법의 성능을 측정하고 기존 접근법과 비교하는 데 초점을 둡니다.",
-      "motivation_ko": "실제 환경의 가림·노이즈·분포 변화에서도 객체와 장면을 안정적으로 인식해야 합니다. 실제 환경으로 옮겼을 때 발생하는 성능 저하를 줄이는 것이 핵심 동기입니다.",
-      "contribution_ko": "새 데이터셋 또는 데이터 구성 절차를 제시해 학습과 평가에 사용할 수 있는 재현 가능한 기반을 넓힙니다. 핵심 검증 대상은 인지·인식의 성능과 실제 적용 가능성입니다.",
-      "url": "https://arxiv.org/abs/2612.32414v1",
-      "published_at": "2026-12-19T17:13:37+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Raul Ismayilov",
-        "Dzemila Sero",
-        "Luuk Spreeuwers"
-      ],
-      "keywords": [
-        "Vision & Generative Media",
-        "Perception & Recognition",
-        "cs.CV"
-      ],
-      "primary_topic": "Vision & Generative Media",
-      "secondary_topic": "Perception & Recognition",
-      "primary_topic_ko": "비전·생성 미디어",
-      "secondary_topic_ko": "인지·인식",
-      "classification_confidence": 0.38,
-      "matched_terms": [
-        "cs.CV"
-      ],
-      "importance_score": 52,
-      "importance_label": "주목",
-      "importance_reason": "신규 논문 · 주요 연구 채널"
-    },
-    {
-      "external_id": "arxiv:2612.32411",
-      "type": "paper",
-      "source": "arXiv",
-      "title": "Topology Is All You Need in Latent Spaces: Exact Predictive Shape from Hamiltonian Rollouts to Zeta Arithmetic",
-      "summary": "A predictor can get every observed future right and still forget which way the system moved. We show this for a sampled Hamiltonian rotor, then ask what a latent state must keep to answer a specified family of future tests. This is the problem facing a joint-embedding predictive architecture (JEPA) in joint-embedding self-supervised learning (JSSL). For a finite controlled Markov model, a row-space construction gives exact predictive coordinates. On a compact state set, every continuous, minimal, exact realization into a Hausdorff latent has the same reachable topology, although its distances may differ. We then give sharp costs for merging incompatible homotopy classes and for retaining physical structure under joint sensor and memory budgets. An independent arithmetic example recovers prime gaps from the Betti profile of a divisibility graph; its exact finite decoder requires no hypothesis on zeta zeros. Lean checks the core constructions and bounds. The results concern exact task sufficiency, not the performance of a trained model.",
-      "summary_ko": "학습 방법·이론 분야에 속하며 핵심 연구 주제는 표현학습·자기지도학습입니다. 환경을 인식하고 행동을 계획·제어하는 로봇 지능의 성능을 다룹니다.",
-      "motivation_ko": "라벨이 적은 환경에서도 전이 가능한 표현을 학습하고 불필요한 편향을 억제해야 합니다.",
-      "contribution_ko": "이론적 분석과 검증 가능한 조건을 제시해 방법이 작동하는 범위와 한계를 설명합니다. 특히 계산량·메모리·지연 시간을 줄이면서 성능을 유지하는지가 기여의 핵심입니다.",
-      "url": "https://arxiv.org/abs/2612.32411v1",
-      "published_at": "2026-12-19T17:10:47+00:00",
-      "date_label": "2026.12.19",
-      "authors": [
-        "Teerth Sharma",
-        "Aman Bhardwaj"
-      ],
-      "keywords": [
-        "Learning & Theory",
-        "Representation & Self-Supervision",
-        "self-supervised"
-      ],
-      "primary_topic": "Learning & Theory",
-      "secondary_topic": "Representation & Self-Supervision",
-      "primary_topic_ko": "학습 방법·이론",
-      "secondary_topic_ko": "표현학습·자기지도학습",
-      "classification_confidence": 0.58,
-      "matched_terms": [
-        "self-supervised"
-      ],
-      "importance_score": 54,
       "importance_label": "주목",
       "importance_reason": "신규 논문 · 주요 연구 채널"
     }
@@ -12799,16 +13159,16 @@ window.RESEARCH_DATA = {
     {
       "name": "ICLR Blog",
       "kind": "뉴스",
-      "status": "정상",
-      "count": 10,
-      "message": ""
+      "status": "오류",
+      "count": 0,
+      "message": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "name": "ICML Blog",
       "kind": "뉴스",
-      "status": "정상",
-      "count": 10,
-      "message": ""
+      "status": "오류",
+      "count": 0,
+      "message": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "name": "Microsoft Research",
@@ -12827,9 +13187,9 @@ window.RESEARCH_DATA = {
     {
       "name": "NeurIPS Blog",
       "kind": "뉴스",
-      "status": "정상",
-      "count": 10,
-      "message": ""
+      "status": "오류",
+      "count": 0,
+      "message": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "name": "OpenAI News",
